@@ -244,11 +244,11 @@
       "type": "borderRadius"
     },
     "chips": {
-      "value": "{border-radius.core.200}",
+      "value": "2",
       "type": "borderRadius"
     },
     "tag": {
-      "value": "{border-radius.core.100}",
+      "value": "2",
       "type": "borderRadius"
     },
     "radio-button": {

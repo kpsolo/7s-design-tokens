@@ -104,3 +104,11 @@ Source: approved isolated Figma preview `70063:79090`, 15 Chips and 3 Tag varian
 - Existing main=Akshar and text.md-strong/text.sm-strong retain Medium 500. No typography values changed. Chips heights 32 and radius 8; Tag height 24 and radius 4 remain unchanged. Hug behavior and frame background are Figma properties, not new JSON tokens.
 
 Validation: 1674 identical paths/types across 7slots and Winnita, no new/deleted tokens, no missing references/cycles, expected resolved colors and 10% blue hover, whitelist restricted to Chips/Tag color roles. Complete 7slots file, core/semantic, typography, geometry, input/button/selection tokens, production themes and activation settings remain unchanged.
+
+## 2026-11-30 — Approved Winnita Chips & Tags radius and font binding correction
+
+Approved Figma preview `70066:79384`: all 15 Chips and 3 Tag variants use radius 2px, matching Winnita inputs. Updated only existing border-radius.chips (8 → 2) and border-radius.tag (4 → 2) values; no new primitive or token paths. Sizes/heights remain 32px Chips and 24px Tag.
+
+Akshar Medium 500 is already provided by main and existing text.md-strong/text.sm-strong composites in Winnita. No shared typography values need changing. The Figma preview fixes local font-family overrides and assigns the existing typography paths to previously unbound Chips labels. These Figma layer bindings are not stored in this JSON token repository.
+
+Validation: only two Winnita token values changed, identical 1674 paths/types across brands, recursive references checked; 7slots, typography and previously approved colors unchanged.

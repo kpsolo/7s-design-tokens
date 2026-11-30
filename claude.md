@@ -123,3 +123,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved Winnita inputs mapped to 24 existing tokens (19 colors, 2 radii, active border width, text.sm/text.md). 1674 paths retained; new 7slots, buttons and Selection-block tokens unchanged.
 
 * 2026-11-30: Approved Winnita Chips & Tags light palette exported to 21 existing contextual color tokens. 1674 paths retained; typography, geometry and 7slots unchanged.
+
+* 2026-11-30: Approved Winnita Chips/Tag radii set to 2px like inputs. Existing Akshar Medium typography reused; Figma label bindings corrected without changing shared typography or 7slots.
