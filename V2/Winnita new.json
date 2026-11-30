@@ -231,11 +231,11 @@
     },
     "input": {
       "sm": {
-        "value": "{border-radius.core.200}",
+        "value": "2",
         "type": "borderRadius"
       },
       "md": {
-        "value": "{border-radius.core.200}",
+        "value": "2",
         "type": "borderRadius"
       }
     },
@@ -637,7 +637,7 @@
       "active": {
         "value": {
           "color": "{contextual.input.border-color.active}",
-          "width": "{border-width.050}",
+          "width": "{border-width.025}",
           "style": "solid"
         },
         "type": "border"
@@ -3611,24 +3611,24 @@
       "text": {
         "label": {
           "default": {
-            "value": "{semantic.text.default.primary}",
+            "value": "#222E46",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.disabled.primary}",
+            "value": "rgba(34, 46, 70, 0.65)",
             "type": "color",
-            "description": "Winnita V2 light draft: disabled control remains visible on white"
+            "description": "Winnita approved input visual: Figma 70039:92321, 2026-11-30"
           }
         },
         "placeholder": {
           "default": {
-            "value": "{semantic.text.default.secondary}",
+            "value": "#222E46",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.disabled.primary}",
+            "value": "rgba(20, 33, 58, 0.65)",
             "type": "color",
-            "description": "Winnita V2 light draft: disabled control remains visible on white"
+            "description": "Winnita approved input visual: Figma 70039:92321, 2026-11-30"
           },
           "invert": {
             "default": {
@@ -3641,22 +3641,22 @@
             }
           },
           "filled": {
-            "value": "{semantic.text.default.heading}",
+            "value": "{core.grey.700}",
             "type": "color"
           }
         },
         "helper-text": {
           "default": {
-            "value": "{semantic.text.default.secondary}",
+            "value": "rgba(34, 46, 70, 0.65)",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.static.secondary}",
+            "value": "rgba(34, 46, 70, 0.65)",
             "type": "color"
           }
         },
         "validation-text": {
-          "value": "{semantic.text.danger.default}",
+          "value": "{core.validation.danger.500}",
           "type": "color"
         },
         "action-right": {
@@ -3678,9 +3678,9 @@
             "description": "Winnita V2 light draft: light input surface"
           },
           "hover": {
-            "value": "{semantic.background.slate-1}",
+            "value": "{semantic.background.slate-2}",
             "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "description": "Winnita approved input visual: Figma 70039:92321, 2026-11-30"
           },
           "active": {
             "value": "{semantic.background.slate-2}",
@@ -3705,9 +3705,9 @@
             "description": "Winnita V2 light draft: light input surface"
           },
           "hover": {
-            "value": "{semantic.background.slate-1}",
+            "value": "{semantic.background.slate-2}",
             "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "description": "Winnita approved input visual: Figma 70039:92321, 2026-11-30"
           },
           "filled": {
             "value": "{semantic.background.slate-2}",
@@ -3741,7 +3741,7 @@
           "type": "color"
         },
         "hover": {
-          "value": "{semantic.border.static.hover}",
+          "value": "{semantic.border.static.active}",
           "type": "color"
         },
         "active": {
@@ -3753,41 +3753,41 @@
           "type": "color"
         },
         "disabled": {
-          "value": "{semantic.border.static.disabled}",
+          "value": "rgba(198, 204, 224, 0.5)",
           "type": "color"
         }
       },
       "icon": {
         "primary": {
-          "value": "{semantic.icon.default.secondary}",
+          "value": "rgba(20, 33, 58, 0.7)",
           "type": "color"
         },
         "secodary": {
-          "value": "{semantic.icon.static.secondary}",
+          "value": "rgba(20, 33, 58, 0.5)",
           "type": "color"
         },
         "tertiary": {
-          "value": "{semantic.icon.default.tertiary}",
+          "value": "rgba(20, 33, 58, 0.8)",
           "type": "color"
         },
         "invert": {
           "primary": {
-            "value": "{semantic.icon.default.primary}",
+            "value": "rgba(20, 33, 58, 0.8)",
             "type": "color"
           },
           "secondary": {
-            "value": "{semantic.icon.default.secondary}",
+            "value": "rgba(20, 33, 58, 0.7)",
             "type": "color"
           },
           "tertiary": {
-            "value": "{semantic.icon.default.tertiary}",
+            "value": "rgba(20, 33, 58, 0.5)",
             "type": "color"
           }
         },
         "disabled": {
-          "value": "{semantic.text.disabled.primary}",
+          "value": "rgba(20, 33, 58, 0.4)",
           "type": "color",
-          "description": "Winnita V2 light draft: disabled control remains visible on white"
+          "description": "Winnita approved input visual: Figma 70039:92321, 2026-11-30"
         }
       }
     },
@@ -7063,9 +7063,11 @@
     "sm": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.normal}",
-        "fontSize": "{scale-2}",
-        "lineHeight": "{xs}"
+        "fontWeight": "{Light}",
+        "fontSize": "13px",
+        "lineHeight": "{sm}",
+        "letterSpacing": "-0.2px",
+        "textCase": "{text-case.none}"
       },
       "type": "typography"
     },
@@ -7090,9 +7092,11 @@
     "md": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.normal}",
-        "fontSize": "{scale-3}",
-        "lineHeight": "{ml}"
+        "fontWeight": "{Light}",
+        "fontSize": "{font-size.17px}",
+        "lineHeight": "{lg}",
+        "letterSpacing": "{letter-spacing.0px}",
+        "textCase": "{text-case.none}"
       },
       "type": "typography"
     },

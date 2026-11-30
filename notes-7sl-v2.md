@@ -80,3 +80,17 @@ Shared structural additions:
 - Added the four semantic.text.button.ghost-popup states to 7slots, preserving its own core references. Existing contextual Ghost text links now route through them. Winnita already has the same paths.
 
 Validation: exact token path/type parity; no deleted original paths; recursive references valid and acyclic; all 1655 pre-existing 7slots token values resolve identically (including preserved modifier metadata). Winnita dimension, padding and composite typography values match the approved matrix. 7slots gains 19 paths and changes four equivalent aliases; Winnita gains 15 paths and updates 20 existing token objects.
+
+## 2026-11-30 — Approved Winnita input adaptation
+
+Approved visual: Figma `70039:92321`; final report `70047:77114`; old production token reference `69957:50485`. Scope: existing tokens in V2/Winnita new.json only, plus documentation. No new token paths.
+
+24 token objects changed:
+- 19 existing contextual.input color roles: white hover surfaces; #0A5AC9 hover border; #C6CCE0 at 50% for disabled border; label/empty placeholder #222E46; filled value #14213A; helper #222E46 at 65%; error text #DE3838. Disabled label uses rgba(34,46,70,0.65), while disabled value uses rgba(20,33,58,0.65). Seven icon roles use #14213A at the role-specific 0.5/0.7/0.8 alpha, or 0.4 disabled, as documented in the approved report.
+- Existing border-radius.input.sm/md now store 2 directly. Shared border-radius.core.200 remains 8; no new radius primitive.
+- border.input.active.width now aliases border-width.025 (1) instead of .050 (2); primitive border widths unchanged.
+- Existing text.sm: {main}, {Light}, 13px, lineHeight {sm}=16px, tracking -0.2px, textCase {text-case.none}. Existing text.md: {main}, {Light}, fontSize {font-size.17px}, lineHeight {lg}=24px, tracking {letter-spacing.0px}, textCase none. No text.input-* or new semantic.input roles.
+
+Preserved: 40/48 input height roles, all other geometry tokens, core/semantic definitions, input placeholder.invert scenarios, button tokens, selection-controls/Selection-block tokens, and the complete 7slots V2 file. White hover is the explicitly chosen new visual, although the old export has #F8F8F9. New standalone red error text is preserved instead of the old colored error strip.
+
+Validation: 1674 paths/types retained and equal across new 7slots/Winnita; full recursive alias graph checked with no missing targets/cycles; exact resolved typography, hover/focus color and border width assertions; approved change whitelist; byte-identical 7slots file. Shared text.sm/text.md have no direct consumers in other JSON token values, but Figma can apply them directly outside inputs: those brand-level style consumers are intentionally affected and have not all been visually audited. No production themes, metadata or activation settings changed.
