@@ -131,3 +131,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Winnita radius architecture corrected: core.100/200/300 = 2; original input/chips/tag/bullet aliases restored; card.general follows core.300. core.400/full and button pills preserved. Supersedes prior literal radius instructions; 7slots unchanged. Full consumer list in notes-7sl-v2.md.
 
 * 2026-11-30: Approved Winnita graduated radius scale 0/2/4/8/16/full replaces the flattened scale. Input/chips/tag/bullet/card.general use core.100 (2); button pills and 7slots preserved. Consumer changes documented in notes-7sl-v2.md.
+
+* 2026-11-30: Final Accordion Winnita preview 70082:78104 approved: arrows/Point use semantic.icon.default.primary; dropdown stays full radius; bullet/card stay 2. Existing JSON already matches colors/radii. Updated component instructions and documented local typography binding limitation; no token changes.

@@ -205,3 +205,16 @@ Six token objects changed: core.200, core.300, input.sm, input.md, chips, card.g
 - border-radius.wheel.block: 2 → 8
 
 Validation: 1674 identical token paths/types between brands, no missing aliases/cycles, all six approved 2px component roles and all three pill buttons resolve correctly. No color, typography, production theme, activation or Figma layer changes. Other scale consumers have not received a new visual review.
+
+## 2026-11-30 — Final Accordion preview with user-remapped icon roles
+
+Approved preview: Figma `70082:78104`, based on user-updated source `70080:701340`. Supersedes the previous recommendation to bind Point to a text-heading role and to square the dropdown wrapper. No token JSON changes are required: the approved palette/radius values already exist on main.
+
+Final component mapping:
+- All three dropdown arrow vectors and the Point ellipse use `semantic.icon.default.primary` → core.grey.400 → #525252. Keep Number on semantic.text.default.heading (#313644). Do not modify semantic.icon.banner-cart.primary.
+- Dropdown wrapper retains border-radius.core.full; Number/Point wrappers retain border-radius.bullet → core.100 → 2. All wrappers use contextual.bullet.fill.default #DCE7F5.
+- Accordion retains contextual.accordion.background.fill #ECF4FF and border-radius.card.general → core.100 → 2.
+- Existing preview geometry: desktop width 560, padding 12/12/12/16, gap 16; closed/open/content heights 48/112/220 for current sample content. Open heights follow content.
+- Approved local typography: Question Akshar Regular 17/24 tracking 0; Answer Akshar Light 17/24 tracking 0; Number Akshar Light 13/16 tracking -0.2. The cloned Question and Number still carry source Tokens Studio metadata text.ml-strong/text.sm-strong respectively, which resolve differently in JSON. These local visual overrides are NOT encoded by a JSON token change and can be reset by reapplying those composites. Use existing primitive references for these layer properties or reconcile layer bindings before a full token reapply; do not claim token synchronization alone reproduces the typography.
+
+This commit records Figma component application instructions only. It neither exports Figma layers nor changes shared typography, color or radius tokens. New 7slots and Winnita token JSON files remain byte-identical to the preceding commit.
