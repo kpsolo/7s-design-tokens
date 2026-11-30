@@ -296,3 +296,9 @@ Preview70119:84314, source70117:93802. Existing contextual.filter&sort.item stat
 Typography already supplies text.md-strong Akshar Regular17/24 and md-stronger Medium17/24 from prior commits. Default/hover text #192947, icons #525252; active text/icons #0A5AC9; neutral border #C6CCE0. Existing generic Chips definitions are unchanged: preview adds light active fill locally for the composed row, while standalone Chips active fill remains transparent in JSON. No blanket Chip changes in this export.
 
 Validated 11 changed token objects restricted to filter item roles and its radius,1674 matching paths/types, alias graph valid including alpha modifier target, 7slots byte-identical. No global core/semantic/typography changes.
+
+## 2026-11-30 — Winnita heading.ml Regular (local)
+
+Approved heading.ml fontWeight Semibold600 → Regular400. Existing font family Teko, scale-5=22px, line-height lg=24px unchanged. All existing consumers, including header.desctop.menu-items alias, inherit400. No core, schema or 7slots changes. Figma preview70125:87894 already shows Regular. Prepared locally; not pushed.
+
+Heading.ml Regular change approved for export. Verified sole token difference is fontWeight, resolves400 at22/24; 7slots byte-identical. Supersedes local/not-pushed status above.

@@ -7251,7 +7251,7 @@
     "ml": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Semibold}",
+        "fontWeight": "{Regular}",
         "fontSize": "{scale-5}",
         "lineHeight": "{lg}"
       },

@@ -147,3 +147,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Winnita dropdown-menu radius now aliases core.100 (2px); 7slots unchanged.
 
 * 2026-11-30: Approved Filter & Sorting Winnita contextual palette and2px radius exported using existing core/semantic/dropdown aliases;1674paths and7slots preserved. Generic Chips remain unchanged.
+
+* 2026-11-30: Prepared Winnita heading.ml Regular400 at22/24; includes desktop-menu inherited role. 7slots unchanged; not pushed.
+
+* 2026-11-30: heading.ml Regular400 approved for GitHub export; previous local status superseded.
