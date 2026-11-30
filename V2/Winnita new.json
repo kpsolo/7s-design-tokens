@@ -7077,7 +7077,7 @@
     "xs-stronger": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.strongest}",
+        "fontWeight": "{text.stronger}",
         "fontSize": "{scale-1}",
         "lineHeight": "{xs}"
       },
@@ -7086,7 +7086,7 @@
     "sm": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{Light}",
+        "fontWeight": "{text.normal}",
         "fontSize": "{scale-2}",
         "lineHeight": "{ml}",
         "letterSpacing": "-0.2px",
@@ -7115,7 +7115,7 @@
     "md": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{Light}",
+        "fontWeight": "{text.normal}",
         "fontSize": "{scale-3}",
         "lineHeight": "{lg}",
         "letterSpacing": "{letter-spacing.0px}",
@@ -7162,7 +7162,7 @@
     "ml-stronger": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.strongest}",
+        "fontWeight": "{text.stronger}",
         "fontSize": "{scale-4}",
         "lineHeight": "{ml}"
       },
@@ -7189,7 +7189,7 @@
     "button-large": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
+        "fontWeight": "{Medium}",
         "fontSize": "{scale-3}",
         "lineHeight": "{md}",
         "textCase": "{text-case.uppercase}",
@@ -7200,7 +7200,7 @@
     "button-medium": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
+        "fontWeight": "{Medium}",
         "fontSize": "{scale-2}",
         "lineHeight": "{sm}",
         "textCase": "{text-case.uppercase}",
@@ -7211,7 +7211,7 @@
     "button-small": {
       "value": {
         "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
+        "fontWeight": "{Medium}",
         "fontSize": "{scale-1}",
         "lineHeight": "{sm}",
         "textCase": "{text-case.uppercase}",
@@ -7220,15 +7220,15 @@
       "type": "typography"
     },
     "normal": {
-      "value": "{Regular}",
+      "value": "{Light}",
       "type": "fontWeights"
     },
     "strong": {
-      "value": "{Medium}",
+      "value": "{Regular}",
       "type": "fontWeights"
     },
     "stronger": {
-      "value": "{Semibold}",
+      "value": "{Medium}",
       "type": "fontWeights"
     },
     "strongest": {
@@ -7251,7 +7251,7 @@
     "ml": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{text.stronger}",
+        "fontWeight": "{Semibold}",
         "fontSize": "{scale-5}",
         "lineHeight": "{lg}"
       },
@@ -7269,7 +7269,7 @@
     "lg-stronger": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{text.stronger}",
+        "fontWeight": "{Semibold}",
         "fontSize": "{scale-6}",
         "lineHeight": "{lg}"
       },
@@ -7314,7 +7314,7 @@
     "xxl-stronger": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{text.stronger}",
+        "fontWeight": "{Semibold}",
         "fontSize": "{scale-8}",
         "lineHeight": "{xxl}"
       },
@@ -10416,7 +10416,7 @@
         "md": {
           "value": {
             "fontFamily": "{main}",
-            "fontWeight": "{text.normal}",
+            "fontWeight": "{Regular}",
             "fontSize": "{scale-3}",
             "lineHeight": "{ml}",
             "textDecoration": "{text-decoration.line-through}"
@@ -10426,7 +10426,7 @@
         "sm": {
           "value": {
             "fontFamily": "{main}",
-            "fontWeight": "{text.strong}",
+            "fontWeight": "{Medium}",
             "fontSize": "10px",
             "lineHeight": "{sm}",
             "textDecoration": "{text-decoration.line-through}"
@@ -10454,7 +10454,7 @@
   "complete-registration-btn": {
     "value": {
       "fontFamily": "{main}",
-      "fontWeight": "{text.normal}",
+      "fontWeight": "{Regular}",
       "fontSize": "{scale-3}",
       "lineHeight": "{ml}"
     },
@@ -10467,7 +10467,7 @@
         "item": {
           "value": {
             "fontFamily": "{main}",
-            "fontWeight": "{text.strong}",
+            "fontWeight": "{Medium}",
             "fontSize": "8px",
             "lineHeight": "12px"
           },
@@ -10576,7 +10576,7 @@
       "sm": {
         "value": {
           "fontFamily": "{main}",
-          "fontWeight": "{text.stronger}",
+          "fontWeight": "{Semibold}",
           "fontSize": "14px",
           "lineHeight": "14px",
           "letterSpacing": "0"
