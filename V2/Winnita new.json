@@ -193,11 +193,11 @@
         "type": "borderRadius"
       },
       "200": {
-        "value": "2",
+        "value": "4",
         "type": "borderRadius"
       },
       "300": {
-        "value": "2",
+        "value": "8",
         "type": "borderRadius"
       },
       "400": {
@@ -225,17 +225,17 @@
     },
     "card": {
       "general": {
-        "value": "{border-radius.core.300}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
     "input": {
       "sm": {
-        "value": "{border-radius.core.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       },
       "md": {
-        "value": "{border-radius.core.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
@@ -244,7 +244,7 @@
       "type": "borderRadius"
     },
     "chips": {
-      "value": "{border-radius.core.200}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "tag": {

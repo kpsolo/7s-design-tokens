@@ -129,3 +129,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved Winnita Accordion/bullet exported through 3 existing tokens. Local component font/layout/binding instructions are in notes-7sl-v2.md; shared card radius, typography and 7slots unchanged.
 
 * 2026-11-30: Winnita radius architecture corrected: core.100/200/300 = 2; original input/chips/tag/bullet aliases restored; card.general follows core.300. core.400/full and button pills preserved. Supersedes prior literal radius instructions; 7slots unchanged. Full consumer list in notes-7sl-v2.md.
+
+* 2026-11-30: Approved Winnita graduated radius scale 0/2/4/8/16/full replaces the flattened scale. Input/chips/tag/bullet/card.general use core.100 (2); button pills and 7slots preserved. Consumer changes documented in notes-7sl-v2.md.

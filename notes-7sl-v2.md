@@ -172,3 +172,36 @@ All direct component radius consumers of the three adjusted steps (each now 2):
 - border-radius.wheel.block
 
 Validation: 8 token objects changed, 1674 identical paths/types across brands, complete reference graph valid and acyclic, approved input/chips/tag/bullet/card radii resolve to 2 and buttons to 9999. 7slots byte-identical; no color, typography, production theme or activation changes. This affects every existing Winnita component bound to these core steps, beyond the already reviewed specimens. Local Figma overrides must still use token bindings; this commit does not rewrite layers.
+
+## 2026-11-30 — Approved graduated Winnita radius scale
+
+Supersedes the preceding flattened core.100/200/300 = 2 configuration. Winnita now uses core.0/100/200/300/400/full = 0/2/4/8/16/9999. No new token paths. Existing input.sm/md, chips, tag, bullet and card.general all alias core.100 and resolve to the approved 2px. Button sm/md/lg continue to alias core.full. Other component references remain unchanged and receive their corresponding scale value. 7slots remains byte-identical.
+
+Six token objects changed: core.200, core.300, input.sm, input.md, chips, card.general. Tag and bullet already referenced core.100. Other component radius changes from the previous flattened scale:
+- border-radius.dropdown-menu: 2 → 8
+- border-radius.popover: 2 → 8
+- border-radius.banner.label: 2 → 8
+- border-radius.switcher.item: 2 → 8
+- border-radius.switcher.general: 2 → 8
+- border-radius.datepicker.all: 2 → 8
+- border-radius.datepicker.item: 2 → 4
+- border-radius.header.desktop.special-menu-item: 2 → 4
+- border-radius.header.mobile-top-up: 2 → 4
+- border-radius.header.general: 2 → 8
+- border-radius.menu-item: 2 → 4
+- border-radius.category-item: 2 → 4
+- border-radius.menu-item-mob: 2 → 8
+- border-radius.segment-control.item: 2 → 8
+- border-radius.homepage.nav-menu.general: 2 → 8
+- border-radius.homepage.nav-menu.button: 2 → 4
+- border-radius.filter&sort.button: 2 → 4
+- border-radius.toggle-button: 2 → 4
+- border-radius.thumb-games: 2 → 8
+- border-radius.upload-files.drag&drop: 2 → 8
+- border-radius.toast&cookies: 2 → 8
+- border-radius.gamehall.thumb-providers: 2 → 8
+- border-radius.lottery-tournament.players-place: 2 → 4
+- border-radius.profile.status: 2 → 4
+- border-radius.wheel.block: 2 → 8
+
+Validation: 1674 identical token paths/types between brands, no missing aliases/cycles, all six approved 2px component roles and all three pill buttons resolve correctly. No color, typography, production theme, activation or Figma layer changes. Other scale consumers have not received a new visual review.
