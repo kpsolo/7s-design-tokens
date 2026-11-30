@@ -128,3 +128,47 @@ Required Figma component configuration (not stored or applied by token JSON):
 - Desktop width 560; padding top/right/bottom 12, left 16; gap 16; closed height 48; open/content Hug height (112/220 for current samples). Preserve nested instances, arrow direction and content slot. Mobile variant not included in this preview.
 
 Token JSON alone does not export local Figma font, layout or binding edits. Apply these component instructions together with the token update to reproduce the approved preview.
+
+## 2026-11-30 — Winnita core radius architecture correction
+
+Supersedes earlier literal radius assignments and the bullet-to-input alias. User approved adapting the existing Winnita core scale while preserving component references from 7slots.
+
+Winnita border-radius.core.100/200/300 now equal 2 (previously 4/8/12). Restored original 7slots aliases for input.sm/md and chips → core.200, tag and bullet → core.100. card.general retains its original core.300 reference and now resolves to 2. No new tokens. core.0=0, core.400=16 and core.full=9999 remain unchanged; Winnita button sm/md/lg keep their previously approved core.full aliases.
+
+All direct component radius consumers of the three adjusted steps (each now 2):
+- border-radius.card.general
+- border-radius.input.sm
+- border-radius.input.md
+- border-radius.chips
+- border-radius.tag
+- border-radius.checkbox
+- border-radius.dropdown-menu
+- border-radius.bullet
+- border-radius.popover
+- border-radius.banner.label
+- border-radius.switcher.item
+- border-radius.switcher.general
+- border-radius.datepicker.all
+- border-radius.datepicker.item
+- border-radius.header.desktop.special-menu-item
+- border-radius.header.mobile-top-up
+- border-radius.header.general
+- border-radius.menu-item
+- border-radius.category-item
+- border-radius.menu-item-mob
+- border-radius.menu.item.new
+- border-radius.segment-control.item
+- border-radius.homepage.nav-menu.general
+- border-radius.homepage.nav-menu.button
+- border-radius.filter&sort.button
+- border-radius.toggle-button
+- border-radius.thumb-games
+- border-radius.upload-files.drag&drop
+- border-radius.toast&cookies
+- border-radius.gamehall.thumb-providers
+- border-radius.lottery-tournament.ticket-number
+- border-radius.lottery-tournament.players-place
+- border-radius.profile.status
+- border-radius.wheel.block
+
+Validation: 8 token objects changed, 1674 identical paths/types across brands, complete reference graph valid and acyclic, approved input/chips/tag/bullet/card radii resolve to 2 and buttons to 9999. 7slots byte-identical; no color, typography, production theme or activation changes. This affects every existing Winnita component bound to these core steps, beyond the already reviewed specimens. Local Figma overrides must still use token bindings; this commit does not rewrite layers.

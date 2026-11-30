@@ -189,15 +189,15 @@
         "type": "borderRadius"
       },
       "100": {
-        "value": "4",
+        "value": "2",
         "type": "borderRadius"
       },
       "200": {
-        "value": "8",
+        "value": "2",
         "type": "borderRadius"
       },
       "300": {
-        "value": "12",
+        "value": "2",
         "type": "borderRadius"
       },
       "400": {
@@ -231,11 +231,11 @@
     },
     "input": {
       "sm": {
-        "value": "2",
+        "value": "{border-radius.core.200}",
         "type": "borderRadius"
       },
       "md": {
-        "value": "2",
+        "value": "{border-radius.core.200}",
         "type": "borderRadius"
       }
     },
@@ -244,11 +244,11 @@
       "type": "borderRadius"
     },
     "chips": {
-      "value": "2",
+      "value": "{border-radius.core.200}",
       "type": "borderRadius"
     },
     "tag": {
-      "value": "2",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "radio-button": {
@@ -264,7 +264,7 @@
       "type": "borderRadius"
     },
     "bullet": {
-      "value": "{border-radius.input.md}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "popover": {

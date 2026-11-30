@@ -127,3 +127,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved Winnita Chips/Tag radii set to 2px like inputs. Existing Akshar Medium typography reused; Figma label bindings corrected without changing shared typography or 7slots.
 
 * 2026-11-30: Approved Winnita Accordion/bullet exported through 3 existing tokens. Local component font/layout/binding instructions are in notes-7sl-v2.md; shared card radius, typography and 7slots unchanged.
+
+* 2026-11-30: Winnita radius architecture corrected: core.100/200/300 = 2; original input/chips/tag/bullet aliases restored; card.general follows core.300. core.400/full and button pills preserved. Supersedes prior literal radius instructions; 7slots unchanged. Full consumer list in notes-7sl-v2.md.
