@@ -288,3 +288,11 @@ Indirect composite aliases inheriting the new ordinary text weights: homepage.na
 ## 2026-11-30 — Winnita dropdown radius2px
 
 Approved border-radius.dropdown-menu alias changed from core.300 (8) to core.100 (2). No core scale, other token or 7slots changes. Existing reference target and resolved2 verified.
+
+## 2026-11-30 — Approved Winnita Filter & Sorting
+
+Preview70119:84314, source70117:93802. Existing contextual.filter&sort.item states use white default, neutral border, blue hover/active border and icon/text roles; hover reuses contextual.dropdown-menu.item.fill.hover (slate-4/core.brand-30.50 at65% alpha, #F2F6FF over white), active fill semantic.background.slate-4 #EBF1FF. Radius filter&sort.button → core.100 (2). All colors resolve through existing semantic/core aliases; no new tokens.
+
+Typography already supplies text.md-strong Akshar Regular17/24 and md-stronger Medium17/24 from prior commits. Default/hover text #192947, icons #525252; active text/icons #0A5AC9; neutral border #C6CCE0. Existing generic Chips definitions are unchanged: preview adds light active fill locally for the composed row, while standalone Chips active fill remains transparent in JSON. No blanket Chip changes in this export.
+
+Validated 11 changed token objects restricted to filter item roles and its radius,1674 matching paths/types, alias graph valid including alpha modifier target, 7slots byte-identical. No global core/semantic/typography changes.

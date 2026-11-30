@@ -421,7 +421,7 @@
     },
     "filter&sort": {
       "button": {
-        "value": "{border-radius.core.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
@@ -3559,35 +3559,35 @@
       "item": {
         "fill": {
           "active": {
-            "value": "{core.white.a0}",
+            "value": "{semantic.background.slate-4}",
             "type": "color"
           },
           "default": {
-            "value": "{core.white.a0}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "hover": {
-            "value": "{core.white.a0}",
+            "value": "{contextual.dropdown-menu.item.fill.hover}",
             "type": "color"
           }
         },
         "border": {
           "active": {
-            "value": "{core.brand-10.400}",
+            "value": "{semantic.border.static.active}",
             "type": "color"
           },
           "default": {
-            "value": "{core.white.a25}",
+            "value": "{semantic.border.static.default}",
             "type": "color"
           },
           "hover": {
-            "value": "{core.brand-10.200}",
+            "value": "{semantic.border.static.active}",
             "type": "color"
           }
         },
         "text": {
           "active": {
-            "value": "{core.brand-10.400}",
+            "value": "{semantic.text.brand.primary}",
             "type": "color"
           },
           "default": {
@@ -3595,13 +3595,13 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.text.default.heading}",
+            "value": "{semantic.text.default.primary}",
             "type": "color"
           }
         },
         "icon": {
           "active": {
-            "value": "{core.brand-10.400}",
+            "value": "{semantic.icon.brand.primary}",
             "type": "color"
           },
           "default": {
@@ -3609,7 +3609,7 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.icon.banner-cart.primary}",
+            "value": "{semantic.icon.default.primary}",
             "type": "color"
           }
         }

@@ -145,3 +145,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Prepared Winnita ordinary text weights300/400/500, preserved button500 and Teko/special direct weights. Existing composite aliases inherit ordinary weights; see notes. No new paths/7slots changes; approved for GitHub export.
 
 * 2026-11-30: Winnita dropdown-menu radius now aliases core.100 (2px); 7slots unchanged.
+
+* 2026-11-30: Approved Filter & Sorting Winnita contextual palette and2px radius exported using existing core/semantic/dropdown aliases;1674paths and7slots preserved. Generic Chips remain unchanged.
