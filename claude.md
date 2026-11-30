@@ -143,3 +143,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved final Winnita typography export, 19 existing tokens: new scale, base text size/line roles, button scale refs and line-height fixes for medium button/heading.ml/registration. Desktop menu inherits heading.ml. Schema1674 and 7slots preserved; Figma helper remapping outstanding. Supersedes local/not-pushed status above.
 
 * 2026-11-30: Prepared Winnita ordinary text weights300/400/500, preserved button500 and Teko/special direct weights. Existing composite aliases inherit ordinary weights; see notes. No new paths/7slots changes; approved for GitHub export.
+
+* 2026-11-30: Winnita dropdown-menu radius now aliases core.100 (2px); 7slots unchanged.

@@ -260,7 +260,7 @@
       "type": "borderRadius"
     },
     "dropdown-menu": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "bullet": {

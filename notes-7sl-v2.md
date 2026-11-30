@@ -284,3 +284,7 @@ Figma helper remap is still separate: text.sm now16/20;13/16 helpers should use 
 text.normal/strong/stronger → Light300/Regular400/Medium500. text.strongest remains Bold700. Ordinary xs/sm/md/ml/lg variants consistently reference these roles; xs-stronger/ml-stronger now use stronger instead of strongest. Button composites use Medium directly to preserve500; affected Teko headings use Semibold to preserve600. Other specialized direct weight consumers retain prior resolved weights through named primitives. No size/line/tracking/casing changes, no new tokens, 7slots byte-identical.
 
 Indirect composite aliases inheriting the new ordinary text weights: homepage.nav-menu.mobile.tab. These are intentional ordinary-role consumers; preview before broad application. All non-ordinary direct typography composites compare resolved-equal; all ordinary weights validated300/400/500. Approved for GitHub export after alias and schema validation. Figma helper remap to text.xs remains separate; weight now Light300, prior helper tracking -0.2 still needs review.
+
+## 2026-11-30 — Winnita dropdown radius2px
+
+Approved border-radius.dropdown-menu alias changed from core.300 (8) to core.100 (2). No core scale, other token or 7slots changes. Existing reference target and resolved2 verified.
