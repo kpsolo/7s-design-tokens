@@ -298,11 +298,11 @@
     },
     "datepicker": {
       "all": {
-        "value": "{border-radius.core.300}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       },
       "item": {
-        "value": "{border-radius.core.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
@@ -1021,10 +1021,10 @@
         "value": [
           {
             "x": "{depth.0}",
-            "y": "{depth.50}",
-            "blur": "{blur.200}",
+            "y": "1px",
+            "blur": "2px",
             "spread": "{depth.0}",
-            "color": "{core.grey.900a50}",
+            "color": "rgba(25, 41, 71, 0.04)",
             "type": "dropShadow"
           }
         ],
@@ -1033,10 +1033,10 @@
       "sm": {
         "value": {
           "x": "{depth.0}",
-          "y": "{depth.200}",
-          "blur": "{blur.200}",
+          "y": "2px",
+          "blur": "4px",
           "spread": "{depth.0}",
-          "color": "{core.grey.900a50}",
+          "color": "rgba(25, 41, 71, 0.06)",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -1044,10 +1044,10 @@
       "md": {
         "value": {
           "x": "{depth.0}",
-          "y": "{blur.200}",
-          "blur": "{blur.400}",
+          "y": "4px",
+          "blur": "8px",
           "spread": "{depth.0}",
-          "color": "{core.grey.900a50}",
+          "color": "rgba(25, 41, 71, 0.08)",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -1055,10 +1055,10 @@
       "ml": {
         "value": {
           "x": "{depth.0}",
-          "y": "{depth.400}",
-          "blur": "24px",
+          "y": "6px",
+          "blur": "16px",
           "spread": "{depth.0}",
-          "color": "{core.grey.900a50}",
+          "color": "rgba(25, 41, 71, 0.10)",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -1067,10 +1067,10 @@
         "value": [
           {
             "x": "{depth.0}",
-            "y": "{depth.800}",
-            "blur": "{depth.800}",
+            "y": "8px",
+            "blur": "24px",
             "spread": "{depth.0}",
-            "color": "{core.grey.900a50}",
+            "color": "rgba(25, 41, 71, 0.12)",
             "type": "dropShadow"
           }
         ],
@@ -1079,10 +1079,10 @@
       "xl": {
         "value": {
           "x": "{depth.0}",
-          "y": "{depth.1200}",
-          "blur": "48px",
+          "y": "12px",
+          "blur": "32px",
           "spread": "{depth.0}",
-          "color": "{core.grey.900a50}",
+          "color": "rgba(25, 41, 71, 0.16)",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -1102,7 +1102,14 @@
       }
     },
     "dropdown menu": {
-      "value": "{shadow.drop.xl}",
+      "value": {
+        "x": "{depth.0}",
+        "y": "{depth.0}",
+        "blur": "{blur.0}",
+        "spread": "{depth.0}",
+        "color": "{core.white.a0}",
+        "type": "dropShadow"
+      },
       "type": "boxShadow"
     },
     "tab-bar": {
@@ -1145,7 +1152,14 @@
       }
     },
     "datepicker": {
-      "value": "{shadow.drop.md}",
+      "value": {
+        "x": "{depth.0}",
+        "y": "{depth.0}",
+        "blur": "{blur.0}",
+        "spread": "{depth.0}",
+        "color": "{core.white.a0}",
+        "type": "dropShadow"
+      },
       "type": "boxShadow"
     },
     "tooltip": {
@@ -5574,7 +5588,7 @@
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.disabled.on-brand-secondary}",
+            "value": "{core.grey.300}",
             "type": "color"
           },
           "selected": {

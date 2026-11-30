@@ -218,3 +218,43 @@ Final component mapping:
 - Approved local typography: Question Akshar Regular 17/24 tracking 0; Answer Akshar Light 17/24 tracking 0; Number Akshar Light 13/16 tracking -0.2. The cloned Question and Number still carry source Tokens Studio metadata text.ml-strong/text.sm-strong respectively, which resolve differently in JSON. These local visual overrides are NOT encoded by a JSON token change and can be reset by reapplying those composites. Use existing primitive references for these layer properties or reconcile layer bindings before a full token reapply; do not claim token synchronization alone reproduces the typography.
 
 This commit records Figma component application instructions only. It neither exports Figma layers nor changes shared typography, color or radius tokens. New 7slots and Winnita token JSON files remain byte-identical to the preceding commit.
+
+## 2026-11-30 — Approved Winnita shadow scale and Datepicker fixes
+
+11 existing token objects changed, no new paths. Only V2/Winnita new.json and documentation. The approved new light-theme proposal is intentionally not an exact copy of production: retain a usable subtle shadow scale.
+
+shadow.drop.xs/sm/md/ml/lg/xl: x=0, y=1/2/4/6/8/12px, blur=2/4/8/16/24/32px, spread=0, rgba(25, 41, 71, alpha) at 0.04/0.06/0.08/0.10/0.12/0.16. Retained original object/array shapes and existing names/types. Generic depth, blur and core color tokens unchanged.
+
+shadow.datepicker and shadow.dropdown menu now use an explicit zero-size transparent shadow referencing core.white.a0 (existing Tokens Studio alpha modifier = 0). Their former drop.md/drop.xl references are intentionally overridden for the agreed border-only UI. border-radius.datepicker.all/item → core.100 (2px). contextual.datepicker.item.text.disabled → core.grey.300 (#A1A6B0). Datepicker bottom-fill remains unchanged.
+
+Figma preview 70091:77360 has 1px #C6CCE0 outlines around calendar/month-list and no container shadows. These outlines require Figma component stroke bindings to existing border-width.025 and core.grey.200; token JSON alone does not add missing strokes to components. Global dropdown components are not visually re-audited by this export.
+
+Direct consumers retaining the revised base shadow scale:
+- shadow.button.primary.default
+- shadow.button.primary.hover
+- shadow.button.primary.active
+- shadow.button.primary.disabled
+- shadow.button.tertiary.default
+- shadow.button.tertiary.hover
+- shadow.button.tertiary.disabled
+- shadow.button.tertiary.active
+- shadow.button.secondary.default
+- shadow.button.secondary.disabled
+- shadow.button.secondary.hover
+- shadow.button.secondary.active
+- shadow.button.static.default
+- shadow.button.static.disabled
+- shadow.button.static.hover
+- shadow.button.static.active
+- shadow.button.ghost-popup.default
+- shadow.button.ghost-popup.disabled
+- shadow.button.ghost-popup.active
+- shadow.popup
+- shadow.segment-control.item.fill.active
+- shadow.popover
+- shadow.homepage.collections
+- shadow.homepage.slider.payment-block
+- shadow.bonus.Slade
+- shadow.notification
+
+Validation: identical 1674 paths/types across V2 brands; exact 11-token change whitelist; all references including modifier metadata checked for missing targets/cycles; core.white.a0 alpha-zero modifier verified; 7slots SHA256 unchanged (78ad3a25594f6cff6687a92d4fed030057fa765d73c0e5a5c62a59b02b12048d). No shared core, typography, production themes or activation files changed. Existing special-effect shadows outside the drop scale are preserved. Prior Link/Toggle-button preview color proposals are not included.
