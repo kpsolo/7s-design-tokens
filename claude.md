@@ -151,3 +151,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Prepared Winnita heading.ml Regular400 at22/24; includes desktop-menu inherited role. 7slots unchanged; not pushed.
 
 * 2026-11-30: heading.ml Regular400 approved for GitHub export; previous local status superseded.
+
+* 2026-11-30: Exported Winnita blue footer through7 existing contextual roles and core aliases; light footer links/text and SEO fade, no core/shared semantic/7slots changes. Language arrow remap saved in Figma. Branding placeholders remain.

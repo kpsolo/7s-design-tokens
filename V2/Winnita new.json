@@ -3100,12 +3100,12 @@
     "footer": {
       "block": {
         "fill": {
-          "value": "{core.grey.900a40}",
+          "value": "{core.brand-60.400}",
           "type": "color"
         }
       },
       "fill": {
-        "value": "{core.brand-60.700}",
+        "value": "{core.brand-60.600}",
         "type": "color"
       },
       "border": {
@@ -3120,7 +3120,7 @@
       },
       "social": {
         "fill": {
-          "value": "{core.white.a8}",
+          "value": "{core.brand-60.400}",
           "type": "color"
         },
         "icon": {
@@ -3137,11 +3137,11 @@
       "block-links": {
         "link": {
           "default": {
-            "value": "{semantic.link.default.default}",
+            "value": "{core.brand-30.50}",
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.link.default.hover}",
+            "value": "{core.white.a100}",
             "type": "color"
           }
         }
@@ -3152,7 +3152,7 @@
       },
       "text": {
         "secondary": {
-          "value": "{core.brand-30.600}",
+          "value": "{core.white.a70}",
           "type": "color"
         },
         "primary": {
@@ -3161,7 +3161,7 @@
         }
       },
       "text-overlay": {
-        "value": "linear-gradient(180deg, rgba(27, 24, 19, 0.00) 0%, #1B1813 100%)",
+        "value": "linear-gradient(180deg, {core.white.a0} 0%, {core.brand-60.600} 100%)",
         "type": "color"
       }
     },

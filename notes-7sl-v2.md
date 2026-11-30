@@ -302,3 +302,11 @@ Validated 11 changed token objects restricted to filter item roles and its radiu
 Approved heading.ml fontWeight Semibold600 → Regular400. Existing font family Teko, scale-5=22px, line-height lg=24px unchanged. All existing consumers, including header.desctop.menu-items alias, inherit400. No core, schema or 7slots changes. Figma preview70125:87894 already shows Regular. Prepared locally; not pushed.
 
 Heading.ml Regular change approved for export. Verified sole token difference is fontWeight, resolves400 at22/24; 7slots byte-identical. Supersedes local/not-pushed status above.
+
+## 2026-11-30 — Approved Winnita blue footer context palette
+
+Figma preview70125:87894 on Footer page27973:135825. Seven existing contextual.footer token changes: fill → core.brand-60.600 (#243464); block.fill/social.fill → core.brand-60.400 (#344E84); block-links.link.default → core.brand-30.50 (#EBF1FF), hover → core.white.a100; text.secondary → core.white.a70; text-overlay gradient core.white.a0 → core.brand-60.600. Heading/text.primary already use core.brand-30.50. All colors sourced from existing core, no core or shared semantic edits. This is the approved nearest-core preview, not exact production #1A3271.
+
+Figma-only component assignments: SEO heading and secondary text use footer.heading/text.secondary, primary text uses footer.text.primary; text links and language dropdown arrow use footer.block-links.link.default/hover. Language arrow ID I70124:86394;46908:334561;9012:2130. Previously inherited generic light-page colors must not be globally overridden. Local social button backgrounds should bind footer.social.fill rather than shared header roles. Preview still contains 7slots logo/content placeholders; no branding asset replacement in this token export.
+
+Validation:1674 identical paths/types, exact seven-token whitelist within footer contexts, complete references incl alpha modifiers valid, unchanged core/semantic and 7slots bytes. No new tokens. Layer remaps are stored in Figma, not by token JSON.
