@@ -112,3 +112,19 @@ Approved Figma preview `70066:79384`: all 15 Chips and 3 Tag variants use radius
 Akshar Medium 500 is already provided by main and existing text.md-strong/text.sm-strong composites in Winnita. No shared typography values need changing. The Figma preview fixes local font-family overrides and assigns the existing typography paths to previously unbound Chips labels. These Figma layer bindings are not stored in this JSON token repository.
 
 Validation: only two Winnita token values changed, identical 1674 paths/types across brands, recursive references checked; 7slots, typography and previously approved colors unchanged.
+
+## 2026-11-30 — Approved Winnita Accordion and bullet
+
+Visual preview 70076:78115; new source 70066:79652; legacy FAQ 70066:79658. Default/open/content states preserved.
+
+Three existing Winnita token changes: contextual.accordion.background.fill = #ECF4FF; contextual.bullet.fill.default = #DCE7F5; border-radius.bullet → border-radius.input.md (2px). No new paths. 7slots, shared card radius and typography unchanged. Shared bullet consumers in Winnita inherit its updated fill/radius.
+
+Required Figma component configuration (not stored or applied by token JSON):
+- Accordion radius: rebind card.general to existing border-radius.input.md = 2. Shared card.general remains 12.
+- Question: existing primitives main=Akshar, Regular, font-size.17px, lg=24px, letter-spacing.0px. Foreground semantic.text.default.heading #313644. Do not change text.ml-strong globally.
+- Answer: existing text.md (Akshar Light 17/24, tracking 0), foreground core.grey.700 #14213A.
+- Number: existing text.sm (Akshar Light 13/16, tracking -0.2). Number and Point foreground semantic.text.default.heading #313644; Point previously used semantic.icon.banner-cart.primary.
+- Right dropdown wrapper: 20×20, padding 2, radius border-radius.bullet and fill contextual.bullet.fill.default, matching the left number badge. Arrow #525D72 remains local preview color; no arrow-specific token added.
+- Desktop width 560; padding top/right/bottom 12, left 16; gap 16; closed height 48; open/content Hug height (112/220 for current samples). Preserve nested instances, arrow direction and content slot. Mobile variant not included in this preview.
+
+Token JSON alone does not export local Figma font, layout or binding edits. Apply these component instructions together with the token update to reproduce the approved preview.

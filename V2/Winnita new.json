@@ -264,7 +264,7 @@
       "type": "borderRadius"
     },
     "bullet": {
-      "value": "{border-radius.core.100}",
+      "value": "{border-radius.input.md}",
       "type": "borderRadius"
     },
     "popover": {
@@ -3414,7 +3414,7 @@
       },
       "background": {
         "fill": {
-          "value": "{core.brand-60.600}",
+          "value": "#ECF4FF",
           "type": "color"
         }
       }
@@ -3448,7 +3448,7 @@
     "bullet": {
       "fill": {
         "default": {
-          "value": "{core.white.a8}",
+          "value": "#DCE7F5",
           "type": "color"
         },
         "small": {
