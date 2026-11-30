@@ -137,3 +137,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved Winnita soft drop shadow scale (4–16% alpha), border-only Datepicker/dropdown shadow overrides, 2px Datepicker radius aliases and visible disabled date text. 11 existing tokens updated; 7slots unchanged. Component stroke instructions and consumer list in notes-7sl-v2.md.
 
 * 2026-11-30: Approved dropdown hover via existing slate-4/core.brand-30.50 at 65% alpha and core-white dropdown fade; no new tokens or 7slots changes. See notes-7sl-v2.md.
+
+* 2026-11-30: Prepared Winnita existing scale and text line-height alignment: xs13/16, sm16/20, md17/24; buttons size13/16/17 through scale. No new paths; weights/casing preserved; Figma helper remap and button line-height visual check pending. 7slots unchanged, not pushed.
+
+* 2026-11-30: Approved final Winnita typography export, 19 existing tokens: new scale, base text size/line roles, button scale refs and line-height fixes for medium button/heading.ml/registration. Desktop menu inherits heading.ml. Schema1674 and 7slots preserved; Figma helper remapping outstanding. Supersedes local/not-pushed status above.

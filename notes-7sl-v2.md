@@ -264,3 +264,17 @@ Validation: identical 1674 paths/types across V2 brands; exact 11-token change w
 Preview 70099:82376. Hover contextual.dropdown-menu.item.fill.hover now references semantic.background.slate-4 → core.brand-30.50 (#EBF1FF) with the existing Tokens Studio alpha modifier mechanism at 0.65; over white this rounds to #F2F6FF. Selected remains opaque slate-4. No shared semantic/core values changed and no new paths. Modifier is intentional: the hover fill is translucent, so it composites differently on non-white surfaces.
 
 Existing contextual.dropdown-menu.ovelray-fill retains its original spelling and gradient geometry but switches dark brand-60 stops to core.white.a0/core.white.a100. All dropdown item text/icon/surface/border roles already resolve through semantic/core references. Figma preview keeps token assignments; raw appearance alone does not update exported token JSON. 7slots unchanged. Approved for export; validated 1674 paths/types, two-token whitelist, alias graph and #F2F6FF white-surface composite.
+
+## 2026-11-30 — Approved Winnita base text scale and line-height alignment (local)
+
+No new tokens. scale-1…8 = 13/16/17/20/22/24/28/34px. Existing text.xs/xs-strong/xs-stronger use scale-1 and xs (13/16); text.sm variants use scale-2 and ml (16/20); text.md variants use scale-3 and lg (17/24). Existing weights, tracking and casing unchanged. Button-small/medium/large font sizes use scale-1/2/3 (13/16/17); approved button line-height, weight, casing and tracking unchanged. Header/large text scale consumers follow the new scale but have not been visually approved anew. No special-size migration or fixed-size token additions.
+
+Input helper layers using text.sm must be remapped to the appropriate 13px text.xs role to preserve prior size; this JSON update does not modify Figma assignments. text.xs retains its existing weight/tracking, so exact Light13/16 tracking -0.2 helper preservation needs separate layer binding review. Button-medium now has size16/line15 as previously agreed to change sizes only; inspect clipping in the next visual review. These limitations are not silently changed through unrelated foundation tokens.
+
+Validation: token paths/types unchanged, all nine base text roles resolve to expected size/line pairs, non-size/non-line typography fields and button line-heights preserved, 7slots byte-identical. Prepared locally, not pushed.
+
+### Final typography export
+
+User approved immediate GitHub export. Corrected existing line-height aliases: text.button-medium → sm (16/16), heading.ml → lg (22/24), complete-registration-btn → ml (17/20). header.desctop.menu-items already aliases heading.ml and inherits22/24 without modifying its reference. Supersedes prior size16/line15 warning. Validated 19 changed existing tokens, 1674 identical paths/types, complete reference graph, zero new tokens and byte-identical 7slots. Colors/radii/shadows unchanged.
+
+Figma helper remap is still separate: text.sm now16/20;13/16 helpers should use text.xs with reviewed weight/tracking (existing text.xs Regular differs from prior Light helper). No Figma layers changed by this commit. Upper heading scale consumers and compact special display lines are not fully visually audited. This section supersedes earlier local/not-pushed status for this typography package.
