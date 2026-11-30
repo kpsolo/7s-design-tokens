@@ -135,3 +135,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Final Accordion Winnita preview 70082:78104 approved: arrows/Point use semantic.icon.default.primary; dropdown stays full radius; bullet/card stay 2. Existing JSON already matches colors/radii. Updated component instructions and documented local typography binding limitation; no token changes.
 
 * 2026-11-30: Approved Winnita soft drop shadow scale (4–16% alpha), border-only Datepicker/dropdown shadow overrides, 2px Datepicker radius aliases and visible disabled date text. 11 existing tokens updated; 7slots unchanged. Component stroke instructions and consumer list in notes-7sl-v2.md.
+
+* 2026-11-30: Approved dropdown hover via existing slate-4/core.brand-30.50 at 65% alpha and core-white dropdown fade; no new tokens or 7slots changes. See notes-7sl-v2.md.

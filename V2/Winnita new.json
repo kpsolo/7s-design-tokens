@@ -4759,9 +4759,18 @@
             "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
           },
           "hover": {
-            "value": "{semantic.background.slate-1}",
+            "value": "{semantic.background.slate-4}",
             "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "description": "Winnita dropdown hover: 65% of semantic.background.slate-4 (core.brand-30.50); composites to #F2F6FF on white. Selected retains opaque slate-4.",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.65",
+                  "space": "lch"
+                }
+              }
+            }
           }
         },
         "text": {
@@ -4854,7 +4863,7 @@
         "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
       },
       "ovelray-fill": {
-        "value": "linear-gradient(180deg, {core.brand-60.700a0} 0%, {core.brand-60.700} 50%)",
+        "value": "linear-gradient(180deg, {core.white.a0} 0%, {core.white.a100} 50%)",
         "type": "color"
       }
     },

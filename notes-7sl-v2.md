@@ -258,3 +258,9 @@ Direct consumers retaining the revised base shadow scale:
 - shadow.notification
 
 Validation: identical 1674 paths/types across V2 brands; exact 11-token change whitelist; all references including modifier metadata checked for missing targets/cycles; core.white.a0 alpha-zero modifier verified; 7slots SHA256 unchanged (78ad3a25594f6cff6687a92d4fed030057fa765d73c0e5a5c62a59b02b12048d). No shared core, typography, production themes or activation files changed. Existing special-effect shadows outside the drop scale are preserved. Prior Link/Toggle-button preview color proposals are not included.
+
+## 2026-11-30 — Approved dropdown hover and fade through existing core palette
+
+Preview 70099:82376. Hover contextual.dropdown-menu.item.fill.hover now references semantic.background.slate-4 → core.brand-30.50 (#EBF1FF) with the existing Tokens Studio alpha modifier mechanism at 0.65; over white this rounds to #F2F6FF. Selected remains opaque slate-4. No shared semantic/core values changed and no new paths. Modifier is intentional: the hover fill is translucent, so it composites differently on non-white surfaces.
+
+Existing contextual.dropdown-menu.ovelray-fill retains its original spelling and gradient geometry but switches dark brand-60 stops to core.white.a0/core.white.a100. All dropdown item text/icon/surface/border roles already resolve through semantic/core references. Figma preview keeps token assignments; raw appearance alone does not update exported token JSON. 7slots unchanged. Approved for export; validated 1674 paths/types, two-token whitelist, alias graph and #F2F6FF white-surface composite.
