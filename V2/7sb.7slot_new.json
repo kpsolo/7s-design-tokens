@@ -3112,16 +3112,16 @@
         }
       },
       "heading": {
-        "value": "{core.brand-30.50}",
+        "value": "{semantic.text.default.heading}",
         "type": "color"
       },
       "text": {
         "secondary": {
-          "value": "{core.brand-30.600}",
+          "value": "{semantic.text.default.secondary}",
           "type": "color"
         },
         "primary": {
-          "value": "{core.brand-30.50}",
+          "value": "{semantic.text.default.primary}",
           "type": "color"
         }
       },

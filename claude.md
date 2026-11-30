@@ -153,3 +153,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: heading.ml Regular400 approved for GitHub export; previous local status superseded.
 
 * 2026-11-30: Exported Winnita blue footer through7 existing contextual roles and core aliases; light footer links/text and SEO fade, no core/shared semantic/7slots changes. Language arrow remap saved in Figma. Branding placeholders remain.
+
+* 2026-11-30: Explicitly approved local correction of3 7slots contextual.footer text aliases to existing semantic values, enabling uniform footer bindings while preserving original generic-text appearance. No core/buttons/inputs/Winnita changes. Not pushed.
+
+* 2026-11-30: Approved3 7slots footer aliases for export; social/radius remaps live in Figma working copies. For future7slots adaptations, document before/after bindings and visual impact in a visible Figma annotation by the source component.
