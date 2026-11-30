@@ -121,3 +121,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-27: Approved Winnita button dimensions and spacing exported; new 7slots/Winnita V2 token schemas aligned at 1674 paths/types. 7slots existing resolved values are preserved, with Ghost text aliases routed through semantic.
 
 * 2026-11-30: Approved Winnita inputs mapped to 24 existing tokens (19 colors, 2 radii, active border width, text.sm/text.md). 1674 paths retained; new 7slots, buttons and Selection-block tokens unchanged.
+
+* 2026-11-30: Approved Winnita Chips & Tags light palette exported to 21 existing contextual color tokens. 1674 paths retained; typography, geometry and 7slots unchanged.

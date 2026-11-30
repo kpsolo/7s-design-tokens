@@ -94,3 +94,13 @@ Approved visual: Figma `70039:92321`; final report `70047:77114`; old production
 Preserved: 40/48 input height roles, all other geometry tokens, core/semantic definitions, input placeholder.invert scenarios, button tokens, selection-controls/Selection-block tokens, and the complete 7slots V2 file. White hover is the explicitly chosen new visual, although the old export has #F8F8F9. New standalone red error text is preserved instead of the old colored error strip.
 
 Validation: 1674 paths/types retained and equal across new 7slots/Winnita; full recursive alias graph checked with no missing targets/cycles; exact resolved typography, hover/focus color and border width assertions; approved change whitelist; byte-identical 7slots file. Shared text.sm/text.md have no direct consumers in other JSON token values, but Figma can apply them directly outside inputs: those brand-level style consumers are intentionally affected and have not all been visually audited. No production themes, metadata or activation settings changed.
+
+## 2026-11-30 — Approved Winnita Chips & Tags
+
+Source: approved isolated Figma preview `70063:79090`, 15 Chips and 3 Tag variants. Updated only 21 existing contextual.chips/contextual.tag color token objects in V2/Winnita new.json.
+
+- Chips Normal/Static: default border aliases the existing neutral border #C6CCE0; hover/active border uses the existing blue role #0A5AC9. Default/hover text is #192947 and active text is #0A5AC9. Default/hover icons #525252; active icons #0A5AC9. Fills remain transparent.
+- Tag: default/hover borders #0A5AC9; disabled border #C6CCE0. Hover fill reuses core.brand-30.500a10 (blue at alpha 0.1). Existing text states #313644/#A1A6B0 remain unchanged; disabled close icon is rgba(161, 166, 176, 0.5).
+- Existing main=Akshar and text.md-strong/text.sm-strong retain Medium 500. No typography values changed. Chips heights 32 and radius 8; Tag height 24 and radius 4 remain unchanged. Hug behavior and frame background are Figma properties, not new JSON tokens.
+
+Validation: 1674 identical paths/types across 7slots and Winnita, no new/deleted tokens, no missing references/cycles, expected resolved colors and 10% blue hover, whitelist restricted to Chips/Tag color roles. Complete 7slots file, core/semantic, typography, geometry, input/button/selection tokens, production themes and activation settings remain unchanged.
