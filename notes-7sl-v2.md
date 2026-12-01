@@ -384,3 +384,10 @@ Current Toast70215:726791: all8 Action/Simple cards now use contextual.notificat
 Preview70226:16928 below source47117:7573, with Mobile70226:16930 and Desktop70226:16934 variants. Existing contextual.notifications.fill resolves #EBF1FF; borderColor assigned contextual.notifications.border (#C6CCE0), borderWidth assigned border-width.025 (1px Inside); border-radius.toast&cookies already resolves2px; shadow.notification resolves no visible shadow. Existing text.sm supplies Akshar Light300,16/20; text.button-small supplies Akshar Medium500,13/16 uppercase. Primary button fill #39CC59,22px height and pill radius retained through existing button tokens. No separate content heading exists. Text, cookie icon and original layout retained; visual preview verified.
 
 No token values or paths needed changing: required definitions were already exported in earlier notification/button commits. This commit records approval and Figma-only stroke assignments.7slots source and JSON remain unchanged. GitHub synchronization does not add a missing stroke to source or newly duplicated components automatically.
+
+
+## 2026-12-01 — Approved Winnita Sticky notification preview
+
+Preview70230:16951 based on70228:740753. Ten existing token aliases updated: sticky-notifications.fill.default → core.grey.500 (#313644); fill.error → core.validation.danger.a20 (20% existing danger color). Success already references core.brand-10.100 (#D9F5E0). All utility-button border/text states → core.white.a100, except disabled → core.white.a50. Core and7slots unchanged; no new paths. Graphite is the nearest selected existing core shade, not exact old-reference #202830.
+
+Figma-only assignments: strip copy uses white text and envelope treatment; both badge outer rings now borderColor → core.white.a100, preserving red centers. Body Akshar Light and utility text Medium; success/error radius2. Existing generic static text roles must not be globally recolored for the dark strip. These layer assignments are saved in Figma; token JSON cannot remap source instances automatically. Preview-only Cyrillic button samples retain their text. No original7slots component changes.

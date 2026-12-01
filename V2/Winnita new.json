@@ -5998,7 +5998,7 @@
     "sticky-notifications": {
       "fill": {
         "default": {
-          "value": "{core.brand-60.100}",
+          "value": "{core.grey.500}",
           "type": "color"
         },
         "success": {
@@ -6006,7 +6006,7 @@
           "type": "color"
         },
         "error": {
-          "value": "{core.validation.danger.600}",
+          "value": "{core.validation.danger.a20}",
           "type": "color",
           "$extensions": {
             "studio.tokens": {
@@ -6548,44 +6548,44 @@
     "utility-button": {
       "border": {
         "default": {
-          "value": "{core.grey.900}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "hover": {
-          "value": "{core.grey.500}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "active": {
-          "value": "{core.grey.400}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "disabled": {
-          "value": "{core.grey.300}",
+          "value": "{core.white.a50}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         }
       },
       "text": {
         "default": {
-          "value": "{core.grey.900}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "hover": {
-          "value": "{core.grey.500}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "active": {
-          "value": "{core.grey.400}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         },
         "disabled": {
-          "value": "{core.grey.300}",
+          "value": "{core.white.a50}",
           "type": "color",
           "description": "Utility button used exclusively for sticky notifications. Not part of the standard button hierarchy."
         }
