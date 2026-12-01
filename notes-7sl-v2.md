@@ -396,3 +396,10 @@ Figma-only assignments: strip copy uses white text and envelope treatment; both 
 ## 2026-12-01 — Sticky badge ring follows strip background
 
 User corrected the white-ring interpretation. Both badge outer strokes in preview70230:16951 now use contextual.sticky-notifications.fill.default (#313644), matching the strip and visually cutting the white button border around the red dot. Red center and utility button white border remain unchanged. This supersedes the white core.white.a100 badge-ring instruction above. Figma IDs: I70230:16966;60574:1112449;60574:1112455 and I70230:16967;60574:1112455. Existing JSON already supplies the required fill.default value, so this is a Figma binding-only correction; no token JSON, core or7slots changes.
+
+
+## 2026-12-01 — Current Sticky notification bindings corrected after duplication
+
+Current Winnita copy70228:740848 replaced the earlier preview. Strip text I70228:740863;60574:1112446 now uses core.white.a100 instead of semantic.text.static.secondary. Envelope vector fill/stroke assignments use core.white.a100. Both badge outer borders use contextual.sticky-notifications.fill.default, matching the dark strip; red centers retained. Utility-button showcase set70228:740850 fill is also assigned contextual.sticky-notifications.fill.default. Success/Error status and close vectors use existing core.grey.700 for dark contrast. Screenshot verified with white strip text/envelope, dark badge ring, dark utility backdrop and readable status icons.
+
+These are Figma layer assignments, not missing JSON definitions: no token value, core, schema or7slots changes. GitHub synchronization alone cannot replace inherited bindings on freshly duplicated components. This commit documents the corrected current copy; prior deleted-preview IDs are historical.
