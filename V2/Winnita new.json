@@ -1796,7 +1796,7 @@
       "tertiary": {
         "fill": {
           "default": {
-            "value": "{semantic.background.brand.tertiary.default}",
+            "value": "{core.white.a0}",
             "type": "color"
           },
           "hover": {
