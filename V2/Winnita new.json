@@ -7247,7 +7247,7 @@
     "sm": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Semibold}",
+        "fontWeight": "{Regular}",
         "fontSize": "{scale-4}",
         "lineHeight": "{ml}",
         "letterSpacing": "0%",
