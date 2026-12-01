@@ -159,3 +159,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-11-30: Approved3 7slots footer aliases for export; social/radius remaps live in Figma working copies. For future7slots adaptations, document before/after bindings and visual impact in a visible Figma annotation by the source component.
 
 * 2026-12-01: Approved Winnita disabled checkbox/radio/toggle mapped to existing grey50/100/200 through14 contextual roles; core and7slots JSON unchanged. Figma-only checkbox hover binding fix and annotation documented in notes-7sl-v2.md.
+
+* 2026-12-01: Documented completed92-instance Old→New list migration and deletion of4 unused Old variants. Latest Winnita bullet binding uses semantic.icon.default.primary (#525252). Figma-only assignments; no token JSON/core changes.

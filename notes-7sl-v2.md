@@ -324,3 +324,11 @@ Preview70156:415992, old reference70158:416148.14 existing contextual disabled c
 Figma binding correction: selected hover checkbox check-mark wrapper border uses contextual.selection-controls.controls.checkbox.border.selected.hover instead of radio-button.border.selected.hover. Applied in Winnita copy and explicitly approved original7slots layer46964:328671. This removes stray green wrapper border, without changing check glyph or checkbox fill/size. Annotation70163:1067 on Forms page. This is a Figma assignment fix, not a JSON value edit.
 
 Validation: exact14 disabled-role whitelist,1674 identical paths/types across V2 brands, complete reference graph checked, core and7slots byte-identical.
+
+## 2026-12-01 — List item migration and Winnita bullet binding
+
+Figma-only migration:92 live Old instances replaced with New (9 Number,83 Bullet). Original text, numbers, widths and parent placement verified against backup. No source hyperlinks found.20 email rows grew2px due to new marker minimum height.97 additional API references belong to detached deleted branches without a PAGE; these were excluded. Four unused Old component variants (two7slots/twoWinnita) then deleted after confirming no live uses. No JSON value or core changes required. Backup and verification are in workspace outputs/list-old-new-live-backup-2026-12-01.json and list-old-new-verification-2026-12-01.json.
+
+Latest Winnita copy70187:102886: ellipse I70187:102891;60267:100175 now uses semantic.icon.default.primary instead of semantic.icon.banner-cart.primary, resolving core.grey.400 #525252. Previous edited copies were replaced by user; the fix was applied again to the actual current copy and visually checked on white. This layer binding is saved in Figma; GitHub token JSON cannot apply it to a new clone automatically. Source7slots bullet binding remains unchanged.
+
+This commit documents the completed Figma work only. Token files, core and theme activation remain unchanged.
