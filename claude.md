@@ -171,3 +171,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Restored Toast source and current Winnita copy border bindings: contextual.notifications.border + border-width.025 (Inside1px), all16 variants verified. 7slots outline remains transparent; Winnita #C6CCE0. Figma-only correction documented; no token JSON changes.
 
 * 2026-12-01: Approved Winnita contextual.button.tertiary.fill.default → core.white.a0 (transparent). One existing token only; borders/text/geometry/other states/core/7slots unchanged. Blue Toast/Popover preview surfaces remain Figma-only.
+
+* 2026-12-01: Approved light-blue Toast/Popover notification fill exported: contextual.notifications.fill → core.brand-30.50 (#EBF1FF). Supersedes Figma-only background status; one existing Winnita token, no core/7slots changes.
