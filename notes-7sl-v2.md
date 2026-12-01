@@ -332,3 +332,9 @@ Figma-only migration:92 live Old instances replaced with New (9 Number,83 Bullet
 Latest Winnita copy70187:102886: ellipse I70187:102891;60267:100175 now uses semantic.icon.default.primary instead of semantic.icon.banner-cart.primary, resolving core.grey.400 #525252. Previous edited copies were replaced by user; the fix was applied again to the actual current copy and visually checked on white. This layer binding is saved in Figma; GitHub token JSON cannot apply it to a new clone automatically. Source7slots bullet binding remains unchanged.
 
 This commit documents the completed Figma work only. Token files, core and theme activation remain unchanged.
+
+## 2026-12-01 — Approved Winnita button loader white (local)
+
+Preview70197:132930. Existing contextual.loader.button reference changed core.grey.800 → core.white.a100 (#FFFFFF), matching filled green/red button labels. Default loader stays core.brand-10.500 (#39CC59), dark-surface loader stays core.white.a100. Only one token object changes, no new paths, no core/7slots edits. Existing Figma animation/template arcs were assigned contextual.loader.default where unbound, preserving geometry. Preview backgrounds are demonstration-only, not loader component fills. Token change prepared locally, not pushed.
+
+Loader button change approved for GitHub export; verified exactly one token difference and unchanged7slots. Supersedes local/not-pushed status.

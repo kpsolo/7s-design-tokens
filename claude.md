@@ -161,3 +161,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Approved Winnita disabled checkbox/radio/toggle mapped to existing grey50/100/200 through14 contextual roles; core and7slots JSON unchanged. Figma-only checkbox hover binding fix and annotation documented in notes-7sl-v2.md.
 
 * 2026-12-01: Documented completed92-instance Old→New list migration and deletion of4 unused Old variants. Latest Winnita bullet binding uses semantic.icon.default.primary (#525252). Figma-only assignments; no token JSON/core changes.
+
+* 2026-12-01: Prepared Winnita contextual.loader.button → core.white.a100; default/dark loader roles unchanged. One existing token, no core/7slots changes; not pushed.
+
+* 2026-12-01: White Winnita button loader approved for GitHub export.

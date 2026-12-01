@@ -6331,7 +6331,7 @@
     },
     "loader": {
       "button": {
-        "value": "{core.grey.800}",
+        "value": "{core.white.a100}",
         "type": "color"
       },
       "default": {
