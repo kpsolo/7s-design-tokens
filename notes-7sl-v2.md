@@ -374,3 +374,7 @@ Eight Toast cards use their existing contextual.notifications.toast.status.succe
 ## 2026-12-01 — Current Winnita Toast title bindings reapplied
 
 User replaced the previous Toast preview with current copy70215:726791. All8 Action/Simple title layers now reference existing heading.ml instead of text.ml-stronger/text.ml-strong: Teko Regular400,22px font size,24px line height, zero tracking. Body typography is unchanged. Layer IDs:70215:726798,726815,726832,726849,726866,726878,726890,726902 (same70215 prefix). Screenshot verified after reassignment. This is a Figma-only binding correction; heading.ml already has the desired values in GitHub. No token JSON or7slots changes. Git synchronization alone does not remap typography bindings on newly duplicated source components.
+
+## 2026-12-01 — Winnita Toast neutral borders replace status stripes
+
+Current Toast70215:726791: all8 Action/Simple cards now use contextual.notifications.border (#C6CCE0) and border-width.025 (1px), Inside on all four sides. Explicit strokes were restored where missing. Status-colored borders and6px left stripes are superseded for Toast; status icon colors remain unchanged. This does not change the separately previewed image Popover status border. Existing JSON already defines the required border color and width; no token value changes or new paths were needed. The correction is saved as Figma component geometry and Tokens Studio assignments.7slots is unchanged. This commit documents the Figma-only correction; GitHub synchronization cannot create a missing component stroke.
