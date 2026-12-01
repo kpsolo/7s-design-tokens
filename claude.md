@@ -183,3 +183,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Approved Cookies Winnita Mobile/Desktop preview70226:16928 using existing notification fill/border/radius/shadow and text/button tokens. Added stroke assignments in Figma; no token JSON/core/7slots changes required.
 
 * 2026-12-01: Approved Winnita Sticky notification: graphite default, pale error, existing pale success, white utility text/borders (disabled white50) through10 existing aliases. White badge rings saved in Figma. No core/new paths/7slots changes.
+
+* 2026-12-01: Sticky badge outer ring corrected to contextual.sticky-notifications.fill.default, matching strip background around red dot. Supersedes white ring; Figma-only binding, no token JSON/7slots changes.
