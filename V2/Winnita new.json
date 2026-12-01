@@ -1374,7 +1374,14 @@
       }
     },
     "notification": {
-      "value": "{shadow.drop.ml}",
+      "value": {
+        "x": "{depth.0}",
+        "y": "{depth.0}",
+        "blur": "{blur.0}",
+        "spread": "{depth.0}",
+        "color": "{core.white.a0}",
+        "type": "dropShadow"
+      },
       "type": "boxShadow"
     },
     "lottery-tournament": {
@@ -3295,7 +3302,7 @@
     },
     "notifications": {
       "fill": {
-        "value": "{core.brand-60.600}",
+        "value": "{core.white.a100}",
         "type": "color"
       },
       "popover-action": {
@@ -3305,11 +3312,11 @@
         }
       },
       "border": {
-        "value": "{core.white.a0}",
+        "value": "{core.grey.200}",
         "type": "color"
       },
       "close": {
-        "value": "{core.brand-60.100}",
+        "value": "{semantic.icon.default.primary}",
         "type": "color"
       },
       "text": {

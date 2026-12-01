@@ -338,3 +338,11 @@ This commit documents the completed Figma work only. Token files, core and theme
 Preview70197:132930. Existing contextual.loader.button reference changed core.grey.800 → core.white.a100 (#FFFFFF), matching filled green/red button labels. Default loader stays core.brand-10.500 (#39CC59), dark-surface loader stays core.white.a100. Only one token object changes, no new paths, no core/7slots edits. Existing Figma animation/template arcs were assigned contextual.loader.default where unbound, preserving geometry. Preview backgrounds are demonstration-only, not loader component fills. Token change prepared locally, not pushed.
 
 Loader button change approved for GitHub export; verified exactly one token difference and unchanged7slots. Supersedes local/not-pushed status.
+
+## 2026-12-01 — Approved Winnita Toast light surfaces, no shadow
+
+Visual preview70202:16712 based on source47027:141097. Four existing token updates: contextual.notifications.fill → core.white.a100; notifications.border → core.grey.200 (#C6CCE0); notifications.close → semantic.icon.default.primary (#525252); shadow.notification now a zero-size transparent effect referencing core.white.a0. Base shadow.drop scale remains available unchanged.
+
+All eight Action/Simple and Success/Warning/Error/Info variants retained. Status colors and existing typography/radius/button tokens unchanged. Shared notifications roles may also affect other Winnita notification components; those are not newly visually reviewed. Figma cards have1px outline, but original instances lacking a stroke require component stroke setup; JSON cannot add one automatically. Preview small unsupported Proxima Nova badge replaced locally with Akshar Regular while preserving11px size. Original7slots component and token values unchanged.
+
+Validation: exact4-token whitelist,1674matching paths/types, alias graph including alpha-zero modifier checked; core and7slots byte-identical. No new tokens.

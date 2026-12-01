@@ -165,3 +165,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Prepared Winnita contextual.loader.button → core.white.a100; default/dark loader roles unchanged. One existing token, no core/7slots changes; not pushed.
 
 * 2026-12-01: White Winnita button loader approved for GitHub export.
+
+* 2026-12-01: Approved Winnita Toast: white notification fill, neutral border, dark close icon and transparent notification shadow via4 existing tokens. Core/7slots/base shadow scale unchanged; no new paths.
