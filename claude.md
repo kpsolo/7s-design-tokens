@@ -179,3 +179,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Reapplied existing heading.ml to all8 titles in replacement Winnita Toast70215:726791. Figma binding-only correction; GitHub heading values already correct, token JSON/7slots unchanged.
 
 * 2026-12-01: Current Winnita Toast uses neutral contextual.notifications.border (#C6CCE0),1px Inside on all sides; supersedes Toast status borders/left stripes. Status icons preserved. Figma-only correction documented; token JSON and7slots unchanged.
+
+* 2026-12-01: Approved Cookies Winnita Mobile/Desktop preview70226:16928 using existing notification fill/border/radius/shadow and text/button tokens. Added stroke assignments in Figma; no token JSON/core/7slots changes required.

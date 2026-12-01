@@ -378,3 +378,9 @@ User replaced the previous Toast preview with current copy70215:726791. All8 Act
 ## 2026-12-01 — Winnita Toast neutral borders replace status stripes
 
 Current Toast70215:726791: all8 Action/Simple cards now use contextual.notifications.border (#C6CCE0) and border-width.025 (1px), Inside on all four sides. Explicit strokes were restored where missing. Status-colored borders and6px left stripes are superseded for Toast; status icon colors remain unchanged. This does not change the separately previewed image Popover status border. Existing JSON already defines the required border color and width; no token value changes or new paths were needed. The correction is saved as Figma component geometry and Tokens Studio assignments.7slots is unchanged. This commit documents the Figma-only correction; GitHub synchronization cannot create a missing component stroke.
+
+## 2026-12-01 — Approved Winnita Cookies preview
+
+Preview70226:16928 below source47117:7573, with Mobile70226:16930 and Desktop70226:16934 variants. Existing contextual.notifications.fill resolves #EBF1FF; borderColor assigned contextual.notifications.border (#C6CCE0), borderWidth assigned border-width.025 (1px Inside); border-radius.toast&cookies already resolves2px; shadow.notification resolves no visible shadow. Existing text.sm supplies Akshar Light300,16/20; text.button-small supplies Akshar Medium500,13/16 uppercase. Primary button fill #39CC59,22px height and pill radius retained through existing button tokens. No separate content heading exists. Text, cookie icon and original layout retained; visual preview verified.
+
+No token values or paths needed changing: required definitions were already exported in earlier notification/button commits. This commit records approval and Figma-only stroke assignments.7slots source and JSON remain unchanged. GitHub synchronization does not add a missing stroke to source or newly duplicated components automatically.
