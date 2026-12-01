@@ -175,3 +175,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Approved light-blue Toast/Popover notification fill exported: contextual.notifications.fill → core.brand-30.50 (#EBF1FF). Supersedes Figma-only background status; one existing Winnita token, no core/7slots changes.
 
 * 2026-12-01: Approved Winnita popover/toast&cookies radius aliases → core.100 (2px). Existing heading.ml title bindings and status-colored1px/6px-left borders saved in current Figma copies and documented; no new tokens/core/7slots changes.
+
+* 2026-12-01: Reapplied existing heading.ml to all8 titles in replacement Winnita Toast70215:726791. Figma binding-only correction; GitHub heading values already correct, token JSON/7slots unchanged.
