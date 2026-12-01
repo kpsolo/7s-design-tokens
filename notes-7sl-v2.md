@@ -362,3 +362,11 @@ Figma approval previews: Toast70214:16951 and Popover70210:16730; five Tertiary 
 ## 2026-12-01 — Approved Winnita light-blue notification fill exported
 
 contextual.notifications.fill → core.brand-30.50 (#EBF1FF), replacing core.white.a100. Matches production-reference section70205:724894 and approved Toast70214:16951/Popover70210:16730 previews. This supersedes their previous Figma-only background status. Existing Toast/Popover surfaces and pointers bound to this shared role inherit the light-blue fill; other notification consumers of the same role inherit it too. Border, text, buttons, status colors, shadows and radii are unchanged by this export. Exactly one existing token value changed, with a direct existing core alias; no new paths, core edits or7slots changes.
+
+## 2026-12-01 — Approved notification radius2 and heading/status bindings
+
+Existing Winnita border-radius.popover and border-radius.toast&cookies now reference border-radius.core.100 (2) instead of core.300 (8). The shared toast&cookies role also affects its other existing consumers, including Cookies. Exactly two token aliases changed; core, heading definitions and7slots JSON remain unchanged.
+
+Current Figma copies: Toast70215:726275 and Popover70215:726629. All11 notification surfaces were previewed with2px radius; their temporary direct core.100 radius assignments can be rebound to the matching component radius role after sync. Ten title/message layers now use existing heading.ml (Teko Regular400,22/24); body text remains Akshar. These typography assignments are stored in Figma, not introduced as new JSON tokens or changes to shared text composites.
+
+Eight Toast cards use their existing contextual.notifications.toast.status.success/warning/error/info colors for borders. Image Popover uses the existing success role. Geometry is1px top/right/bottom and6px left, Inside. This individual-side stroke geometry is a Figma component setting, not a new token; uniform borderWidth application may reset it and requires component-level review. Popover action surfaces retain the neutral border treatment. Original7slots components were not changed in this package. GitHub stores existing radius values and this record; it cannot apply Figma layer assignments or asymmetric strokes automatically.

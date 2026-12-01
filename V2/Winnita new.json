@@ -268,7 +268,7 @@
       "type": "borderRadius"
     },
     "popover": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius",
       "description": "\n\n\n"
     },
@@ -452,7 +452,7 @@
       }
     },
     "toast&cookies": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "gamehall": {
