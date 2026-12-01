@@ -167,3 +167,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: White Winnita button loader approved for GitHub export.
 
 * 2026-12-01: Approved Winnita Toast: white notification fill, neutral border, dark close icon and transparent notification shadow via4 existing tokens. Core/7slots/base shadow scale unchanged; no new paths.
+
+* 2026-12-01: Restored Toast source and current Winnita copy border bindings: contextual.notifications.border + border-width.025 (Inside1px), all16 variants verified. 7slots outline remains transparent; Winnita #C6CCE0. Figma-only correction documented; no token JSON changes.

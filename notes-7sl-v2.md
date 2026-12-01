@@ -346,3 +346,9 @@ Visual preview70202:16712 based on source47027:141097. Four existing token updat
 All eight Action/Simple and Success/Warning/Error/Info variants retained. Status colors and existing typography/radius/button tokens unchanged. Shared notifications roles may also affect other Winnita notification components; those are not newly visually reviewed. Figma cards have1px outline, but original instances lacking a stroke require component stroke setup; JSON cannot add one automatically. Preview small unsupported Proxima Nova badge replaced locally with Akshar Regular while preserving11px size. Original7slots component and token values unchanged.
 
 Validation: exact4-token whitelist,1674matching paths/types, alias graph including alpha-zero modifier checked; core and7slots byte-identical. No new tokens.
+
+## 2026-12-01 — Toast source border binding restored
+
+Follow-up to the Toast export70f526b: user-created copies lost the outline because the original component had strokes=[] and strokeWeight=0. All8 Action/Simple status variants in original47027:141097 and current Winnita copy70205:355843 now have an Inside1px stroke with Tokens Studio borderColor → contextual.notifications.border and borderWidth → border-width.025. Verified all16 component variants have both assignments and width1.
+
+7slots uses its existing transparent border value, preserving its appearance; Winnita resolves core.grey.200 (#C6CCE0). A visible before/after annotation was added by the original Toast. This supersedes the earlier statement that the original component remained untouched: its border setup is now corrected, while its token values remain unchanged. The assignments are saved in Figma; this commit documents them and does not apply layer bindings through GitHub. No token JSON, core, schema, or theme activation changes are needed.
