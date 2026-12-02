@@ -497,3 +497,8 @@ Obsolete local text-decoration.none NONE workaround discarded without export aft
 ## 2026-12-02 — Tabs Winnita
 
 Approved preview70310:199: active green line (brand-10.500), hover without underline, primary dark hover/active text, secondary default. Light placeholder icons use existing grey200/300/100. Section active blue50, normal/banner dividers use existing semantic divider. Shared badge unchanged. Added identical contextual.tabs.typography path in both brands: 7slots aliases text.md-stronger (same visual); Winnita aliases heading.ml (Teko Regular22/24). Source and preview typography bindings migrated together; source annotation documents binding-only change. Core and all pre-existing 7slots values unchanged.
+
+
+## 2026-12-02 — Static Progress text on white showcase surfaces
+
+Figma section70330:59398, page46674:465714: Static outline value46694:445455 and circle percentage46694:445450 changed fill binding from semantic.text.static.primary to existing semantic.text.static.secondary. In 7slots primary resolves to light grey50 and disappears on white; secondary aliases dark core.grey.900a80. Winnita secondary aliases core.grey.400. Same binding across themes; no core, semantic values, token paths or JSON changes. White showcase rectangles retained. Annotation added beside source. This commit documents Figma bindings only; Git/Token Studio sync cannot apply node remapping by itself.
