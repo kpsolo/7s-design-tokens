@@ -469,3 +469,14 @@ Current Winnita copy70279:694040 initially showed mixed Inter Default and Akshar
 Preview70290:18 based on46674:465763,17variants. Eleven existing progress-bar aliases updated: normal.primary track/container → brand-30.300/100; secondary track/container/border → grey.300/100/200; static track/container → grey.300/100; outline primary/static track/container → brand-30.100/grey.200. All colors reference existing core. Text aliases, geometry, pill radii and7slots unchanged. Shared Primary container/track consumers, including the Scroll specimen, inherit the softer palette. No new paths.
 
 Figma-only preview: text.xs-strong rendered Akshar Regular13/16, two stale radius references progress corrected to border-radius.progress in copy. These source radius bindings and generic text role consumers still require separate source review before global migration. The Links text-decoration NONE workaround is not included in this Progress export.
+
+
+## 2026-12-02 — Local Statuses restoration and Winnita preview (not pushed)
+
+Added11 identical missing context paths to both sets: status.fill.normal five states, content.normal five states, fill.transparency.info. Fill normal states reference existing core validation500, info accent, neutral grey100 in Winnita/brand-30.50 in7slots; normal content white except default grey400. Info transparency uses existing brand-30.500a10. Winnita existing transparency default fill/content corrected to grey50/grey400. No new core colors. Statuses source bindings and visual paints untouched.
+
+Important: original7slots missing-role paints are historical hardcoded shades (#13BE66 green, #FFAA00 warning, #FA1D1D red, #0F87E7 blue, #DBE9FF neutral and #555163 content) and do NOT exactly match current core aliases. Restored7slots definitions are proposals using existing core, not an exact visual preservation claim. Do not push/apply these additions without accepting that difference or resolving an exact-match policy. User was informed; original untouched. Current source snapshot available in tool evidence.
+
+Preview70296:58 contains20variants, Akshar Regular via existing sm/md-strong tokens, radius8 via existing switcher.general role (shared value not modified). Winnita status colors resolved with coloraide LCH math matching Tokens Studio darken/lighten algorithm; no literal colors stored in status JSON. Both sets1689matching paths/types; references valid. The separately pending text-decoration.none NONE workaround remains local and excluded from this package approval. Not pushed.
+
+Statuses restoration approved for GitHub export. User explicitly chose existing core values over exact legacy layer shades;7slots colors will follow its core after Apply. No new/modified core tokens. Radius7slots12px and Winnita8px via existing switcher.general preserved. Prior not-pushed/proposal restriction superseded for this package; Links NONE workaround remains excluded.

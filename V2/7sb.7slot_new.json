@@ -2048,6 +2048,28 @@
             "value": "{core.additionals.validation.info}",
             "type": "color"
           }
+        },
+        "normal": {
+          "default": {
+            "value": "{core.grey.400}",
+            "type": "color"
+          },
+          "success": {
+            "value": "{core.white.a100}",
+            "type": "color"
+          },
+          "warning": {
+            "value": "{core.white.a100}",
+            "type": "color"
+          },
+          "error": {
+            "value": "{core.white.a100}",
+            "type": "color"
+          },
+          "info": {
+            "value": "{core.white.a100}",
+            "type": "color"
+          }
         }
       },
       "fill": {
@@ -2066,6 +2088,32 @@
           },
           "error": {
             "value": "{core.validation.danger.a10}",
+            "type": "color"
+          },
+          "info": {
+            "value": "{core.brand-30.500a10}",
+            "type": "color"
+          }
+        },
+        "normal": {
+          "default": {
+            "value": "{core.brand-30.50}",
+            "type": "color"
+          },
+          "success": {
+            "value": "{core.validation.success.500}",
+            "type": "color"
+          },
+          "warning": {
+            "value": "{core.validation.warning.500}",
+            "type": "color"
+          },
+          "error": {
+            "value": "{core.validation.danger.500}",
+            "type": "color"
+          },
+          "info": {
+            "value": "{core.additionals.validation.info}",
             "type": "color"
           }
         }

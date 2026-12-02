@@ -205,3 +205,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Links source/current Winnita copy legacy native fontFamily/fontWeight bindings removed to avoid conflict with Tokens Studio typography.18current variants verified Akshar and blue link colors; source Inter preserved. Figma-only correction, no JSON changes.
 
 * 2026-12-02: Approved Progress Winnita soft core palette exported via11existing context aliases: blue300/100 primary, grey300/100 secondary/static, readable outline. No core/new paths/7slots edits; Links workaround excluded.
+
+* 2026-12-02: Approved Statuses restoration:11matching context additions per brand, all existing core aliases;2Winnita transparent Default roles neutralized.1689matching paths.7slots historical colors intentionally follow current core on Apply; core and radii untouched. Links workaround excluded.
