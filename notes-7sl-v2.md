@@ -522,3 +522,8 @@ Preview70360:4297 approved. Win radius thumb-games→core100=2 incl nested masks
 ## 2026-12-02 — Winnita thumbnail gradient and white favorite stars
 
 Approved follow-up: Winnita contextual.thumb-games.overlay becomes linear-gradient(0deg, core.brand-30.700 at0%, core.brand-30.600a60 at79.69%, core.brand-30.800a30 at100%). Existing core aliases only; mirrors source7 gradient positions/direction with blue Winnita palette. Replaces prior flat alpha80 overlay. Figma source+current copy70363:174013 favorite star glyphs rebound from semantic.link.default.default to existing semantic.icon.banner-cart.primary, ensuring white on game images/overlay in both brands. Star change is Figma binding-only. Source7 overlay65880:761117 and all7 JSON values unchanged; Core unchanged.
+
+
+## 2026-12-02 — Darker Winnita overlay approved
+
+Approved comparison70372:147: bottom core.brand-60.600 #243464 at100%; middle core.grey.600 #192947 at80%, position79.69%; top core.grey.700 #14213A at70%. Two identical contextual.thumb-games.overlay-stops.middle/top aliases added to both sets for alpha modifiers, avoiding new Core colors and invalid rgba(hex, alpha) syntax. Only Winnita overlay consumes these helpers; 7slots existing tokens unchanged. Typography/radius not modified by this follow-up.

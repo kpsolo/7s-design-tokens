@@ -2821,7 +2821,7 @@
         }
       },
       "overlay": {
-        "value": "linear-gradient(0deg, {core.brand-30.700} 0%, {core.brand-30.600a60} 79.69%, {core.brand-30.800a30} 100%)",
+        "value": "linear-gradient(0deg, {core.brand-60.600} 0%, {contextual.thumb-games.overlay-stops.middle} 79.69%, {contextual.thumb-games.overlay-stops.top} 100%)",
         "type": "color"
       },
       "empty": {
@@ -2861,6 +2861,34 @@
         "demo": {
           "value": "{text.md}",
           "type": "typography"
+        }
+      },
+      "overlay-stops": {
+        "middle": {
+          "value": "{core.grey.600}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.8",
+                "space": "lch"
+              }
+            }
+          }
+        },
+        "top": {
+          "value": "{core.grey.700}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.7",
+                "space": "lch"
+              }
+            }
+          }
         }
       }
     },
