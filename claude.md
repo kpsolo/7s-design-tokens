@@ -197,3 +197,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Approved Winnita Popup: bottom.fill core.brand-30.50, desktop/mobile-top radius roles core.100 (2), mobile bottoms0.7existing aliases; no core/7slots JSON changes. Source bottom radius/Clip content fix annotated70262:149; preview close/bottom/border bindings saved in Figma. Source desktop hardcoded24 vs token16 remains documented for review.
 
 * 2026-12-02: Common heading.lg-stronger binding retained across brands. Winnita value now Teko Regular28/32 uppercase through existing core references; all304bound consumers affected on Winnita Apply.7slots/core/heading.xl unchanged; supersedes brand-specific Popup heading path proposals.
+
+* 2026-12-02: Prepared common Popup source mappings and annotation70277:459.7slots bottom fill/transparent border/white85 close preserve prior source outputs; Winnita transparent bottom/grey border.5existing aliases, no new paths/core changes. Figma source+copy remapped; local token edits not pushed.

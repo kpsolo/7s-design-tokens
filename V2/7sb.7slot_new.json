@@ -5712,16 +5712,16 @@
         }
       },
       "close-icon-fill": {
-        "value": "{core.brand-30.300}",
+        "value": "{core.white.a85}",
         "type": "color"
       },
       "bottom": {
         "fill": {
-          "value": "{core.brand-30.100}",
+          "value": "{core.brand-60.600a60}",
           "type": "color"
         },
         "border": {
-          "value": "{core.brand-30.100}",
+          "value": "{core.white.a0}",
           "type": "color"
         }
       },
