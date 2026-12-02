@@ -452,3 +452,8 @@ Figma source47113:504664 and current copy70267:692335 updated: bottom fill/borde
 
 
 Correction to Popup binding audit: official Tokens Studio Inspect documentation lists borderRadiusTopLeft/TopRight/BottomLeft/BottomRight, not Figma API names topLeftRadius/etc. Earlier individual-corner assignments were invalid for Tokens Studio Apply. Corrected source47113:504664 and latest copy70279:693402, removed invalid shared-data keys and conflicting uniform radius assignments. Top-only stroke now uses borderWidthTop→border-width.025, other three side-width keys→border-width.0.44 property updates; source dark-bottom/white85-close and current Winnita2px screenshot inspected. Annotation70277:459 supplemented. Real plugin Apply remains to be verified after repository sync. See https://docs.tokens.studio/debug/inspect-tokens .
+
+
+## 2026-12-02 — Approved Winnita Links preview
+
+Preview70281:323 below source47108:29858 contains all18 Link variants. Reused existing typography bindings: text.sm/text.md → Akshar Light300,16/20 and17/24; sm-stronger/md-stronger → Medium500. Existing semantic.link.default/accent/static default roles resolve core.brand-30.500 (#0A5AC9), hover roles core.brand-30.300 (#4090FF). Existing link.plain.default/hover decorations retained (none/underline). Showcase background changed to white locally for visual inspection; component labels/content preserved. No new tokens, no changed bindings or token values.7slots source unchanged. Git commit records approval only; current token JSON already supplies the demonstrated styles.

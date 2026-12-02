@@ -199,3 +199,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Common heading.lg-stronger binding retained across brands. Winnita value now Teko Regular28/32 uppercase through existing core references; all304bound consumers affected on Winnita Apply.7slots/core/heading.xl unchanged; supersedes brand-specific Popup heading path proposals.
 
 * 2026-12-02: Prepared common Popup source mappings and annotation70277:459.7slots bottom fill/transparent border/white85 close preserve prior source outputs; Winnita transparent bottom/grey border.5existing aliases, no new paths/core changes. Figma source+copy remapped; local token edits not pushed.
+
+* 2026-12-02: Approved Links Winnita preview70281:323 (18variants) using existing semantic.link.*, text.sm/md stronger variants and link.plain decorations. Documentation-only export; no JSON/new paths/7slots changes.
