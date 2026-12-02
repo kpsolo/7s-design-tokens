@@ -187,3 +187,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-01: Sticky badge outer ring corrected to contextual.sticky-notifications.fill.default, matching strip background around red dot. Supersedes white ring; Figma-only binding, no token JSON/7slots changes.
 
 * 2026-12-01: Current Sticky copy70228:740848 bindings corrected: white strip text/envelope, badge ring and utility backdrop follow strip fill, dark status icons. Figma-only fixes documented; token JSON/core/7slots unchanged.
+
+* 2026-12-02: Sticky copy70236:355 corrected in Figma: white strip text/envelope, grey semantic.icon.default.primary status icons, badge ring and utility backdrop follow strip fill.default. Documentation only; token JSON/core/7slots unchanged.

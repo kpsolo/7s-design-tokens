@@ -403,3 +403,10 @@ User corrected the white-ring interpretation. Both badge outer strokes in previe
 Current Winnita copy70228:740848 replaced the earlier preview. Strip text I70228:740863;60574:1112446 now uses core.white.a100 instead of semantic.text.static.secondary. Envelope vector fill/stroke assignments use core.white.a100. Both badge outer borders use contextual.sticky-notifications.fill.default, matching the dark strip; red centers retained. Utility-button showcase set70228:740850 fill is also assigned contextual.sticky-notifications.fill.default. Success/Error status and close vectors use existing core.grey.700 for dark contrast. Screenshot verified with white strip text/envelope, dark badge ring, dark utility backdrop and readable status icons.
 
 These are Figma layer assignments, not missing JSON definitions: no token value, core, schema or7slots changes. GitHub synchronization alone cannot replace inherited bindings on freshly duplicated components. This commit documents the corrected current copy; prior deleted-preview IDs are historical.
+
+
+## 2026-12-02 — Sticky copy70236:355 binding correction
+
+Corrected the user-provided current Winnita copy70236:355. Strip text I70236:370;60574:1112446 now uses core.white.a100; envelope vector fills/strokes use core.white.a100. Status and close vectors use semantic.icon.default.primary (#525252), replacing white on-brand/static roles; this supersedes the earlier core.grey.700 preview instruction for these icons. Both badge outer strokes reference contextual.sticky-notifications.fill.default (#313644), replacing the invalid parent path without .default. Utility-button showcase set70236:357 background follows the same strip fill role. Screenshot verified with readable white strip text, grey status icons and badge ring matching the strip.
+
+Figma-only binding correction: existing token values already resolve correctly. No JSON value/schema/core/7slots changes. Git synchronization alone does not remap inherited layer assignments on other or newly duplicated copies.
