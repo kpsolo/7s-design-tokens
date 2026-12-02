@@ -435,3 +435,10 @@ Preview70260:76 below source47113:504664 retains new slotted Popup structure. Se
 Figma-only preview bindings: inner close glyphs use contextual.popup.close-icon-fill, bottom surfaces use contextual.popup.bottom.fill instead of the misleading contextual.popup.overlay role, and Popup surface outlines use contextual.popup.border with border-width.025. Existing text/heading/button definitions reused; placeholder banners and underlying screen still belong to7slots.
 
 Source structural fix explicitly approved: Bottom-content62297:330386/62295:327467 and preview70260:116/133 bind radius core.0; outer source and preview normal-with-bottom components clip content. This removes independent bottom24px radii that conflicted with Winnita2px. Source outer radii preserved (desktop currently hardcoded24, mobile top16/bottom0); no assertion that these source values equal existing7slots desktop token16. Annotation70262:149 explains the change. Desktop/mobile previews checked after fix. Token Studio Apply to source corner roles still needs review because original hardcoded geometry and token defaults differ; do not silently normalize7slots24→16.
+
+
+## 2026-12-02 — Shared Popup heading path, Winnita Regular uppercase
+
+User requires identical component typography bindings across brands. Retain source heading.lg-stronger; supersedes Winnita-only heading.ml/xl remapping proposals. Winnita heading.lg-stronger now uses accent Teko, Regular400, scale-7=28px, line-height xl=32px and textCase uppercase. Existing7slots definition unchanged. No new paths/core changes; heading.xl remains unchanged. One existing typography token object updated.
+
+File audit found304 text layers bound to heading.lg-stronger across35 pages; applying Winnita intentionally updates all those consumers, not only Popup. Current copy70267:692335 already uses this path; two bound text layers were previewed with Teko Regular28/32 uppercase. Other current copy colors/body typography had7slots appearance at inspection; only requested title styling was previewed, not a fully applied Winnita theme. Figma source heading binding remains unchanged.

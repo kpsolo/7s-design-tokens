@@ -7287,9 +7287,10 @@
     "lg-stronger": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Semibold}",
-        "fontSize": "{scale-6}",
-        "lineHeight": "{lg}"
+        "fontWeight": "{Regular}",
+        "fontSize": "{scale-7}",
+        "lineHeight": "{xl}",
+        "textCase": "uppercase"
       },
       "type": "typography"
     },
