@@ -517,3 +517,8 @@ Approved preview70346:346; responsive examples70350:550. Min144/max360, fixed wi
 ## 2026-12-02 — Winnita game thumbnails
 
 Preview70360:4297 approved. Win radius thumb-games→core100=2 incl nested masks and provider-strip bottom-only corners. More normal/card grey50, border transparent; blue existing semantic content. Loader brand30.100 with grey300 mark. Overlay→brand30.700 alpha80 (existing core approximation #063D78; production CSS rgba17,47,110,.8); no Core addition. Shared contextual.thumb-games.typography.demo: 7 text.md-strong / Win text.md. Overlay Demo/restriction text rebind white banner semantic, description retains text.sm. Malformed contextual.thumb-games .overlay remapped to contextual.thumb-games.overlay in source+preview. Source7 existing values retained. Winnita loader SVG remains preview-specific asset, not switchable via color tokens; original7 loader retained. Shared labels/favorites and button component styles not globally changed.
+
+
+## 2026-12-02 — Winnita thumbnail gradient and white favorite stars
+
+Approved follow-up: Winnita contextual.thumb-games.overlay becomes linear-gradient(0deg, core.brand-30.700 at0%, core.brand-30.600a60 at79.69%, core.brand-30.800a30 at100%). Existing core aliases only; mirrors source7 gradient positions/direction with blue Winnita palette. Replaces prior flat alpha80 overlay. Figma source+current copy70363:174013 favorite star glyphs rebound from semantic.link.default.default to existing semantic.icon.banner-cart.primary, ensuring white on game images/overlay in both brands. Star change is Figma binding-only. Source7 overlay65880:761117 and all7 JSON values unchanged; Core unchanged.
