@@ -492,3 +492,8 @@ In both sets contextual.status.content.normal.success and .warning now reference
 Four existing contextual.switcher aliases changed: fill → core.grey.50 (#F0F2F5); item.fill.active → core.white.a100; item.fill.hover → core.brand-30.50 (#EBF1FF); item.border.active → core.grey.200 (#C6CCE0). Default item remains transparent, existing dark text roles preserved. Current copy70306:569745 had correct assignments but inherited old dark token values, unlike prior preview70301:12. Source now includes Male/Female variants; palette applies to both. No new paths, no core/radius/typography/segment-control/7slots edits. Exact4-token whitelist validated.
 
 Obsolete local text-decoration.none NONE workaround discarded without export after user confirmed Links already work. No Links token changes in this commit.
+
+
+## 2026-12-02 — Tabs Winnita
+
+Approved preview70310:199: active green line (brand-10.500), hover without underline, primary dark hover/active text, secondary default. Light placeholder icons use existing grey200/300/100. Section active blue50, normal/banner dividers use existing semantic divider. Shared badge unchanged. Added identical contextual.tabs.typography path in both brands: 7slots aliases text.md-stronger (same visual); Winnita aliases heading.ml (Teko Regular22/24). Source and preview typography bindings migrated together; source annotation documents binding-only change. Core and all pre-existing 7slots values unchanged.

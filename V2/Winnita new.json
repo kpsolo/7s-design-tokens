@@ -2875,7 +2875,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.default.primary}",
               "type": "color"
             },
             "hover": {
@@ -2893,7 +2893,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{semantic.border.default.active}",
+              "value": "{core.brand-10.500}",
               "type": "color",
               "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
             },
@@ -2908,19 +2908,19 @@
           },
           "icon": {
             "default": {
-              "value": "{semantic.icon.default.secondary}",
+              "value": "{core.grey.200}",
               "type": "color"
             },
             "active": {
-              "value": "{semantic.icon.brand.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "hover": {
-              "value": "{semantic.icon.default.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "disabled": {
-              "value": "{semantic.icon.default.disabled}",
+              "value": "{core.grey.100}",
               "type": "color"
             }
           }
@@ -2928,15 +2928,15 @@
         "banner": {
           "text": {
             "default": {
-              "value": "{semantic.text.banner-cart.secondary}",
+              "value": "{semantic.text.default.secondary}",
               "type": "color"
             },
             "active": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.default.primary}",
               "type": "color"
             },
             "hover": {
-              "value": "{semantic.text.banner-cart.primary}",
+              "value": "{semantic.text.default.primary}",
               "type": "color"
             },
             "disabled": {
@@ -2950,7 +2950,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{core.brand-10.400}",
+              "value": "{core.brand-10.500}",
               "type": "color"
             },
             "hover": {
@@ -2964,19 +2964,19 @@
           },
           "icon": {
             "default": {
-              "value": "{semantic.icon.banner-cart.secondary}",
+              "value": "{core.grey.200}",
               "type": "color"
             },
             "active": {
-              "value": "{semantic.icon.brand.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "hover": {
-              "value": "{semantic.icon.banner-cart.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "disabled": {
-              "value": "{semantic.icon.default.disabled}",
+              "value": "{core.grey.100}",
               "type": "color"
             }
           }
@@ -3006,7 +3006,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
+              "value": "{core.brand-30.50}",
               "type": "color"
             },
             "hover": {
@@ -3020,19 +3020,19 @@
           },
           "icon": {
             "default": {
-              "value": "{semantic.icon.default.secondary}",
+              "value": "{core.grey.200}",
               "type": "color"
             },
             "active": {
-              "value": "{semantic.icon.default.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "hover": {
-              "value": "{semantic.icon.default.primary}",
+              "value": "{core.grey.300}",
               "type": "color"
             },
             "disabled": {
-              "value": "{semantic.icon.default.disabled}",
+              "value": "{core.grey.100}",
               "type": "color"
             }
           }
@@ -3045,9 +3045,13 @@
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         },
         "banner": {
-          "value": "{core.white.a8}",
+          "value": "{semantic.divider.default.primary}",
           "type": "color"
         }
+      },
+      "typography": {
+        "value": "{heading.ml}",
+        "type": "typography"
       }
     },
     "badge": {
