@@ -201,3 +201,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Prepared common Popup source mappings and annotation70277:459.7slots bottom fill/transparent border/white85 close preserve prior source outputs; Winnita transparent bottom/grey border.5existing aliases, no new paths/core changes. Figma source+copy remapped; local token edits not pushed.
 
 * 2026-12-02: Approved Links Winnita preview70281:323 (18variants) using existing semantic.link.*, text.sm/md stronger variants and link.plain decorations. Documentation-only export; no JSON/new paths/7slots changes.
+
+* 2026-12-02: Links source/current Winnita copy legacy native fontFamily/fontWeight bindings removed to avoid conflict with Tokens Studio typography.18current variants verified Akshar and blue link colors; source Inter preserved. Figma-only correction, no JSON changes.

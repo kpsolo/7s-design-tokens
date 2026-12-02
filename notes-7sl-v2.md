@@ -457,3 +457,8 @@ Correction to Popup binding audit: official Tokens Studio Inspect documentation 
 ## 2026-12-02 — Approved Winnita Links preview
 
 Preview70281:323 below source47108:29858 contains all18 Link variants. Reused existing typography bindings: text.sm/text.md → Akshar Light300,16/20 and17/24; sm-stronger/md-stronger → Medium500. Existing semantic.link.default/accent/static default roles resolve core.brand-30.500 (#0A5AC9), hover roles core.brand-30.300 (#4090FF). Existing link.plain.default/hover decorations retained (none/underline). Showcase background changed to white locally for visual inspection; component labels/content preserved. No new tokens, no changed bindings or token values.7slots source unchanged. Git commit records approval only; current token JSON already supplies the demonstrated styles.
+
+
+## 2026-12-02 — Links native font binding conflict corrected
+
+Current Winnita copy70279:694040 initially showed mixed Inter Default and Akshar Hover states. Default text layers additionally carried legacy native Figma fontFamily/fontWeight variable bindings. Removed those conflicting native font bindings in source47108:29858 and current copy, preserving Tokens Studio typography paths and source Inter appearance. Current copy18 variants verified Akshar Light/Medium, Default #0A5AC9 and Hover #4090FF with existing semantic.link roles; showcase COMPONENT_SET background is white. Source annotation created beside Link source. The mutation request timed out but subsequent canvas read verified it had completed; no duplicate correction was applied. No token JSON values or paths changed; source binding cleanup is Figma-only. Full Tokens Studio re-Apply remains to be verified by user.
