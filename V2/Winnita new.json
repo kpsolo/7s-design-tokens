@@ -6006,17 +6006,28 @@
           "type": "color"
         },
         "error": {
-          "value": "{core.validation.danger.a20}",
-          "type": "color",
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "type": "lighten",
-                "value": "0.5",
-                "space": "lch"
-              }
-            }
-          }
+          "value": "{core.validation.danger.100}",
+          "type": "color"
+        }
+      },
+      "text": {
+        "default": {
+          "value": "{core.white.a100}",
+          "type": "color"
+        },
+        "status": {
+          "value": "{semantic.text.static.secondary}",
+          "type": "color"
+        }
+      },
+      "icon": {
+        "default": {
+          "value": "{core.white.a100}",
+          "type": "color"
+        },
+        "status": {
+          "value": "{semantic.icon.default.primary}",
+          "type": "color"
         }
       }
     },

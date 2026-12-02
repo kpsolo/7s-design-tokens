@@ -5868,6 +5868,26 @@
             }
           }
         }
+      },
+      "text": {
+        "default": {
+          "value": "{semantic.text.static.secondary}",
+          "type": "color"
+        },
+        "status": {
+          "value": "{semantic.text.static.secondary}",
+          "type": "color"
+        }
+      },
+      "icon": {
+        "default": {
+          "value": "{core.grey.900a80}",
+          "type": "color"
+        },
+        "status": {
+          "value": "{semantic.icon.brand.on-brand-secondary}",
+          "type": "color"
+        }
       }
     },
     "chips": {
