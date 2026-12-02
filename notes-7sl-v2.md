@@ -462,3 +462,10 @@ Preview70281:323 below source47108:29858 contains all18 Link variants. Reused ex
 ## 2026-12-02 — Links native font binding conflict corrected
 
 Current Winnita copy70279:694040 initially showed mixed Inter Default and Akshar Hover states. Default text layers additionally carried legacy native Figma fontFamily/fontWeight variable bindings. Removed those conflicting native font bindings in source47108:29858 and current copy, preserving Tokens Studio typography paths and source Inter appearance. Current copy18 variants verified Akshar Light/Medium, Default #0A5AC9 and Hover #4090FF with existing semantic.link roles; showcase COMPONENT_SET background is white. Source annotation created beside Link source. The mutation request timed out but subsequent canvas read verified it had completed; no duplicate correction was applied. No token JSON values or paths changed; source binding cleanup is Figma-only. Full Tokens Studio re-Apply remains to be verified by user.
+
+
+## 2026-12-02 — Approved soft Winnita Progress palette
+
+Preview70290:18 based on46674:465763,17variants. Eleven existing progress-bar aliases updated: normal.primary track/container → brand-30.300/100; secondary track/container/border → grey.300/100/200; static track/container → grey.300/100; outline primary/static track/container → brand-30.100/grey.200. All colors reference existing core. Text aliases, geometry, pill radii and7slots unchanged. Shared Primary container/track consumers, including the Scroll specimen, inherit the softer palette. No new paths.
+
+Figma-only preview: text.xs-strong rendered Akshar Regular13/16, two stale radius references progress corrected to border-radius.progress in copy. These source radius bindings and generic text role consumers still require separate source review before global migration. The Links text-decoration NONE workaround is not included in this Progress export.
