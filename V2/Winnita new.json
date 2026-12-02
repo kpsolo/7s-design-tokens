@@ -309,11 +309,11 @@
     "popup": {
       "mobile": {
         "top-left": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "top-right": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "bottom-left": {
@@ -327,19 +327,19 @@
       },
       "desktop": {
         "top-left": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "bottom-left": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "bottom-right": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "top-right": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         }
       }
@@ -5864,7 +5864,7 @@
       },
       "bottom": {
         "fill": {
-          "value": "{core.brand-30.100}",
+          "value": "{core.brand-30.50}",
           "type": "color"
         },
         "border": {

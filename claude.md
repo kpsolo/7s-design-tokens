@@ -193,3 +193,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Approved Sticky systemic fix:4 matching contextual text/icon paths in both sets, original/main-source bindings corrected, badge fill.default, solid Winnita danger.100 without outer lighten.1678matching paths; all old7slots values unchanged. Figma annotation70242:355. Real Tokens Studio theme-switch cycle pending sync; preview swatch is illustrative.
 
 * 2026-12-02: Approved Winnita Scroll preview exported through4 existing context aliases: grey200/300 scrollbars, grey200 carousel dots, grey100 primary-progress container; blue active track preserved. No new paths/core/7slots changes.
+
+* 2026-12-02: Approved Winnita Popup: bottom.fill core.brand-30.50, desktop/mobile-top radius roles core.100 (2), mobile bottoms0.7existing aliases; no core/7slots JSON changes. Source bottom radius/Clip content fix annotated70262:149; preview close/bottom/border bindings saved in Figma. Source desktop hardcoded24 vs token16 remains documented for review.

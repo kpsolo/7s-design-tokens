@@ -426,3 +426,12 @@ Validation:1678 identical paths/types; all references valid; four additions per 
 ## 2026-12-02 — Approved Winnita Scroll light surfaces
 
 Preview70246:4 below original46855:586721. Four existing aliases changed: contextual.scroll.fill.default → core.grey.200 (#C6CCE0); fill.transparent → core.grey.300 (#A1A6B0); contextual.slider.carousel.dots → core.grey.200; contextual.progress-bar.normal.primary.container → core.grey.100 (#E3E7EE). Active track remains existing core.brand-30.600 (#0848A1). Geometry, radii, typography definitions and other horizontal-scroll roles unchanged. Primary progress container is shared: its other existing consumers inherit the new light track. No new paths/core/7slots changes. Preview visually checked on white; no original component binding changes required.
+
+
+## 2026-12-02 — Approved Winnita Popup preview and radii
+
+Preview70260:76 below source47113:504664 retains new slotted Popup structure. Seven existing Winnita aliases updated: contextual.popup.bottom.fill → core.brand-30.50 (#EBF1FF); four desktop and two mobile top corner radius roles → border-radius.core.100 (2px). Mobile bottom corner roles remain core.0. All core and7slots JSON values unchanged; no new paths.
+
+Figma-only preview bindings: inner close glyphs use contextual.popup.close-icon-fill, bottom surfaces use contextual.popup.bottom.fill instead of the misleading contextual.popup.overlay role, and Popup surface outlines use contextual.popup.border with border-width.025. Existing text/heading/button definitions reused; placeholder banners and underlying screen still belong to7slots.
+
+Source structural fix explicitly approved: Bottom-content62297:330386/62295:327467 and preview70260:116/133 bind radius core.0; outer source and preview normal-with-bottom components clip content. This removes independent bottom24px radii that conflicted with Winnita2px. Source outer radii preserved (desktop currently hardcoded24, mobile top16/bottom0); no assertion that these source values equal existing7slots desktop token16. Annotation70262:149 explains the change. Desktop/mobile previews checked after fix. Token Studio Apply to source corner roles still needs review because original hardcoded geometry and token defaults differ; do not silently normalize7slots24→16.
