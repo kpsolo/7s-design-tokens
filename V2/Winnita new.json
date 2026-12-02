@@ -3052,7 +3052,7 @@
             }
           },
           "container": {
-            "value": "{core.white.a20}",
+            "value": "{core.grey.100}",
             "type": "color"
           }
         },
@@ -4877,11 +4877,11 @@
     "scroll": {
       "fill": {
         "default": {
-          "value": "{core.white.a10}",
+          "value": "{core.grey.200}",
           "type": "color"
         },
         "transparent": {
-          "value": "{core.white.a25}",
+          "value": "{core.grey.300}",
           "type": "color"
         }
       },
@@ -6364,7 +6364,7 @@
     "slider": {
       "carousel": {
         "dots": {
-          "value": "{core.white.a20}",
+          "value": "{core.grey.200}",
           "type": "color"
         }
       }

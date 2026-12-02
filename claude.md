@@ -191,3 +191,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Sticky copy70236:355 corrected in Figma: white strip text/envelope, grey semantic.icon.default.primary status icons, badge ring and utility backdrop follow strip fill.default. Documentation only; token JSON/core/7slots unchanged.
 
 * 2026-12-02: Approved Sticky systemic fix:4 matching contextual text/icon paths in both sets, original/main-source bindings corrected, badge fill.default, solid Winnita danger.100 without outer lighten.1678matching paths; all old7slots values unchanged. Figma annotation70242:355. Real Tokens Studio theme-switch cycle pending sync; preview swatch is illustrative.
+
+* 2026-12-02: Approved Winnita Scroll preview exported through4 existing context aliases: grey200/300 scrollbars, grey200 carousel dots, grey100 primary-progress container; blue active track preserved. No new paths/core/7slots changes.
