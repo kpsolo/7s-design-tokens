@@ -507,3 +507,8 @@ Figma section70330:59398, page46674:465714: Static outline value46694:445455 and
 ## 2026-12-02 — Timer Winnita
 
 Approved preview70339:68. Existing timer cell fill/text retained (white and static secondary). Winnita border.light → core.grey.200, dots → core.grey.300. Shared contextual.timer.typography.xl added in both sets: 7slots heading.xl-stronger unchanged visual, Winnita heading.xl-strong Teko Medium500 28/32. Cell radius binds existing border-radius.input.md: 7slots8px, Winnita2px. Shared contextual.timer.number-cell.shadow preserves existing manual 7slots shadow (legacy color retained, dimensions from depth); Winnita aliases existing zero shadow.input.default. No Core changes. Old/M2 retained and live usages not replaced. Source and preview bindings unified; source annotation records binding-only migration.
+
+
+## 2026-12-02 — Tooltip Winnita and responsive shared layout
+
+Approved preview70346:346; responsive examples70350:550. Min144/max360, fixed width resizable and height hugs content, nested wrappers/text/button stretch. Source7slots shares layout migration and annotation; existing colors/fonts/shadow preserved. New identical paths contextual.tooltip.border (7 transparent, Win grey200), contextual.tooltip.typography.label (7text.sm, Wintext.sm-strong), border-radius.tooltip.sm/md (7core100/core300=4/12; Wincore100=2). Win secondary text now static.secondary; shadow.tooltip aliases existing zero shadow.input.default. Amounts/currency retain text.md-strong (WinAksharRegular17/24). Arrow adds open border contour and fill-colored join mask, same construction both themes. No Core changes.

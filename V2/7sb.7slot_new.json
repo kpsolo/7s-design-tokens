@@ -488,6 +488,16 @@
         "value": "{border-radius.core.300}",
         "type": "borderRadius"
       }
+    },
+    "tooltip": {
+      "sm": {
+        "value": "{border-radius.core.100}",
+        "type": "borderRadius"
+      },
+      "md": {
+        "value": "{border-radius.core.300}",
+        "type": "borderRadius"
+      }
     }
   },
   "border": {
@@ -5606,6 +5616,16 @@
         "accent": {
           "value": "{semantic.text.static.accent}",
           "type": "color"
+        }
+      },
+      "border": {
+        "value": "{core.white.a0}",
+        "type": "color"
+      },
+      "typography": {
+        "label": {
+          "value": "{text.sm}",
+          "type": "typography"
         }
       }
     },

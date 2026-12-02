@@ -488,6 +488,16 @@
         "value": "{border-radius.core.300}",
         "type": "borderRadius"
       }
+    },
+    "tooltip": {
+      "sm": {
+        "value": "{border-radius.core.100}",
+        "type": "borderRadius"
+      },
+      "md": {
+        "value": "{border-radius.core.100}",
+        "type": "borderRadius"
+      }
     }
   },
   "border": {
@@ -1163,16 +1173,7 @@
       "type": "boxShadow"
     },
     "tooltip": {
-      "value": [
-        {
-          "x": "0px",
-          "y": "{depth.50}",
-          "blur": "{blur.200}",
-          "spread": "0px",
-          "color": "rgba(0, 0, 0, 0.20)",
-          "type": "dropShadow"
-        }
-      ],
+      "value": "{shadow.input.default}",
       "type": "boxShadow"
     },
     "popup": {
@@ -5735,12 +5736,22 @@
           "type": "color"
         },
         "secondary": {
-          "value": "{semantic.text.static.tertiary}",
+          "value": "{semantic.text.static.secondary}",
           "type": "color"
         },
         "accent": {
           "value": "{semantic.text.static.accent}",
           "type": "color"
+        }
+      },
+      "border": {
+        "value": "{core.grey.200}",
+        "type": "color"
+      },
+      "typography": {
+        "label": {
+          "value": "{text.sm-strong}",
+          "type": "typography"
         }
       }
     },
