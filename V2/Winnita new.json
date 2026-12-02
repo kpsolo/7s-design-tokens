@@ -6789,17 +6789,8 @@
         },
         "border": {
           "light": {
-            "value": "{core.brand-60.200}",
-            "type": "color",
-            "$extensions": {
-              "studio.tokens": {
-                "modify": {
-                  "type": "alpha",
-                  "value": "0.25",
-                  "space": "lch"
-                }
-              }
-            }
+            "value": "{core.grey.200}",
+            "type": "color"
           }
         },
         "text": {
@@ -6807,19 +6798,20 @@
             "value": "{semantic.text.static.secondary}",
             "type": "color"
           }
+        },
+        "shadow": {
+          "value": "{shadow.input.default}",
+          "type": "boxShadow"
         }
       },
       "dots": {
-        "value": "{core.white.a100}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.3",
-              "space": "lch"
-            }
-          }
+        "value": "{core.grey.300}",
+        "type": "color"
+      },
+      "typography": {
+        "xl": {
+          "value": "{heading.xl-strong}",
+          "type": "typography"
         }
       }
     },

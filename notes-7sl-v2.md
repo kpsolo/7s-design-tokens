@@ -502,3 +502,8 @@ Approved preview70310:199: active green line (brand-10.500), hover without under
 ## 2026-12-02 — Static Progress text on white showcase surfaces
 
 Figma section70330:59398, page46674:465714: Static outline value46694:445455 and circle percentage46694:445450 changed fill binding from semantic.text.static.primary to existing semantic.text.static.secondary. In 7slots primary resolves to light grey50 and disappears on white; secondary aliases dark core.grey.900a80. Winnita secondary aliases core.grey.400. Same binding across themes; no core, semantic values, token paths or JSON changes. White showcase rectangles retained. Annotation added beside source. This commit documents Figma bindings only; Git/Token Studio sync cannot apply node remapping by itself.
+
+
+## 2026-12-02 — Timer Winnita
+
+Approved preview70339:68. Existing timer cell fill/text retained (white and static secondary). Winnita border.light → core.grey.200, dots → core.grey.300. Shared contextual.timer.typography.xl added in both sets: 7slots heading.xl-stronger unchanged visual, Winnita heading.xl-strong Teko Medium500 28/32. Cell radius binds existing border-radius.input.md: 7slots8px, Winnita2px. Shared contextual.timer.number-cell.shadow preserves existing manual 7slots shadow (legacy color retained, dimensions from depth); Winnita aliases existing zero shadow.input.default. No Core changes. Old/M2 retained and live usages not replaced. Source and preview bindings unified; source annotation records binding-only migration.

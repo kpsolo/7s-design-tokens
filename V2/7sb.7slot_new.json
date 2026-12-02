@@ -6662,6 +6662,17 @@
             "value": "{semantic.text.static.secondary}",
             "type": "color"
           }
+        },
+        "shadow": {
+          "value": {
+            "x": "{depth.0}",
+            "y": "{depth.100}",
+            "blur": "{depth.100}",
+            "spread": "{depth.0}",
+            "color": "rgba(63.478603, 74.142313, 96.654616, 0.25)",
+            "type": "dropShadow"
+          },
+          "type": "boxShadow"
         }
       },
       "dots": {
@@ -6675,6 +6686,12 @@
               "space": "lch"
             }
           }
+        }
+      },
+      "typography": {
+        "xl": {
+          "value": "{heading.xl-stronger}",
+          "type": "typography"
         }
       }
     },
