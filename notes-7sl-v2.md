@@ -480,3 +480,8 @@ Important: original7slots missing-role paints are historical hardcoded shades (#
 Preview70296:58 contains20variants, Akshar Regular via existing sm/md-strong tokens, radius8 via existing switcher.general role (shared value not modified). Winnita status colors resolved with coloraide LCH math matching Tokens Studio darken/lighten algorithm; no literal colors stored in status JSON. Both sets1689matching paths/types; references valid. The separately pending text-decoration.none NONE workaround remains local and excluded from this package approval. Not pushed.
 
 Statuses restoration approved for GitHub export. User explicitly chose existing core values over exact legacy layer shades;7slots colors will follow its core after Apply. No new/modified core tokens. Radius7slots12px and Winnita8px via existing switcher.general preserved. Prior not-pushed/proposal restriction superseded for this package; Links NONE workaround remains excluded.
+
+
+## 2026-12-02 — Approved filled Success/Warning dark content
+
+In both sets contextual.status.content.normal.success and .warning now reference core.grey.600 instead of white.a100.7slots resolves #1B2442, Winnita #192947. User explicitly approved this7slots visual change for legibility. Figma source47042:43894 updated8text/dot layers (large/small2statuses), with annotation beside it. Fill colors, geometry, radii, transparent statuses, Error/Info and core definitions unchanged. Exact2-token whitelist verified per set; paths/types unchanged. Unapproved Links NONE workaround excluded from export.

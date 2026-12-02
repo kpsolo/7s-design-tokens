@@ -2089,11 +2089,11 @@
             "type": "color"
           },
           "success": {
-            "value": "{core.white.a100}",
+            "value": "{core.grey.600}",
             "type": "color"
           },
           "warning": {
-            "value": "{core.white.a100}",
+            "value": "{core.grey.600}",
             "type": "color"
           },
           "error": {
