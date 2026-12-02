@@ -438,7 +438,7 @@
       }
     },
     "thumb-games": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "toggle": {
@@ -2768,12 +2768,12 @@
       "show-more": {
         "card": {
           "fill": {
-            "value": "{semantic.background.slate-4}",
+            "value": "{core.grey.50}",
             "type": "color",
             "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
           },
           "border": {
-            "value": "{semantic.border.default.default}",
+            "value": "{core.white.a0}",
             "type": "color",
             "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
           }
@@ -2785,15 +2785,15 @@
         },
         "normal": {
           "content": {
-            "value": "{core.brand-10.400}",
+            "value": "{semantic.text.brand.primary}",
             "type": "color"
           },
           "fill": {
-            "value": "{core.brand-60.700}",
+            "value": "{core.grey.50}",
             "type": "color"
           },
           "border": {
-            "value": "{core.brand-10.400}",
+            "value": "{core.white.a0}",
             "type": "color"
           }
         }
@@ -2821,17 +2821,26 @@
         }
       },
       "overlay": {
-        "value": "linear-gradient(0deg, {core.brand-60.700} 0%, {core.brand-60.600a60} 79.69%, {core.grey.600a30} 100%)",
-        "type": "color"
+        "value": "{core.brand-30.700}",
+        "type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.8",
+              "space": "lch"
+            }
+          }
+        }
       },
       "empty": {
         "content": {
-          "value": "{semantic.icon.default.secondary}",
+          "value": "{core.grey.300}",
           "type": "color",
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         },
         "fill": {
-          "value": "{semantic.background.slate-1}",
+          "value": "{core.brand-30.100}",
           "type": "color",
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         }
@@ -2853,17 +2862,14 @@
       },
       "placeholder": {
         "fill": {
-          "value": "{contextual.thumb-games.empty.fill}",
-          "type": "color",
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "type": "alpha",
-                "value": "0.4",
-                "space": "lch"
-              }
-            }
-          }
+          "value": "{core.grey.300}",
+          "type": "color"
+        }
+      },
+      "typography": {
+        "demo": {
+          "value": "{text.md}",
+          "type": "typography"
         }
       }
     },

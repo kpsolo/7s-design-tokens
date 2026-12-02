@@ -512,3 +512,8 @@ Approved preview70339:68. Existing timer cell fill/text retained (white and stat
 ## 2026-12-02 — Tooltip Winnita and responsive shared layout
 
 Approved preview70346:346; responsive examples70350:550. Min144/max360, fixed width resizable and height hugs content, nested wrappers/text/button stretch. Source7slots shares layout migration and annotation; existing colors/fonts/shadow preserved. New identical paths contextual.tooltip.border (7 transparent, Win grey200), contextual.tooltip.typography.label (7text.sm, Wintext.sm-strong), border-radius.tooltip.sm/md (7core100/core300=4/12; Wincore100=2). Win secondary text now static.secondary; shadow.tooltip aliases existing zero shadow.input.default. Amounts/currency retain text.md-strong (WinAksharRegular17/24). Arrow adds open border contour and fill-colored join mask, same construction both themes. No Core changes.
+
+
+## 2026-12-02 — Winnita game thumbnails
+
+Preview70360:4297 approved. Win radius thumb-games→core100=2 incl nested masks and provider-strip bottom-only corners. More normal/card grey50, border transparent; blue existing semantic content. Loader brand30.100 with grey300 mark. Overlay→brand30.700 alpha80 (existing core approximation #063D78; production CSS rgba17,47,110,.8); no Core addition. Shared contextual.thumb-games.typography.demo: 7 text.md-strong / Win text.md. Overlay Demo/restriction text rebind white banner semantic, description retains text.sm. Malformed contextual.thumb-games .overlay remapped to contextual.thumb-games.overlay in source+preview. Source7 existing values retained. Winnita loader SVG remains preview-specific asset, not switchable via color tokens; original7 loader retained. Shared labels/favorites and button component styles not globally changed.

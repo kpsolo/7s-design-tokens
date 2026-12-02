@@ -2834,6 +2834,12 @@
             }
           }
         }
+      },
+      "typography": {
+        "demo": {
+          "value": "{text.md-strong}",
+          "type": "typography"
+        }
       }
     },
     "tabs": {
