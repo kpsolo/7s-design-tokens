@@ -485,3 +485,10 @@ Statuses restoration approved for GitHub export. User explicitly chose existing 
 ## 2026-12-02 — Approved filled Success/Warning dark content
 
 In both sets contextual.status.content.normal.success and .warning now reference core.grey.600 instead of white.a100.7slots resolves #1B2442, Winnita #192947. User explicitly approved this7slots visual change for legibility. Figma source47042:43894 updated8text/dot layers (large/small2statuses), with annotation beside it. Fill colors, geometry, radii, transparent statuses, Error/Info and core definitions unchanged. Exact2-token whitelist verified per set; paths/types unchanged. Unapproved Links NONE workaround excluded from export.
+
+
+## 2026-12-02 — Approved Winnita Switcher light palette
+
+Four existing contextual.switcher aliases changed: fill → core.grey.50 (#F0F2F5); item.fill.active → core.white.a100; item.fill.hover → core.brand-30.50 (#EBF1FF); item.border.active → core.grey.200 (#C6CCE0). Default item remains transparent, existing dark text roles preserved. Current copy70306:569745 had correct assignments but inherited old dark token values, unlike prior preview70301:12. Source now includes Male/Female variants; palette applies to both. No new paths, no core/radius/typography/segment-control/7slots edits. Exact4-token whitelist validated.
+
+Obsolete local text-decoration.none NONE workaround discarded without export after user confirmed Links already work. No Links token changes in this commit.

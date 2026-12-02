@@ -209,3 +209,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Approved Statuses restoration:11matching context additions per brand, all existing core aliases;2Winnita transparent Default roles neutralized.1689matching paths.7slots historical colors intentionally follow current core on Apply; core and radii untouched. Links workaround excluded.
 
 * 2026-12-02: Approved both-brand Statuses filled Success/Warning content→core.grey.600 for legibility;2existing aliases per set.7slots visual change explicitly approved and annotated; fills/radii/core unchanged.
+
+* 2026-12-02: Approved Switcher Winnita4context colors: grey50 container, white Active, blue50 Hover, grey200 Active border. Text/radii/Segment Control/7slots unchanged. Obsolete local Links NONE workaround discarded unpushed.
