@@ -4188,8 +4188,9 @@
             "type": "color"
           },
           "hover": {
-            "value": "{core.brand-10.400a10}",
-            "type": "color"
+            "value": "{core.brand-30.500a10}",
+            "type": "color",
+            "description": "Winnita header hover: subtle blue from existing core, replaces green brand-10 tint"
           },
           "disabled": {
             "value": "{core.white.a0}",

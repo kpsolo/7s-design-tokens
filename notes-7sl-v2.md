@@ -554,3 +554,8 @@ User requested2px corners on desktop category items and provider/search controls
 ### 2026-12-03 — Provider/search control binding fix
 
 Added matching contextual.navmenu.control.fill.default and contextual.navmenu.control.icon to both sets, entirely from existing core.7slots fill→brand-30.50a25 (same previous category-role alias), icon→white.a100; Winnita fill→white.a100, icon→grey.600. Existing7slots values unchanged. Source Search+providers frames remapped away from category fill/border to new control fill + semantic.border.static.default; radius returned to menu-item-mob (7slots12 / Winnitafull). Original native paints preserved. Web Providers obsolete icon.general→existing contextual.input.icon.invert.tertiary (7slotswhite50 matches native; Winnita dark50). Current white section70513:209033 updated and rendered with visible icons and roundedwhite controls. Category circles/web2px remain unchanged. Core not extended.
+
+
+### 2026-12-03 — Winnita Header item hover
+
+Approved Winnita-only contextual.header.item.fill.hover: core.brand-10.400a10→existing core.brand-30.500a10 (blue10%). All other header tokens/core/7slots unchanged. Four-state preview70520:24007 on navigation page: Defaultgrey, Hoverblue/pale blue, Selectedblue/transparent, Disabledgrey; existing text.md-strong AksharRegular17/24, radius2. Header source originals unchanged.

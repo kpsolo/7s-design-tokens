@@ -221,3 +221,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Winnita nav desktop/control radii2px via existing core100; mobile category circles unchanged. Source control radius bindings separated with equal7slots12px aliases. No7slots value edits.
 
 * 2026-12-03: Provider/search isolated from category colors via2matching contextual control roles (existing core only); mobile controlswhite/round, web provider icon repaired. Existing7slots values unchanged; source bindings corrected.
+
+* 2026-12-03: Winnita Header item Hover uses existing blue10% core instead of green; one contextual alias changed,7slots untouched. Preview70520:24007.
