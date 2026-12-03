@@ -211,3 +211,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-02: Approved both-brand Statuses filled Success/Warning content→core.grey.600 for legibility;2existing aliases per set.7slots visual change explicitly approved and annotated; fills/radii/core unchanged.
 
 * 2026-12-02: Approved Switcher Winnita4context colors: grey50 container, white Active, blue50 Hover, grey200 Active border. Text/radii/Segment Control/7slots unchanged. Obsolete local Links NONE workaround discarded unpushed.
+
+* 2026-12-03: Approved Nav-menu pale-cyan core.brand-30.25 added to both sets; Winnita #E3F9FF, 7slots aliases existing shade. Four Winnita fills mapped; all existing 7slots values unchanged. Local only, publication pending; see V2 notes.
+
+* 2026-12-03: Approved Winnita navigation package published: exact pale-cyan primitive, mobile blue/grey palette and full radii, negative xs-strong tracking.1701matching paths; all pre-existing7slots values and positive button tracking unchanged. Figma control assignments recorded in V2 notes; original-template cleanup remains deferred.

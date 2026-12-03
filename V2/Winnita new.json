@@ -369,7 +369,7 @@
       "type": "borderRadius"
     },
     "menu-item-mob": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.full}",
       "type": "borderRadius"
     },
     "menu": {
@@ -404,7 +404,7 @@
           "type": "borderRadius"
         },
         "button": {
-          "value": "{border-radius.core.200}",
+          "value": "{border-radius.core.full}",
           "type": "borderRadius"
         }
       },
@@ -4320,7 +4320,7 @@
           "description": "Winnita V2 light draft: sidebar item surface"
         },
         "active": {
-          "value": "{semantic.background.slate-4}",
+          "value": "{core.brand-30.25}",
           "type": "color",
           "description": "Winnita V2 light draft: sidebar item surface"
         },
@@ -4373,25 +4373,25 @@
       "mob": {
         "icon": {
           "default": {
-            "value": "{semantic.gradients.15}",
+            "value": "{core.brand-30.500}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{semantic.gradients.15}",
+            "value": "{core.brand-30.500}",
             "type": "color"
           },
           "active-login": {
-            "value": "{semantic.gradients.14}",
+            "value": "{core.brand-30.500}",
             "type": "color"
           }
         },
         "text": {
           "default": {
-            "value": "{semantic.text.default.primary}",
+            "value": "{core.grey.600}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{semantic.text.default.primary}",
+            "value": "{core.grey.600}",
             "type": "color"
           },
           "active-login": {
@@ -4401,29 +4401,29 @@
         },
         "fill": {
           "default": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.brand-30.25}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.brand-30.25}",
             "type": "color"
           },
           "active-login": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.brand-30.25}",
             "type": "color"
           }
         },
         "border": {
           "default": {
-            "value": "{core.white.a10}",
+            "value": "{core.brand-30.25}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{core.white.a100}",
+            "value": "{core.brand-30.25}",
             "type": "color"
           },
           "active-login": {
-            "value": "{core.brand-10.500}",
+            "value": "{core.brand-30.500}",
             "type": "color"
           }
         }
@@ -4440,7 +4440,7 @@
           "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
         },
         "active": {
-          "value": "{core.white.a0}",
+          "value": "{core.brand-30.500}",
           "type": "color",
           "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
         },
@@ -7168,7 +7168,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.strong}",
         "fontSize": "{scale-1}",
-        "lineHeight": "{xs}"
+        "lineHeight": "{xs}",
+        "letterSpacing": "{letter-spacing.minus-0-2px}"
       },
       "type": "typography"
     },
@@ -7976,6 +7977,11 @@
       }
     },
     "brand-30": {
+      "25": {
+        "value": "#E3F9FF",
+        "type": "color",
+        "description": "Navigation reference pale cyan"
+      },
       "50": {
         "value": "#EBF1FF",
         "type": "color",
@@ -10086,6 +10092,11 @@
     "0-5px": {
       "value": "0.5px",
       "type": "letterSpacing"
+    },
+    "minus-0-2px": {
+      "value": "-0.2px",
+      "type": "letterSpacing",
+      "description": "Negative tracking; positive 0-2px button tracking remains unchanged"
     }
   },
   "Expanded": {

@@ -7943,6 +7943,11 @@
       }
     },
     "brand-30": {
+      "25": {
+        "value": "{core.brand-30.50}",
+        "type": "color",
+        "description": "Shared brand palette path; existing 7slots shade preserved"
+      },
       "50": {
         "value": "#D2E5FF",
         "type": "color",
@@ -9593,6 +9598,11 @@
     "0-5px": {
       "value": "0.5px",
       "type": "letterSpacing"
+    },
+    "minus-0-2px": {
+      "value": "-0.2px",
+      "type": "letterSpacing",
+      "description": "Negative tracking; positive 0-2px button tracking remains unchanged"
     }
   },
   "Expanded": {

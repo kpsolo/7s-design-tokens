@@ -527,3 +527,15 @@ Approved follow-up: Winnita contextual.thumb-games.overlay becomes linear-gradie
 ## 2026-12-02 — Darker Winnita overlay approved
 
 Approved comparison70372:147: bottom core.brand-60.600 #243464 at100%; middle core.grey.600 #192947 at80%, position79.69%; top core.grey.700 #14213A at70%. Two identical contextual.thumb-games.overlay-stops.middle/top aliases added to both sets for alpha modifiers, avoiding new Core colors and invalid rgba(hex, alpha) syntax. Only Winnita overlay consumes these helpers; 7slots existing tokens unchanged. Typography/radius not modified by this follow-up.
+
+
+### 2026-12-03 — Winnita Nav-menu exact pale-cyan primitive (local, not pushed)
+
+Approved reference surface #E3F9FF is now core.brand-30.25 in Winnita. Added the matching path in 7slots as an alias to existing core.brand-30.50, without changing any existing 7slots token. Four existing Winnita contextual fills (menu-item.fill.active and mob.fill.default/active-login/active-logout) reference the new primitive. Preview70497:24012 restored to exact pale cyan. JSON parsed and existing 7slots values compared against HEAD successfully. Remaining navigation token/binding package and publication are pending; this entry does not claim that radii, tracking or control remaps have been exported.
+
+
+### 2026-12-03 — Approved Winnita navigation publication package
+
+Supersedes local/pending status above. Updated existing menu-item active fill/border and mobile icon/text/fill/border roles, mobile and navigation-control radii to core.full; text.xs-strong now references new letter-spacing.minus-0-2px (-0.2px). Added matching negative primitive to both sets; existing positive0-2px/button-medium tracking is unchanged. core.brand-30.25 is #E3F9FF in Winnita and aliases existing core.brand-30.50 in7slots.1701 matching token paths; existing7slots tokens deep-compared unchanged. JSON aliases checked for missing references; changed alias chains resolve correctly. No new grey primitive: control borders use existing core.grey.200 (#C6CCE0).
+
+Figma approved preview70497:24012 uses existing text.md-strong for Providers Regular17/24; white provider/search surfaces remapped to contextual.homepage.nav-menu.button.fill.default, borders to existing input border roles, radius to border-radius.homepage.nav-menu.button, and control icons to core.grey.600. These are Figma assignments, not automatic changes to every original source instance. Mobile category icons use mob roles instead of desktop default. Original7slots component cleanup remains incomplete (Breakpoints menu min-height and inherited Brionis search icons); excluded from publication. Apply should be reviewed on the approved Winnita preview; audit original template bindings before claiming whole-file theme-switch parity.
