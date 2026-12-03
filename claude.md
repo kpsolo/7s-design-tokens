@@ -235,3 +235,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Published approved Tab-bar Winnita palette/flatpanel/Upbutton and GLOBAL orangeWarningBadge;7matching context/radius/shadow paths added,1712matching tokens. Existing7slots values unchanged. Sourcebindings andSpecialActive variant corrected, finalQA70570:44553; see V2 notes.
 
 * 2026-12-03: Winnita Mobile Header existing-role publication: transparent balance, zero header shadow;11master color binding fixes, no new paths/7slots JSON changes. Preview70579:44795;annotation70586:45102. Shared balance typography retained;Regular only in approved Winnita preview. See V2 notes.
+
+* 2026-12-03: Header Registration stale40px/shadow corrected in owningcontrols master47417:385844 +3assembled overrides;existingMD roles reused. Bothbrand outputs affected here by explicitapproval;tokenJSON unchanged. See V2 notes/annotation70586:45102.
