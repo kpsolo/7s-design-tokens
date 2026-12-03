@@ -574,3 +574,10 @@ Approved Winnita contextual.category-item.fill.hover→core.brand-30.100 (#DEE8F
 ### 2026-12-03 — Category arrow radius
 
 Added matching border-radius.core.150 intermediate step (7slots6, Winnita3) and border-radius.homepage.section-item.nav-arrow (7slots→core150=6; Winnita→core100=2). New paths needed because original arrows were hardcoded6 with no existing6radius primitive.5source shape bindings now use arrow radius role; original concrete7slots6 unchanged. All pre-existing JSON values compared unchanged in both sets, path parity and references checked. Prior preview70521:31848 has been removed by user; current copy may require Apply from updated source.
+
+
+### 2026-12-03 — Master-first rule and Winnita Menu shadow audit
+
+Added mandatory master-first Figma workflow to AGENTS.md: inspect own and parent masters, preserve content/property overrides, validate assembled instances, retain assets, annotate source and distinguish preview from publication.
+
+Menu sources46959:216476 (7slots) and70540:43311 (Winnita) inspected. Shared Button masters27592:30462/31649,46587:109994,27592:31453/31661,46549:482129 already have no DropShadow (Tertiary retains BackgroundBlur). Unwanted shadows are legacy native effect overrides inside menu masters, not a missing brand token: offset0,2 / blur8 / opacity50%, with old/current variable bindings and no Tokens Studio boxShadow assignment. Removed DropShadow from19Button instances inside physical Winnita Menu COMPONENT variants; retained all BackgroundBlur and other effects. Nested balance-menu child inspected separately under its owning Winnita master. Original7slots masters, Button masters, all token JSON and common shadow scale unchanged. Previewed menu alterations are Figma-only; committing workflow documentation does not publish new menu/token values. Tab-bar theme package remains preview-only pending implementation/publication; adding its new state was a separate Figma source change.

@@ -229,3 +229,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Winnita Categories item Hover uses core.brand-30.100 lightblue; one existing alias changed,7slots untouched.
 
 * 2026-12-03: Arrow radius token added with intermediate core150 to preserve7slots6px while Winnita uses existingcore1002px.5source bindings, no existing token value changes.
+
+* 2026-12-03: Master-first Figma workflow is mandatory in AGENTS.md. Winnita Menu legacy button-shadow overrides removed inside owning menu masters; shared Button masters were already clean. No token JSON/7slots changes; see V2 notes.
