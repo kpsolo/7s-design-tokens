@@ -6509,9 +6509,9 @@
           "description": "Winnita V2 light draft: category card surface on white"
         },
         "hover": {
-          "value": "{semantic.background.slate-1}",
+          "value": "{core.brand-30.100}",
           "type": "color",
-          "description": "Winnita V2 light draft: category card surface on white"
+          "description": "Winnita category hover: stronger light blue from existing core, consistent with default and selected states"
         },
         "active": {
           "value": "{semantic.background.slate-4}",

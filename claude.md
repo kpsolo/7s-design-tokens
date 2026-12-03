@@ -225,3 +225,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Winnita Header item Hover uses existing blue10% core instead of green; one contextual alias changed,7slots untouched. Preview70520:24007.
 
 * 2026-12-03: Categories item arrows readable in Winnita:2existing surface/border aliases updated,5source glyphs use existing control.icon;7slots unchanged. Preview70521:31848.
+
+* 2026-12-03: Winnita Categories item Hover uses core.brand-30.100 lightblue; one existing alias changed,7slots untouched.

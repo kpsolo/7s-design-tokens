@@ -564,3 +564,8 @@ Approved Winnita-only contextual.header.item.fill.hover: core.brand-10.400a10→
 ### 2026-12-03 — Categories item arrow visibility
 
 Winnita contextual.homepage.section-item.nav-arrow.fill→core.white.a100; border→core.grey.200. Only2existing aliases changed; no new tokens/core/7slots edits.5Figma arrow glyph bindings in source70489:502037 switched semantic.icon.banner-cart.primary→existing contextual.navmenu.control.icon. Both7slots aliases resolvewhite100; source paints unchanged. Winnita glyph darkgrey600. Category gift illustrations remain externalassets. Preview70521:31848 uses existing category/text roles and text.md-strong; arrow native6px radii left unchanged (no dedicated radius binding yet).
+
+
+### 2026-12-03 — Blue Categories item Hover
+
+Approved Winnita contextual.category-item.fill.hover→core.brand-30.100 (#DEE8FF), replacing semantic.background.slate-1 warmgrey. One existing contextual token changed, no new paths/core/7slots edits. Default remainsblue50, Selected retainsblue border. Preview70521:31848 verified.
