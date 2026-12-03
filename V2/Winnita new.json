@@ -1009,10 +1009,10 @@
       "general-current": {
         "value": {
           "x": "{depth.0}",
-          "y": "8px",
-          "blur": "12px",
+          "y": "{depth.0}",
+          "blur": "{blur.0}",
           "spread": "{depth.0}",
-          "color": "{core.grey.a10}",
+          "color": "{core.white.a0}",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -4133,9 +4133,9 @@
           },
           "balance": {
             "fill": {
-              "value": "{semantic.background.slate-4}",
+              "value": "{core.white.a0}",
               "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "description": "Winnita mobile/desktop header balance: transparent surface from existing core."
             }
           }
         },
