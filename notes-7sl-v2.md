@@ -549,3 +549,8 @@ User approved global tracking consistency. Existing text.xs and text.xs-stronger
 ### 2026-12-03 — Winnita navigation controls radius2
 
 User requested2px corners on desktop category items and provider/search controls including mobile providers. Updated existing Winnita border-radius.menu-item, homepage.nav-menu.general and homepage.nav-menu.button to core.100=2. Mobile category circles retain menu-item-mob→core.full. Source mobile controls (Search+providers only) remapped menu-item-mob→homepage.nav-menu.general: both7slots roles resolve12 so original visual preserved. Current Winnita70509:205390 corners updated. No7slots JSON changes, no new tokens. Figma source bindings must be included when cloning; JSON alone does not remap controls.
+
+
+### 2026-12-03 — Provider/search control binding fix
+
+Added matching contextual.navmenu.control.fill.default and contextual.navmenu.control.icon to both sets, entirely from existing core.7slots fill→brand-30.50a25 (same previous category-role alias), icon→white.a100; Winnita fill→white.a100, icon→grey.600. Existing7slots values unchanged. Source Search+providers frames remapped away from category fill/border to new control fill + semantic.border.static.default; radius returned to menu-item-mob (7slots12 / Winnitafull). Original native paints preserved. Web Providers obsolete icon.general→existing contextual.input.icon.invert.tertiary (7slotswhite50 matches native; Winnita dark50). Current white section70513:209033 updated and rendered with visible icons and roundedwhite controls. Category circles/web2px remain unchanged. Core not extended.

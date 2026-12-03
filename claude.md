@@ -219,3 +219,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Approved shared Winnita xs/xs-stronger tracking -0.2px via existing primitive; category labels use Light Default / Medium Active. No7slots changes; see V2 notes.
 
 * 2026-12-03: Winnita nav desktop/control radii2px via existing core100; mobile category circles unchanged. Source control radius bindings separated with equal7slots12px aliases. No7slots value edits.
+
+* 2026-12-03: Provider/search isolated from category colors via2matching contextual control roles (existing core only); mobile controlswhite/round, web provider icon repaired. Existing7slots values unchanged; source bindings corrected.

@@ -6955,6 +6955,22 @@
           "type": "color"
         }
       }
+    },
+    "navmenu": {
+      "control": {
+        "fill": {
+          "default": {
+            "value": "{core.brand-30.50a25}",
+            "type": "color",
+            "description": "Provider/search controls separated from category surfaces"
+          }
+        },
+        "icon": {
+          "value": "{core.white.a100}",
+          "type": "color",
+          "description": "Mobile provider/search icon; preserves original7slots white"
+        }
+      }
     }
   },
   "Casino": {
