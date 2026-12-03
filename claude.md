@@ -227,3 +227,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Categories item arrows readable in Winnita:2existing surface/border aliases updated,5source glyphs use existing control.icon;7slots unchanged. Preview70521:31848.
 
 * 2026-12-03: Winnita Categories item Hover uses core.brand-30.100 lightblue; one existing alias changed,7slots untouched.
+
+* 2026-12-03: Arrow radius token added with intermediate core150 to preserve7slots6px while Winnita uses existingcore1002px.5source bindings, no existing token value changes.

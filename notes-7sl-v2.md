@@ -569,3 +569,8 @@ Winnita contextual.homepage.section-item.nav-arrow.fill→core.white.a100; borde
 ### 2026-12-03 — Blue Categories item Hover
 
 Approved Winnita contextual.category-item.fill.hover→core.brand-30.100 (#DEE8FF), replacing semantic.background.slate-1 warmgrey. One existing contextual token changed, no new paths/core/7slots edits. Default remainsblue50, Selected retainsblue border. Preview70521:31848 verified.
+
+
+### 2026-12-03 — Category arrow radius
+
+Added matching border-radius.core.150 intermediate step (7slots6, Winnita3) and border-radius.homepage.section-item.nav-arrow (7slots→core150=6; Winnita→core100=2). New paths needed because original arrows were hardcoded6 with no existing6radius primitive.5source shape bindings now use arrow radius role; original concrete7slots6 unchanged. All pre-existing JSON values compared unchanged in both sets, path parity and references checked. Prior preview70521:31848 has been removed by user; current copy may require Apply from updated source.

@@ -192,6 +192,11 @@
         "value": "2",
         "type": "borderRadius"
       },
+      "150": {
+        "value": "3",
+        "type": "borderRadius",
+        "description": "Intermediate radius step between100 and200; preserves7slots arrow6px"
+      },
       "200": {
         "value": "4",
         "type": "borderRadius"
@@ -412,6 +417,13 @@
         "web": {
           "value": "{border-radius.core.400}",
           "type": "borderRadius"
+        }
+      },
+      "section-item": {
+        "nav-arrow": {
+          "value": "{border-radius.core.100}",
+          "type": "borderRadius",
+          "description": "Category/navigation arrows: Winnita2px,7slots original6px"
         }
       }
     },
