@@ -7159,7 +7159,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.normal}",
         "fontSize": "{scale-1}",
-        "lineHeight": "{xs}"
+        "lineHeight": "{xs}",
+        "letterSpacing": "{letter-spacing.minus-0-2px}"
       },
       "type": "typography"
     },
@@ -7178,7 +7179,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.stronger}",
         "fontSize": "{scale-1}",
-        "lineHeight": "{xs}"
+        "lineHeight": "{xs}",
+        "letterSpacing": "{letter-spacing.minus-0-2px}"
       },
       "type": "typography"
     },

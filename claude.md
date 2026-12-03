@@ -215,3 +215,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Approved Nav-menu pale-cyan core.brand-30.25 added to both sets; Winnita #E3F9FF, 7slots aliases existing shade. Four Winnita fills mapped; all existing 7slots values unchanged. Local only, publication pending; see V2 notes.
 
 * 2026-12-03: Approved Winnita navigation package published: exact pale-cyan primitive, mobile blue/grey palette and full radii, negative xs-strong tracking.1701matching paths; all pre-existing7slots values and positive button tracking unchanged. Figma control assignments recorded in V2 notes; original-template cleanup remains deferred.
+
+* 2026-12-03: Approved shared Winnita xs/xs-stronger tracking -0.2px via existing primitive; category labels use Light Default / Medium Active. No7slots changes; see V2 notes.
