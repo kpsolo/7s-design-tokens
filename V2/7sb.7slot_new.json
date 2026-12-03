@@ -510,6 +510,20 @@
         "value": "{border-radius.core.300}",
         "type": "borderRadius"
       }
+    },
+    "tab-bar": {
+      "top": {
+        "value": "{border-radius.core.300}",
+        "type": "borderRadius"
+      },
+      "bottom": {
+        "value": "{border-radius.core.0}",
+        "type": "borderRadius"
+      },
+      "special": {
+        "value": "{border-radius.core.full}",
+        "type": "borderRadius"
+      }
     }
   },
   "border": {
@@ -1734,6 +1748,10 @@
         ],
         "type": "boxShadow"
       }
+    },
+    "up-button": {
+      "value": "{shadow.drop.md}",
+      "type": "boxShadow"
     }
   },
   "contextual": {
@@ -5960,6 +5978,22 @@
         "special": {
           "value": "linear-gradient(0deg, #B8DFE1 0.03%, #EBF2FC 58.33%, #EFF5FF 99.97%)",
           "type": "color"
+        }
+      },
+      "panel": {
+        "border": {
+          "value": "{core.white.a0}",
+          "type": "color"
+        }
+      },
+      "typography": {
+        "default": {
+          "value": "{text.xs-strong}",
+          "type": "typography"
+        },
+        "active": {
+          "value": "{text.xs-stronger}",
+          "type": "typography"
         }
       }
     },

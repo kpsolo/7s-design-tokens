@@ -231,3 +231,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Arrow radius token added with intermediate core150 to preserve7slots6px while Winnita uses existingcore1002px.5source bindings, no existing token value changes.
 
 * 2026-12-03: Master-first Figma workflow is mandatory in AGENTS.md. Winnita Menu legacy button-shadow overrides removed inside owning menu masters; shared Button masters were already clean. No token JSON/7slots changes; see V2 notes.
+
+* 2026-12-03: Published approved Tab-bar Winnita palette/flatpanel/Upbutton and GLOBAL orangeWarningBadge;7matching context/radius/shadow paths added,1712matching tokens. Existing7slots values unchanged. Sourcebindings andSpecialActive variant corrected, finalQA70570:44553; see V2 notes.
