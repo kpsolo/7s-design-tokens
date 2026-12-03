@@ -22,5 +22,5 @@ Refer to [claude.md](file:///c:/Work/7slots/claude.md) for full project context,
 * When replacing an icon asset, verify token bindings on the replacement vector: the new glyph may have lost the previous fill/stroke assignment.
 * Keep image/icon/logo/provider assets linked. Do not detach assets as a shortcut for fixing UI bindings.
 * Preserve existing 7slots token values and visual output during brand adaptations unless the user explicitly authorizes a change. Keep matching token paths across brand sets, reuse existing primitives and semantic/contextual roles where appropriate.
-* Leave a visible Figma annotation by the affected source master describing old/new bindings, visual impact, affected brands and publication status. Record token changes in the relevant notes file.
+* Leave visible Figma annotations only for fundamental core, token architecture or component-logic changes. Do not annotate minor size, shadow or stale-override fixes. When needed, describe the logic and affected brands concisely near the source master; keep routine history in repository notes.
 * If the user requests preview before approval, keep original masters and Git values unchanged until approval, except source changes explicitly authorized in the same request. Clearly distinguish Figma bindings, native instance overrides and repository token values.

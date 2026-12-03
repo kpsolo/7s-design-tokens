@@ -237,3 +237,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Winnita Mobile Header existing-role publication: transparent balance, zero header shadow;11master color binding fixes, no new paths/7slots JSON changes. Preview70579:44795;annotation70586:45102. Shared balance typography retained;Regular only in approved Winnita preview. See V2 notes.
 
 * 2026-12-03: Header Registration stale40px/shadow corrected in owningcontrols master47417:385844 +3assembled overrides;existingMD roles reused. Bothbrand outputs affected here by explicitapproval;tokenJSON unchanged. See V2 notes/annotation70586:45102.
+
+* 2026-12-03: Desktop Header47417:390067 fouricon roles→existingheader.item.icon.default;burger legacyshadow/radius clearedinowningmaster. Remoteasset retained;7slotsnativefills unchanged,tokenJSON unchanged. Winnita preview70595:46682.
