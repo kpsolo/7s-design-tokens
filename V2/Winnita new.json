@@ -5326,11 +5326,11 @@
       "section-item": {
         "nav-arrow": {
           "fill": {
-            "value": "{core.white.a5}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "border": {
-            "value": "{core.white.a5}",
+            "value": "{core.grey.200}",
             "type": "color"
           }
         }

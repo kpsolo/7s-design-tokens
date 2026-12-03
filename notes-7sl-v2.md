@@ -559,3 +559,8 @@ Added matching contextual.navmenu.control.fill.default and contextual.navmenu.co
 ### 2026-12-03 — Winnita Header item hover
 
 Approved Winnita-only contextual.header.item.fill.hover: core.brand-10.400a10→existing core.brand-30.500a10 (blue10%). All other header tokens/core/7slots unchanged. Four-state preview70520:24007 on navigation page: Defaultgrey, Hoverblue/pale blue, Selectedblue/transparent, Disabledgrey; existing text.md-strong AksharRegular17/24, radius2. Header source originals unchanged.
+
+
+### 2026-12-03 — Categories item arrow visibility
+
+Winnita contextual.homepage.section-item.nav-arrow.fill→core.white.a100; border→core.grey.200. Only2existing aliases changed; no new tokens/core/7slots edits.5Figma arrow glyph bindings in source70489:502037 switched semantic.icon.banner-cart.primary→existing contextual.navmenu.control.icon. Both7slots aliases resolvewhite100; source paints unchanged. Winnita glyph darkgrey600. Category gift illustrations remain externalassets. Preview70521:31848 uses existing category/text roles and text.md-strong; arrow native6px radii left unchanged (no dedicated radius binding yet).
