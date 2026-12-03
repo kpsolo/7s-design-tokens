@@ -544,3 +544,8 @@ Figma approved preview70497:24012 uses existing text.md-strong for Providers Reg
 ### 2026-12-03 — Shared Winnita xs tracking
 
 User approved global tracking consistency. Existing text.xs and text.xs-stronger now also reference letter-spacing.minus-0-2px, matching text.xs-strong. These are shared typography tokens: all Winnita consumers of these styles inherit -0.2px after Apply. Font weights unchanged (Light300 / Regular400 / Medium500). Current Winnita section70489:502135 category labels remapped to text.xs Default and text.xs-stronger Active; reference70489:502779 and dark7slots section untouched. Only two composite values changed, no new tokens, no7slots edits.
+
+
+### 2026-12-03 — Winnita navigation controls radius2
+
+User requested2px corners on desktop category items and provider/search controls including mobile providers. Updated existing Winnita border-radius.menu-item, homepage.nav-menu.general and homepage.nav-menu.button to core.100=2. Mobile category circles retain menu-item-mob→core.full. Source mobile controls (Search+providers only) remapped menu-item-mob→homepage.nav-menu.general: both7slots roles resolve12 so original visual preserved. Current Winnita70509:205390 corners updated. No7slots JSON changes, no new tokens. Figma source bindings must be included when cloning; JSON alone does not remap controls.

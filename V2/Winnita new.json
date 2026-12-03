@@ -361,7 +361,7 @@
       }
     },
     "menu-item": {
-      "value": "{border-radius.core.200}",
+      "value": "{border-radius.core.100}",
       "type": "borderRadius"
     },
     "category-item": {
@@ -400,11 +400,11 @@
     "homepage": {
       "nav-menu": {
         "general": {
-          "value": "{border-radius.core.300}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         },
         "button": {
-          "value": "{border-radius.core.full}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         }
       },
