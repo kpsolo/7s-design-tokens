@@ -7046,7 +7046,7 @@
     "type": "fontSizes"
   },
   "scale-6": {
-    "value": "20px",
+    "value": "24px",
     "type": "fontSizes"
   },
   "scale-7": {
@@ -7074,7 +7074,7 @@
     "type": "lineHeights"
   },
   "lg": {
-    "value": "24px",
+    "value": "28px",
     "type": "lineHeights"
   },
   "xl": {

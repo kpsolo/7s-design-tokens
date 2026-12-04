@@ -261,3 +261,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-04: Removed duplicate tabs.pop-up.item.text from both sets/export map; use existing text.md. game-label unchanged. 1708 paths per set; not pushed. Figma old style retained pending any later consumer discovery.
 
 - 2026-12-04: Superseded banner-specific accent change. Banner uses existing semantic.text.brand.primary; Winnita primary green, existing blue contextual consumers use static accent. 7slots/Core unchanged; not pushed.
+
+- 2026-12-04: Approved7slots baseline restoration scale-6=24px, lg=28px; heading.lg-stronger24/28. Winnita unchanged; not pushed.

@@ -710,3 +710,7 @@ User explicitly superseded yellow7slots/greenWinnita requirement: banner accent 
 User rejected extra banner accent role for this purpose. Reverted preceding unpushed semantic.text.banner-cart.accent changes in both sets to HEAD. Existing Winnita semantic.text.brand.primary → core.brand-10.500 (#39CC59). 7slots remains unchanged at core.brand-10.400 (#2DD890). Existing 28 Winnita contextual blue consumers redirected to semantic.text.static.accent (text) or semantic.icon.static.accent (icon), preserving resolved blue values. Source banner amount and preview use semantic.text.brand.primary. No added/deleted tokens, no Core/typography edits. Existing banner-cart.accent retained; broader direct-binding audit deferred.
 
 2026-12-04 PUBLICATION APPROVED: Winnita brand.primary green and28 blue-preserving contextual aliases; banner master uses brand.primary. No added/deleted tokens;1708 per set. Core and7slots JSON unchanged.
+
+
+## 2026-12-04 — Restore approved7slots typography baseline (not pushed)
+User approved restoring scale-6 from20px to24px and line-height lg from24px to28px in7slots only. heading.lg-stronger remains accent/text.stronger/scale-6/lg and resolves Inter Semi Bold60024/28. Existing consumers: heading.lg-strong24/28, text.lg/text.lg-stronger/wheel.sector.lg keep their sizes with28px line-height. No new tokens, no typography path changes, Winnita unchanged. This explicitly authorized baseline restoration supersedes prior freeze for these two primitive values only.
