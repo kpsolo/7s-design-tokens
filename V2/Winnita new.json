@@ -387,7 +387,7 @@
     },
     "balance": {
       "item": {
-        "value": "{blur.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       },
       "balance": {
@@ -4498,8 +4498,9 @@
     "balance": {
       "item": {
         "fill": {
-          "value": "{core.white.a10}",
-          "type": "color"
+          "value": "{semantic.background.slate-3}",
+          "type": "color",
+          "description": "Winnita balance cards: visible light-grey surface on white dropdowns, via existing semantic surface."
         }
       }
     },

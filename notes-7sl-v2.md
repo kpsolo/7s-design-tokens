@@ -645,3 +645,16 @@ Sourceowningmobilecontrolsmaster46801:523775 burgerI46801:523778;46591:75390;901
 ### 2026-12-04 — Published unified Winnita primary content colour
 
 Supersedes pending status above. User reported source34841:73000 stillappeared dark afterApply because approvedfourrolechanges hadnotbeenpublished. VerifiedmasterBalance60217:47182 usessemantic.text.default.primary andbothmasterburgersI47417:385843;46591:75390;9014:356 / I46801:523778;46591:75390;9014:356 usecontextual.navmenu.control.icon. Publishapproved4Winnitarolechanges now: primarytextandiconscore.grey.600alpha80%,navcontrolandinputinvertsecondaryaliasdefaulticon. Sourceandpreviewbindingsalreadycorrect;noadditionalinstancepasses. Primarycolournow#192947at.8 (#47546Conwhite). Core,radiusandtypographyunchanged;all7slotsJSONunchanged;1712matchingpathsandacyclicreferencesvalidated. Refresh/pullTokensStudiofrommainbeforeApply;thisisnotarecordedinteractiveApplycycle. Brandwideprimaryroleimpactwasexplicitlyapprovedpreviously.
+
+
+### 2026-12-04 — Pending Winnita balance card visibility
+
+User reported missing Email and nearly invisible balancecard surfaces onwhite dropdowns. Sourcecompactmenuwrap65858:297019 Email65802:288852 stillusedsemantic.text.banner-cart.primary;reboundONLYmasteremailfill→existingsemantic.text.default.primary. 7slotsvaluewhite100unchanged;WinnitaafterApplyusesprimary#19294780%. Otherexaminedtexts alreadyusecorrectdefaultroles;no blankettextrecolour.
+
+OneexistingWinnitarolevalueprepared: contextual.balance.item.fill core.white.a10→semantic.background.slate-3→existingcore.grey.50#F0F2F5. Appliesbalancecardsviaexistingbindings;Core,all7slotsJSON,primarycoloursettings,radii,typographyunchanged. No pathsadded.1712matchingpaths/references/cyclesvalidated. Maincardicons/badgesretained.
+
+Newisolatedpreview70669:27131 withdedicatedpreviewmasters70667:26914;menu/card/compactprofile renderedfromcurrentpreparedJSON,screenshotverified:Emailvisibleand3balancecardsdistinctonwhite. Originalcomponentgeometry/contentunchanged;onlymasterEmailbindingfixed.FigmaApplynotexecutedandGitpublicationPENDING. No newannotationforroutinefix.
+
+2026-12-04 pendingreadabilitypackageaddition: userrequestedstandardWinnita2pxcardcorners. Existingborder-radius.balance.item previouslyaliasedblur.200(8px);Winnitaonlynowaliasesborder-radius.core.100(2px). Original7slotsaliasblur.200retainedunchanged. Applied2pxonlytopreviewcardmaster70667:26978 andthreeconfirmedpreviewcardoverridesinside70667:26915;sourcecardmasteralreadyusesexistingrole. Coreunchanged. Preparedpackagenow2Winnitatokenobjects(surface+radius),notpushed.
+
+2026-12-04 PUBLICATION: userapprovedpushingthe2balancecardrolechanges(surface#F0F2F5/radius2px). This supersedesPENDINGstatusabove. AllCoreand7slotsJSONunchanged;1712matchingpaths,references/cyclesvalidated. RefreshTokensStudiofrommainthenApplyWinnita. EmailmasterbindingfixissavedinFigmaanddoesnotrequireanotherJSONchange.

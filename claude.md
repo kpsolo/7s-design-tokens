@@ -245,3 +245,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-04: PublishedWinnita existingheader special-menu radiusalias→core.100(2px);Core/7slotsunchanged. Previewprofileicongraybinding recordedseparately;seeV2notes.
 
 * 2026-12-04 PUBLISHED: Winnita primary text/icon semantics→existinggrey600alpha80%,2controlaliasesunified;4existingtokenobjectchanges,noCore/7slotschanges. Preview70647:45456,sourceburgerfixed. PublishedafteruserreportedoldApplycolour;seeV2notes.
+
+* 2026-12-04 PUBLISHED: Winnita balancecardsurface→existingslate3grey50/radius→existingcore100(2px);compactmenuEmailmaster→defaultprimaryinFigma. Preview70669:27131,Core/7slotsunchanged;seeV2notes.
