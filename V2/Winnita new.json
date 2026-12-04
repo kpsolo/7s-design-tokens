@@ -415,7 +415,7 @@
       },
       "winning-now": {
         "web": {
-          "value": "{border-radius.core.400}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         }
       },
@@ -5339,17 +5339,17 @@
       },
       "winning-now": {
         "background": {
-          "value": "{core.brand-60.900}",
+          "value": "{semantic.background.slate-4}",
           "type": "color"
         },
         "item": {
           "background": {
             "default": {
-              "value": "{core.brand-60.700}",
+              "value": "{core.brand-60.400}",
               "type": "color"
             },
             "hover": {
-              "value": "{core.brand-60.500}",
+              "value": "{core.brand-60.300}",
               "type": "color"
             }
           }
