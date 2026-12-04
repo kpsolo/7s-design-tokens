@@ -14,6 +14,8 @@ Refer to [claude.md](file:///c:/Work/7slots/claude.md) for full project context,
 
 ## Figma: always fix component masters
 
+* Prefer reusing or consolidating existing tokens over adding new component-specific roles. Audit direct and indirect consumers before repurposing a role; preserve unrelated appearances through existing appropriate aliases. Do not claim a token-count reduction unless tokens were actually removed after a usage audit.
+
 * Before changing a component or nested element, resolve its main `COMPONENT` / `COMPONENT_SET` and inspect the owning parent master. Do not treat an assembled instance or preview as the source of truth.
 * Fix the source master first, then verify both standalone and assembled instances. Preview-only changes must be explicitly labelled and must not be reported as a complete theme-switch fix.
 * For a shared child (Button, Badge, Input, icon), inspect its own master and the parent master's overrides. A correct child master can still be masked by old fills, effects, typography or Tokens Studio bindings in the parent master.

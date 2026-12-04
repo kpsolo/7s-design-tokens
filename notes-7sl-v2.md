@@ -667,3 +667,14 @@ User approved publication and deleted the separate desktop variant, choosing ONE
 SecondexistingWinnitarole: contextual.game-counter.fill whitea8→semantic.background.slate-4(#EBF1FF) forvisiblecounterbackgroundonwhite. NoCore/newpaths/7slotsJSONchanges. SourceSection-title owningmastericonvectors contextual.menu-item.icon.default→existingcategoryrole contextual.menu-item.mob.icon.default, same7slotsgradient15/Winnitablue#0A5AC9;nativeoriginalpaintsunchanged. No globalasset/iconmasterrecolour.
 
 Preview70674:169902 usesdedicatedclonedmasters70673:169889/169894. Atpreviewcreationdesktopsourceopacitywas20%;onlypreviewcopywasnormalizedto100% andoriginalopacitypreserved. Desktopsourcehasnowbeendeletedbyuser;thepreviewwasnotarequesttoreintroduceit. Capsdrivenbytypographytoken,characterstringspreserved;Seeallordinarycase.1712paths/referencegraph/Core/7slotsvalidated. RefreshGitTokensStudioandApplyWinnita;nointeractiveApplyrecorded.
+
+
+### 2026-12-04 — Pending reused Winnita secondary text accent
+
+User explicitly rejected adding a Winning-now amount token: reuse existing semantic.text.brand.secondary and aim to reduce, not grow token counts. Changed only Winnita existingsecondaryvalue core.brand-30.500→core.additionals.gold (#FFC13B, intentionallyexistinggoldratherthanexactreference#FCFF71). No newrole/Core primitive. Winningcardamount master47175:358115 alreadyusessemantic.text.brand.secondary;noFigmaassignmentrequiredforthiscolourchange.
+
+Dependency audit foundtwoexistingcontextaliasesusingsecondary: contextual.ingame.mob.navmenu.item.active and contextual.lootboxes.label.vip.text. To preserve their existingblue#0A5AC9, remapped both toexisting semantic.text.brand.primary;no newtokens. OtherdirectFigma consumers ofsecondarywillinheritgoldafterpublication/Apply;thisisintendedsecondaryaccentsemantics. No fullfileFigmausageauditclaimed.
+
+ThreeexistingWinnitatokenobjectsmodified,1712matchingpaths/countunchanged,allaliases/cycleschecked,Coreandall7slotsJSONunchanged. No separatecontextual.homepage.winning-now.item.text.amount added. ChangespreparedNOTcommitted/pushed. Winning-now backgrounds,whitecardtextandusername typography remain study/proposalonly,notimplementedbythispackage.
+
+2026-12-04 PUBLICATION: userrequestedpushingtheprevioussecondaryaccentpackagebutexplicitlyDEFERREDremovalofallthreeon-brandroles. Published3existingWinnitarolechangesonly,goldsecondaryand2blue-preservingcontextualaliases.1712tokensretained,noon-brandchanges;Core/7slotsunchanged,aliases/cyclesvalidated. Winningblockbackground/whitecardtext/fontadaptationremainfuturework.

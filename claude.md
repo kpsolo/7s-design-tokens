@@ -249,3 +249,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-04 PUBLISHED: Winnita balancecardsurface→existingslate3grey50/radius→existingcore100(2px);compactmenuEmailmaster→defaultprimaryinFigma. Preview70669:27131,Core/7slotsunchanged;seeV2notes.
 
 * 2026-12-04: PublishedWinnitaSection-title heading.mluppercase + game-counterlightbluesurface;existingcategoryiconroleassignedinmaster. Userremoveddesktopvariant,ONEsharedcomponentforall;doNOTrestore. Core/7slotsunchanged;seeV2notes.
+
+* 2026-12-04 PUBLISHED: ReuseWinnitasemantic.text.brand.secondary→existinggoldFFC13B;Ingame/VIPcontextaliases→existingbrand.primarypreservingblue.Noamountroleadded;1712tokensunchanged,Core/7slotsunchanged.On-brandremovalexplicitlydeferred.

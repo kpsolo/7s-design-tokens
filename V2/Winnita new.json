@@ -4013,7 +4013,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{semantic.text.brand.secondary}",
+              "value": "{semantic.text.brand.primary}",
               "type": "color"
             }
           }
@@ -6781,7 +6781,7 @@
         },
         "vip": {
           "text": {
-            "value": "{semantic.text.brand.secondary}",
+            "value": "{semantic.text.brand.primary}",
             "type": "color"
           },
           "fill": {
@@ -9489,9 +9489,9 @@
           "description": "Winnita V2 light draft: light-theme text.brand role"
         },
         "secondary": {
-          "value": "{core.brand-30.500}",
+          "value": "{core.additionals.gold}",
           "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.brand role"
+          "description": "Winnita secondary accent text: existing core gold, reused for winning amounts; no separate amount token."
         },
         "on-brand": {
           "value": "{core.white.a100}",
