@@ -10626,21 +10626,6 @@
       }
     }
   },
-  "tabs": {
-    "pop-up": {
-      "item": {
-        "text": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{Regular}",
-            "fontSize": "14px",
-            "lineHeight": "20px"
-          },
-          "type": "typography"
-        }
-      }
-    }
-  },
   "complete-registration-btn": {
     "value": {
       "fontFamily": "{main}",

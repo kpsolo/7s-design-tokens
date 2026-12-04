@@ -696,3 +696,7 @@ Approved existing contextual roles now reference core.white.a100 directly. Both 
 
 ## 2026-12-04 — Approved removal of three unused brand text roles
 Deleted semantic.text.brand.on-brand, on-brand-secondary and on-brand-tertiary from both V2 sets after all repository consumers were redirected to existing contextual/Core roles. Removed corresponding V2/$themes.json export mapping keys. 1709 matching paths per set remain; references/cycles and unchanged resolved values checked. Core, radius primitives and typography unchanged. Figma direct-binding audit is incomplete (page queries returned no text); do not claim these roles have no direct Figma consumers or that Figma cleanup is complete. Native Figma variables/styles were not deleted. User authorized repository cleanup and push.
+
+
+## 2026-12-04 — Popup tab typography consolidation (not pushed)
+User approved removing tabs.pop-up.item.text in favor of existing text.md. Deleted definition from both sets and export map. No JSON consumers required remapping. 1708 matching paths remain. 7slots old style equals text.md (Inter Regular14/20); Winnita text.md is Akshar Light17/24, approved as shared style. game-label.text and Core untouched. Figma local style S:46d889a918e5859c1672a7c4535d555b045ac26c, exists; no exact-style consumers returned by document query, no direct token consumers found on inspected Tabs/Popup pages. Native style retained; no component reassignment claimed without a found consumer.
