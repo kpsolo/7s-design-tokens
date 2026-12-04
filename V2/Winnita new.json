@@ -3906,7 +3906,7 @@
             "type": "color"
           },
           "secondary": {
-            "value": "rgba(20, 33, 58, 0.7)",
+            "value": "{semantic.icon.default.primary}",
             "type": "color"
           },
           "tertiary": {
@@ -7125,9 +7125,9 @@
           }
         },
         "icon": {
-          "value": "{core.grey.600}",
+          "value": "{semantic.icon.default.primary}",
           "type": "color",
-          "description": "Mobile provider/search icon; preserves original7slots white"
+          "description": "Header/navigation controls inherit the default Winnita icon colour."
         }
       }
     }
@@ -9373,9 +9373,18 @@
       },
       "default": {
         "primary": {
-          "value": "{core.grey.400}",
+          "value": "{core.grey.600}",
           "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.default role"
+          "description": "Winnita production reference: primary content #192947 at 80% opacity from existing core.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.8",
+                "space": "lch"
+              }
+            }
+          }
         },
         "secondary": {
           "value": "{core.grey.300}",
@@ -9449,7 +9458,16 @@
         "primary": {
           "value": "{core.grey.600}",
           "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.default role"
+          "description": "Winnita production reference: primary content #192947 at 80% opacity from existing core.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.8",
+                "space": "lch"
+              }
+            }
+          }
         },
         "secondary": {
           "value": "{core.grey.400}",

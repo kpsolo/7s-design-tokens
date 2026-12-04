@@ -243,3 +243,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Header cleanup documented;approved6Level700→600 +2Registrationpadding8→4 bindingchanges appliedinFigma. Existingvariablesonly,Core/V2JSONunchanged. RemoteBurger3inheritedassignmentsstilldeferred;comparison70612:46909.
 
 * 2026-12-04: PublishedWinnita existingheader special-menu radiusalias→core.100(2px);Core/7slotsunchanged. Previewprofileicongraybinding recordedseparately;seeV2notes.
+
+* 2026-12-04 PUBLISHED: Winnita primary text/icon semantics→existinggrey600alpha80%,2controlaliasesunified;4existingtokenobjectchanges,noCore/7slotschanges. Preview70647:45456,sourceburgerfixed. PublishedafteruserreportedoldApplycolour;seeV2notes.
