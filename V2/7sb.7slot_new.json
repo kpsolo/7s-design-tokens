@@ -2782,7 +2782,7 @@
           }
         },
         "content": {
-          "value": "{semantic.text.brand.on-brand}",
+          "value": "{core.white.a100}",
           "type": "color"
         },
         "normal": {
@@ -5057,7 +5057,7 @@
         },
         "text": {
           "date": {
-            "value": "{semantic.text.brand.on-brand-secondary}",
+            "value": "{core.white.a100}",
             "type": "color"
           }
         }
@@ -5599,7 +5599,7 @@
             "type": "color"
           },
           "selected": {
-            "value": "{semantic.text.brand.on-brand}",
+            "value": "{core.white.a100}",
             "type": "color"
           }
         },
@@ -9041,18 +9041,6 @@
         },
         "secondary": {
           "value": "{core.additionals.accent-secondary}",
-          "type": "color"
-        },
-        "on-brand": {
-          "value": "{core.white.a100}",
-          "type": "color"
-        },
-        "on-brand-secondary": {
-          "value": "{core.white.a100}",
-          "type": "color"
-        },
-        "on-brand-tertiary": {
-          "value": "{core.white.a100}",
           "type": "color"
         }
       },

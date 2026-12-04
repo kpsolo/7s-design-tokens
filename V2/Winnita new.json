@@ -4181,7 +4181,7 @@
           "type": "color"
         },
         "text": {
-          "value": "{semantic.text.brand.on-brand}",
+          "value": "{core.white.a100}",
           "type": "color",
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         }
@@ -5149,7 +5149,7 @@
         },
         "text": {
           "date": {
-            "value": "{semantic.text.brand.on-brand-secondary}",
+            "value": "{core.white.a100}",
             "type": "color"
           }
         }
@@ -5719,7 +5719,7 @@
             "type": "color"
           },
           "selected": {
-            "value": "{semantic.text.brand.on-brand}",
+            "value": "{core.white.a100}",
             "type": "color"
           }
         },
@@ -9492,21 +9492,6 @@
           "value": "{core.additionals.gold}",
           "type": "color",
           "description": "Winnita secondary accent text: existing core gold, reused for winning amounts; no separate amount token."
-        },
-        "on-brand": {
-          "value": "{core.white.a100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.brand role"
-        },
-        "on-brand-secondary": {
-          "value": "{core.white.a100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.brand role"
-        },
-        "on-brand-tertiary": {
-          "value": "{core.grey.600}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.brand role"
         }
       },
       "disabled": {

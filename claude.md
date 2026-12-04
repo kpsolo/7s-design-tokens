@@ -255,3 +255,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-04: Winning-now Winnita background and radius aliases approved for publication; see notes-7sl-v2.md.
 
 - 2026-12-04: Primary/Secondary button text references simplified to existing Core whites in both sets; visual values unchanged, no new tokens, not pushed. See V2 notes.
+
+- 2026-12-04: Calendar/timer and brand-specific Show More/notification contextual aliases now point directly to existing white Core; values preserved; publication approved. Three on-brand text roles removed from V2 sets/export mappings; Figma direct-binding audit remains incomplete.

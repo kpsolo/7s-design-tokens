@@ -688,3 +688,11 @@ Winning-now radius follow-up: existing Winnita border-radius.homepage.winning-no
 
 ## 2026-12-04 — Button text aliases simplified (not pushed)
 User requested no new intermediate tokens. In both 7slots and Winnita, contextual.button.primary.text.default and contextual.button.secondary.text.default now reference core.white.a100 directly; their text.disabled roles reference core.white.a50 directly. Existing hover/active aliases remain within contextual.button. Four existing values redirected per set, no paths added/deleted, every resolved token value unchanged, including 7slots. No Core, typography or Figma binding changes. The on-brand semantic roles remain for other consumers pending a separate usage audit.
+
+
+## 2026-12-04 — Remaining on-brand contextual consumers simplified (not pushed)
+Approved existing contextual roles now reference core.white.a100 directly. Both sets: contextual.datepicker.item.text.selected and contextual.deals.timer.text.date. 7slots only: contextual.thumb-games.show-more.content. Winnita only: contextual.header.notification.text. Three existing aliases per set, no paths added/deleted, all resolved token values verified unchanged. Core and typography unchanged. Three semantic.text.brand.on-brand* roles retained pending reliable Figma direct-binding audit.
+
+
+## 2026-12-04 — Approved removal of three unused brand text roles
+Deleted semantic.text.brand.on-brand, on-brand-secondary and on-brand-tertiary from both V2 sets after all repository consumers were redirected to existing contextual/Core roles. Removed corresponding V2/$themes.json export mapping keys. 1709 matching paths per set remain; references/cycles and unchanged resolved values checked. Core, radius primitives and typography unchanged. Figma direct-binding audit is incomplete (page queries returned no text); do not claim these roles have no direct Figma consumers or that Figma cleanup is complete. Native Figma variables/styles were not deleted. User authorized repository cleanup and push.
