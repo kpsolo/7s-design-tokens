@@ -658,3 +658,12 @@ Newisolatedpreview70669:27131 withdedicatedpreviewmasters70667:26914;menu/card/c
 2026-12-04 pendingreadabilitypackageaddition: userrequestedstandardWinnita2pxcardcorners. Existingborder-radius.balance.item previouslyaliasedblur.200(8px);Winnitaonlynowaliasesborder-radius.core.100(2px). Original7slotsaliasblur.200retainedunchanged. Applied2pxonlytopreviewcardmaster70667:26978 andthreeconfirmedpreviewcardoverridesinside70667:26915;sourcecardmasteralreadyusesexistingrole. Coreunchanged. Preparedpackagenow2Winnitatokenobjects(surface+radius),notpushed.
 
 2026-12-04 PUBLICATION: userapprovedpushingthe2balancecardrolechanges(surface#F0F2F5/radius2px). This supersedesPENDINGstatusabove. AllCoreand7slotsJSONunchanged;1712matchingpaths,references/cyclesvalidated. RefreshTokensStudiofrommainthenApplyWinnita. EmailmasterbindingfixissavedinFigmaanddoesnotrequireanotherJSONchange.
+
+
+### 2026-12-04 — Winnita Homepage Section title
+
+User approved publication and deleted the separate desktop variant, choosing ONE shared component for all sizes. Do not restore the deleted desktop/set. Source had Desktop47142:100206 andMobile47212:226923;Winnita productionreference70645:387420 uses TekoRegular24/26uppercase andAksharRegularlink. Reused existing currentheading roles: retained heading.ml font/size/lineheight but addedtextCase→existingtext-case.uppercase inWinnita. This uppercase change affects allWinnita heading.ml consumers, matchingprevioususerrequirementforuppercaseheadings;notalinktextcasechange.
+
+SecondexistingWinnitarole: contextual.game-counter.fill whitea8→semantic.background.slate-4(#EBF1FF) forvisiblecounterbackgroundonwhite. NoCore/newpaths/7slotsJSONchanges. SourceSection-title owningmastericonvectors contextual.menu-item.icon.default→existingcategoryrole contextual.menu-item.mob.icon.default, same7slotsgradient15/Winnitablue#0A5AC9;nativeoriginalpaintsunchanged. No globalasset/iconmasterrecolour.
+
+Preview70674:169902 usesdedicatedclonedmasters70673:169889/169894. Atpreviewcreationdesktopsourceopacitywas20%;onlypreviewcopywasnormalizedto100% andoriginalopacitypreserved. Desktopsourcehasnowbeendeletedbyuser;thepreviewwasnotarequesttoreintroduceit. Capsdrivenbytypographytoken,characterstringspreserved;Seeallordinarycase.1712paths/referencegraph/Core/7slotsvalidated. RefreshGitTokensStudioandApplyWinnita;nointeractiveApplyrecorded.

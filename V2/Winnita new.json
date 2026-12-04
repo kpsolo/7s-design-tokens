@@ -6594,7 +6594,7 @@
     },
     "game-counter": {
       "fill": {
-        "value": "{core.white.a8}",
+        "value": "{semantic.background.slate-4}",
         "type": "color"
       }
     },
@@ -7428,7 +7428,8 @@
         "fontFamily": "{accent}",
         "fontWeight": "{Regular}",
         "fontSize": "{scale-5}",
-        "lineHeight": "{lg}"
+        "lineHeight": "{lg}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
