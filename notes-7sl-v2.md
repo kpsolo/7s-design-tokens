@@ -700,3 +700,13 @@ Deleted semantic.text.brand.on-brand, on-brand-secondary and on-brand-tertiary f
 
 ## 2026-12-04 — Popup tab typography consolidation (not pushed)
 User approved removing tabs.pop-up.item.text in favor of existing text.md. Deleted definition from both sets and export map. No JSON consumers required remapping. 1708 matching paths remain. 7slots old style equals text.md (Inter Regular14/20); Winnita text.md is Akshar Light17/24, approved as shared style. game-label.text and Core untouched. Figma local style S:46d889a918e5859c1672a7c4535d555b045ac26c, exists; no exact-style consumers returned by document query, no direct token consumers found on inspected Tabs/Popup pages. Native style retained; no component reassignment claimed without a found consumer.
+
+
+## 2026-12-04 — Banner accent green in both brands (not pushed)
+User explicitly superseded yellow7slots/greenWinnita requirement: banner accent must now be green in both brands. Existing semantic.text.banner-cart.accent now references core.brand-10.500 in both sets (7slots#39C270, Winnita#39CC59). No Core primitive edits/new tokens. Source amount60225:571114 already uses this semantic role; update native source/preview paint accordingly. Winning-now gold/secondary role unaffected.
+
+
+## 2026-12-04 — Superseding banner accent proposal: reuse brand.primary (not pushed)
+User rejected extra banner accent role for this purpose. Reverted preceding unpushed semantic.text.banner-cart.accent changes in both sets to HEAD. Existing Winnita semantic.text.brand.primary → core.brand-10.500 (#39CC59). 7slots remains unchanged at core.brand-10.400 (#2DD890). Existing 28 Winnita contextual blue consumers redirected to semantic.text.static.accent (text) or semantic.icon.static.accent (icon), preserving resolved blue values. Source banner amount and preview use semantic.text.brand.primary. No added/deleted tokens, no Core/typography edits. Existing banner-cart.accent retained; broader direct-binding audit deferred.
+
+2026-12-04 PUBLICATION APPROVED: Winnita brand.primary green and28 blue-preserving contextual aliases; banner master uses brand.primary. No added/deleted tokens;1708 per set. Core and7slots JSON unchanged.

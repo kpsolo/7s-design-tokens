@@ -2810,13 +2810,13 @@
           }
         },
         "content": {
-          "value": "{semantic.text.brand.primary}",
+          "value": "{semantic.text.static.accent}",
           "type": "color",
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         },
         "normal": {
           "content": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           },
           "fill": {
@@ -3703,7 +3703,7 @@
         },
         "text": {
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           },
           "default": {
@@ -4013,7 +4013,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.static.accent}",
               "type": "color"
             }
           }
@@ -4043,7 +4043,7 @@
       "talisman": {
         "text": {
           "accent": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "talisman "
           }
@@ -4080,12 +4080,12 @@
             "description": "Winnita V2 light draft: production neutral navigation text #525252; selected navigation uses blue #0A5AC9"
           },
           "hover": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Winnita V2 light draft: desktop navigation in white header"
           },
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Winnita V2 light draft: desktop navigation in white header"
           }
@@ -4126,7 +4126,7 @@
               "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
             },
             "hover": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.static.accent}",
               "type": "color",
               "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
             }
@@ -4194,12 +4194,12 @@
             "description": "Winnita V2 light draft: production neutral navigation text #525252; selected navigation uses blue #0A5AC9"
           },
           "hover": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Winnita V2 light draft: header text on white"
           },
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Winnita V2 light draft: header text on white"
           },
@@ -4368,11 +4368,11 @@
           "type": "color"
         },
         "hover": {
-          "value": "{semantic.text.brand.primary}",
+          "value": "{semantic.text.static.accent}",
           "type": "color"
         },
         "active": {
-          "value": "{semantic.text.brand.primary}",
+          "value": "{semantic.text.static.accent}",
           "type": "color"
         },
         "disabled": {
@@ -4427,7 +4427,7 @@
             "type": "color"
           },
           "active-login": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           }
         },
@@ -4898,7 +4898,7 @@
               "type": "color"
             },
             "selected": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.static.accent}",
               "type": "color"
             },
             "hover": {
@@ -4912,7 +4912,7 @@
               "type": "color"
             },
             "selected": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.static.accent}",
               "type": "color"
             },
             "hover": {
@@ -4928,7 +4928,7 @@
               "type": "color"
             },
             "selected": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.icon.static.accent}",
               "type": "color"
             },
             "hover": {
@@ -4942,7 +4942,7 @@
               "type": "color"
             },
             "selected": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.icon.static.accent}",
               "type": "color"
             },
             "hover": {
@@ -5036,7 +5036,7 @@
       },
       "more": {
         "text": {
-          "value": "{semantic.text.brand.primary}",
+          "value": "{semantic.text.static.accent}",
           "type": "color"
         }
       },
@@ -5170,7 +5170,7 @@
               "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
             },
             "hover-active": {
-              "value": "{semantic.text.brand.primary}",
+              "value": "{semantic.text.static.accent}",
               "type": "color",
               "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
             }
@@ -5493,7 +5493,7 @@
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         },
         "accent": {
-          "value": "{semantic.text.brand.primary}",
+          "value": "{semantic.text.static.accent}",
           "type": "color",
           "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
         },
@@ -5525,7 +5525,7 @@
             "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
           },
           "hover-active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
           }
@@ -6191,7 +6191,7 @@
             "description": "Chips"
           },
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Chips"
           }
@@ -6261,7 +6261,7 @@
             "description": "Chips"
           },
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color",
             "description": "Chips"
           }
@@ -6431,11 +6431,11 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           }
         },
@@ -6752,7 +6752,7 @@
       "label": {
         "green": {
           "text": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           },
           "fill": {
@@ -6781,7 +6781,7 @@
         },
         "vip": {
           "text": {
-            "value": "{semantic.text.brand.primary}",
+            "value": "{semantic.text.static.accent}",
             "type": "color"
           },
           "fill": {
@@ -6851,7 +6851,7 @@
                 "type": "color"
               },
               "active": {
-                "value": "{semantic.text.brand.primary}",
+                "value": "{semantic.text.static.accent}",
                 "type": "color"
               }
             }
@@ -9484,9 +9484,9 @@
       },
       "brand": {
         "primary": {
-          "value": "{core.brand-30.500}",
+          "value": "{core.brand-10.500}",
           "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.brand role"
+          "description": "Primary brand text accent; references existing green Core. Blue contextual roles use existing static accent roles."
         },
         "secondary": {
           "value": "{core.additionals.gold}",
