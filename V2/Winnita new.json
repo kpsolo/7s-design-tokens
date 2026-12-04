@@ -352,7 +352,7 @@
     "header": {
       "desktop": {
         "special-menu-item": {
-          "value": "{border-radius.core.200}",
+          "value": "{border-radius.core.100}",
           "type": "borderRadius"
         }
       },

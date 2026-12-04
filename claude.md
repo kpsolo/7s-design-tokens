@@ -241,3 +241,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-03: Desktop Header47417:390067 fouricon roles→existingheader.item.icon.default;burger legacyshadow/radius clearedinowningmaster. Remoteasset retained;7slotsnativefills unchanged,tokenJSON unchanged. Winnita preview70595:46682.
 
 * 2026-12-03: Header cleanup documented;approved6Level700→600 +2Registrationpadding8→4 bindingchanges appliedinFigma. Existingvariablesonly,Core/V2JSONunchanged. RemoteBurger3inheritedassignmentsstilldeferred;comparison70612:46909.
+
+* 2026-12-04: PublishedWinnita existingheader special-menu radiusalias→core.100(2px);Core/7slotsunchanged. Previewprofileicongraybinding recordedseparately;seeV2notes.
