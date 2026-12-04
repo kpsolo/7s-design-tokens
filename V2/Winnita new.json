@@ -1790,7 +1790,7 @@
         },
         "text": {
           "default": {
-            "value": "{semantic.text.brand.on-brand}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "hover": {
@@ -1802,7 +1802,7 @@
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.disabled.on-brand}",
+            "value": "{core.white.a50}",
             "type": "color"
           }
         },
@@ -1906,7 +1906,7 @@
         },
         "text": {
           "default": {
-            "value": "{semantic.text.brand.on-brand-secondary}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "hover": {
@@ -1918,7 +1918,7 @@
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.text.disabled.on-brand-secondary}",
+            "value": "{core.white.a50}",
             "type": "color"
           }
         },

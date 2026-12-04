@@ -684,3 +684,7 @@ ThreeexistingWinnitatokenobjectsmodified,1712matchingpaths/countunchanged,allali
 Existing background aliases: block → semantic.background.slate-4; default card → core.brand-60.400; hover → core.brand-60.300. No Core changes or new token paths. Source card title and username fill remapped to semantic.text.banner-cart.primary, retaining white in 7slots; username connected to existing text.sm-strong (7slots Inter Medium 12/16). Winnita preview uses current shared typography; its username is 16/20, rather than legacy 13/16. Preview 70688:184518. 7slots JSON unchanged.
 
 Winning-now radius follow-up: existing Winnita border-radius.homepage.winning-now.web → core.100 (2px). Figma source bindings use winning-now.web for slider, card.general for card/BG, thumb-games for nested cover. Source native16/12px preserved; no primitive changes. Preview updated to2px. User approved publication.
+
+
+## 2026-12-04 — Button text aliases simplified (not pushed)
+User requested no new intermediate tokens. In both 7slots and Winnita, contextual.button.primary.text.default and contextual.button.secondary.text.default now reference core.white.a100 directly; their text.disabled roles reference core.white.a50 directly. Existing hover/active aliases remain within contextual.button. Four existing values redirected per set, no paths added/deleted, every resolved token value unchanged, including 7slots. No Core, typography or Figma binding changes. The on-brand semantic roles remain for other consumers pending a separate usage audit.

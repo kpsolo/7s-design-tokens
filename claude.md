@@ -253,3 +253,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-04 PUBLISHED: ReuseWinnitasemantic.text.brand.secondary→existinggoldFFC13B;Ingame/VIPcontextaliases→existingbrand.primarypreservingblue.Noamountroleadded;1712tokensunchanged,Core/7slotsunchanged.On-brandremovalexplicitlydeferred.
 
 - 2026-12-04: Winning-now Winnita background and radius aliases approved for publication; see notes-7sl-v2.md.
+
+- 2026-12-04: Primary/Secondary button text references simplified to existing Core whites in both sets; visual values unchanged, no new tokens, not pushed. See V2 notes.
