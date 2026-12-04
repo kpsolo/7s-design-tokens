@@ -8859,9 +8859,9 @@
         "description": "Winnita production reference: base.bronze"
       },
       "accent-secondary": {
-        "value": "#3BEA62",
+        "value": "#FCFF71",
         "type": "color",
-        "description": "Winnita production reference: base.accent-secondary"
+        "description": "Winnita secondary brand accent: lemon #FCFF71; primary green uses brand-10."
       },
       "purple": {
         "value": "#8C46D3",
@@ -9489,9 +9489,9 @@
           "description": "Primary brand text accent; references existing green Core. Blue contextual roles use existing static accent roles."
         },
         "secondary": {
-          "value": "{core.additionals.gold}",
+          "value": "{core.additionals.accent-secondary}",
           "type": "color",
-          "description": "Winnita secondary accent text: existing core gold, reused for winning amounts; no separate amount token."
+          "description": "Secondary brand text accent via existing core.additionals.accent-secondary."
         }
       },
       "disabled": {

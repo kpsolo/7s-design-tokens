@@ -263,3 +263,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-04: Superseded banner-specific accent change. Banner uses existing semantic.text.brand.primary; Winnita primary green, existing blue contextual consumers use static accent. 7slots/Core unchanged; not pushed.
 
 - 2026-12-04: Approved7slots baseline restoration scale-6=24px, lg=28px; heading.lg-stronger24/28. Winnita unchanged; not pushed.
+
+- 2026-12-04: Winnita secondary brand accent → existing accent-secondary Core restored#FCFF71; gold/purple and7slots unchanged.1708tokens; not pushed. See V2notes for affectedconsumers.

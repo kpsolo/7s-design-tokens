@@ -714,3 +714,7 @@ User rejected extra banner accent role for this purpose. Reverted preceding unpu
 
 ## 2026-12-04 — Restore approved7slots typography baseline (not pushed)
 User approved restoring scale-6 from20px to24px and line-height lg from24px to28px in7slots only. heading.lg-stronger remains accent/text.stronger/scale-6/lg and resolves Inter Semi Bold60024/28. Existing consumers: heading.lg-strong24/28, text.lg/text.lg-stronger/wheel.sector.lg keep their sizes with28px line-height. No new tokens, no typography path changes, Winnita unchanged. This explicitly authorized baseline restoration supersedes prior freeze for these two primitive values only.
+
+
+## 2026-12-04 — Winnita lemon secondary brand accent (not pushed)
+User confirmed lemon amount reference#FCFF71. Existing core.additionals.accent-secondary restored fromgreen#3BEA62 to#FCFF71; semantic.text.brand.secondary redirected fromgold tothisCoretoken. This explicitly authorized existingCorevaluechange introduces no tokens. DirectCoreconsumers: contextual.shop.cost-indicator.text&icon, contextual.lootboxes.label.vip.fill, contextual.wheel.sector.fill.active-vip gradient, semantic.text.banner-cart.accent; they also resolve lemon. Gold/purple and7slots unchanged.1708matchingpaths, references valid. Figma amount bindings tobrand.secondary inherit afterPull/Apply; no blanket repaint.
