@@ -718,3 +718,7 @@ User approved restoring scale-6 from20px to24px and line-height lg from24px to28
 
 ## 2026-12-04 — Winnita lemon secondary brand accent (not pushed)
 User confirmed lemon amount reference#FCFF71. Existing core.additionals.accent-secondary restored fromgreen#3BEA62 to#FCFF71; semantic.text.brand.secondary redirected fromgold tothisCoretoken. This explicitly authorized existingCorevaluechange introduces no tokens. DirectCoreconsumers: contextual.shop.cost-indicator.text&icon, contextual.lootboxes.label.vip.fill, contextual.wheel.sector.fill.active-vip gradient, semantic.text.banner-cart.accent; they also resolve lemon. Gold/purple and7slots unchanged.1708matchingpaths, references valid. Figma amount bindings tobrand.secondary inherit afterPull/Apply; no blanket repaint.
+
+
+## 2026-12-05 — Remove radius core.150 (not pushed)
+User explicitly requested reducing tokens: border-radius.homepage.section-item.nav-arrow now aliases existing core.200 in both sets (7slots8px, Winnita4px); removed core.150 (previously6/3px) from both sets and any export maps. No new tokens. Figma source arrow wrapper roles remain nav-arrow; native visuals should reflect8/4px.

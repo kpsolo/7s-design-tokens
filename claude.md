@@ -265,3 +265,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-04: Approved7slots baseline restoration scale-6=24px, lg=28px; heading.lg-stronger24/28. Winnita unchanged; not pushed.
 
 - 2026-12-04: Winnita secondary brand accent → existing accent-secondary Core restored#FCFF71; gold/purple and7slots unchanged.1708tokens; not pushed. See V2notes for affectedconsumers.
+
+- 2026-12-05: Removed radius core.150; arrow role → existing core.200 in both sets (8px/4px), approved by user. No new tokens; not pushed.

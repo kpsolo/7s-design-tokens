@@ -192,11 +192,6 @@
         "value": "4",
         "type": "borderRadius"
       },
-      "150": {
-        "value": "6",
-        "type": "borderRadius",
-        "description": "Intermediate radius step between100 and200; preserves7slots arrow6px"
-      },
       "200": {
         "value": "8",
         "type": "borderRadius"
@@ -421,9 +416,9 @@
       },
       "section-item": {
         "nav-arrow": {
-          "value": "{border-radius.core.150}",
+          "value": "{border-radius.core.200}",
           "type": "borderRadius",
-          "description": "Category/navigation arrows: Winnita2px,7slots original6px"
+          "description": "Category/navigation arrows use existing core.200 in both brands."
         }
       }
     },
