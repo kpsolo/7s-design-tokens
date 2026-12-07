@@ -279,3 +279,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-07: Betting shared odds state master and6sourceinstances implemented; arrow color bindings and theme-safe category outline fixed. Source typography/Core unchanged. Team transparency and Winnita-onlyblur remain preview-only; TokensStudioApply verification pending. No push.
 
 * 2026-12-07: User approved publication of prepared Betting package; final alias/Core/baseline checks passed. User will verify TokensStudioApply after sync with Betting enabled.
+
+* 2026-12-07: Remaining Betting source cleanup binds105text colors and4UI fills; theme-independent alpha edge mask replaces dark overlay. Four existing text aliases updated with user-approved semantic routing;41names andbothCorefiles unchanged. Local/not pushed; see V2notes and review70827:28873.
+
+* 2026-12-07: User approved publication of4existing Betting text alias changes and remaining source-cleanup notes.41productionnames andbrand/CoreJSONs unchanged;Prematch originalbinding restored,contrast deferred.

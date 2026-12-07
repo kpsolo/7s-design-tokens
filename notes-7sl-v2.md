@@ -760,3 +760,36 @@ User explicitly approved one matching role per brand: contextual.betting.backgro
 ### Publication approval — 2026-12-07
 
 User approved GitHub publication of the prepared Betting package after final read-only verification.41 names/types retained;22 existing aliases updated; one explicitly approved contextual.betting.background role added per brand. Core and all pre-existing brand values unchanged;7slots resolved Betting values/modifier chains match baseline. Full TokensStudioApply verification delegated to user after pull, enabling brand+Betting. Preview-only blur/team transparency and legacy literal error exception remain documented above.
+
+
+## 2026-12-07 — Remaining Betting source bindings (local, not pushed)
+
+- Preserved all41 production-named Betting paths/types; both brand JSON files and Core untouched relative to e178aa3.
+- User explicitly approved existing semantic routing for secondary text. Updated only text.textSecondary/-a30/-a40 -> semantic.text.default.secondary.7slots secondary text now white70 (previous grey100), Winnita darkgrey400; alpha variants retain their own30/40% modifiers. This intentionally supersedes earlier exact7slots resolved-value preservation for these text roles.
+- text.textButton -> accent.colorsAccent1 keeps the production name and uses the existing Betting accent (green7slots, blueWinnita), replacing the casino Primary-button fill dependency.7slots previously inherited a button gradient; now a plain accent as in the widget UI. No typography change.
+- Bound17 previously unbound source labels in Sections-content68506:71341 to text.textSecondary;88 source digit/text layers in Crypto68510:45526 to text.textPrimary. Kept native paints/fonts/sizes/layout on source while adding metadata; actual Apply verification still pending.
+- Bound4 UI fills:68506:70433 -> accent.colorsAccent1-10;68506:70578 -> secondary.colorsSecondary3-a30;68510:45306 -> secondary.colorsSecondary3-a15;68510:45318 -> accent.colorsAccent1. Other asset graphics/image fills preserved.
+- Replaced source color-overlay fade68506:70798 with a theme-independent alpha mask (328x61.5, last40px fade, first sibling in68506:70477). No new token/gradient primitive. This removes the dark stripe on Winnita while fading into the underlying background on both themes.
+- Paired review board70827:28873 contains source instances for both brands; right-side colors illustrate current Betting values. Source geometry360x1078.5 and322x228 and Inter typography preserved. No token name additions, no commit/push.
+
+- Selected Prematch label68506:70472 uses existing contextual.button.primary.text.default (white in both brands); preserves7slots and keeps the Winnita blue selected background readable. No new role.
+
+### Remaining Betting corner-radius bindings — 2026-12-07
+
+Bound29source containers in HOT BUNDLES,Link,Link:margin,Sections-content,Crypto to existing border-radius.card.general(7slots12/Winnita2),input.md(8/2),tag(4/2). Header top-only corners use per-corner aliases with core.0 bottom corners. Native7slots radii preserved; image assets,roundBitcoinicon/progress and decorativeblur shape excluded.32UI containers in Winnita review rendered with2px corners. Two6pxsource controls68506:70466/70474 remain unchanged pending user approval to align7slots to8 andWinnita2 using existinginput.md; no6pxCore step or newtoken created. No push.
+
+### Approved 6px control radius alignment
+
+User approved aligning two source controls68506:70466 (Live/Prematch background) and68506:70474(search) from6px to existing border-radius.input.md:7slots8px/Winnita2px. Source native radius set8; previewWinnita2 retained. This supersedes pending approval above. No newtokens orCore/brandJSON changes; Figma-only geometry/binding change, not pushed.
+
+### Crypto timer foreground correction
+
+The88previouslyunbound Crypto texts all belong to red timer68510:45340. Corrected their fill binding from theme-switching text.textPrimary to existing fixed-light semantic.text.banner-cart.primary (white both brands). This supersedes the earlier blanket digit-text mapping. Native7slots white retained;Winnita review timer now white and readable. No token JSON/Core changes/newtokens;Figma-only,not pushed.
+
+### Original production-role preservation correction
+
+User clarified: retain an existing production-named token assignment on each element; only its internal aliases may change. Restored sourcePrematch68506:70472 to original text.textPrimary, reverting the later contextual.button.primary.text.default assignment. Both source and right preview inherit original token name; no source font/nativepaint reset. Previous note prescribing button.text.default is superseded. Current live Winnita /it/betting has revised sports navigation and no directly matching legacyPrematch toggle in the inspected UI; exact role for that legacycontrol cannot be asserted from currentprod. White-on-solidblue appearance therefore is not considered resolved under the strict original-assignment rule. No newtokens/Corechanges/push.
+
+### Publication approval — remaining Betting cleanup
+
+User approved push on2026-12-07. Publication contains4existing Betting alias changes(textButton and3secondarytextroles) plus documentation of Figma source bindings/radius/alpha-mask changes. Production names and both brand/Core JSONs unchanged. Prematch retains original text.textPrimary; contrast remains explicitly deferred.6-to8/2controlradius alignment explicitly approved. Figma changes already saved in file; user Apply verification follows sync.

@@ -281,7 +281,7 @@
   },
   "text": {
     "textButton": {
-      "value": "{contextual.button.primary.fill.default}",
+      "value": "{accent.colorsAccent1}",
       "type": "color"
     },
     "textPrimary": {
@@ -328,11 +328,11 @@
       }
     },
     "textSecondary": {
-      "value": "{core.grey.100}",
+      "value": "{semantic.text.default.secondary}",
       "type": "color"
     },
     "textSecondary-a30": {
-      "value": "{core.grey.100}",
+      "value": "{semantic.text.default.secondary}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -345,7 +345,7 @@
       }
     },
     "textSecondary-a40": {
-      "value": "{core.grey.100}",
+      "value": "{semantic.text.default.secondary}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
