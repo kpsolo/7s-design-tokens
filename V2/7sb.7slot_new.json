@@ -5241,6 +5241,13 @@
               "value": "{core.brand-60.500}",
               "type": "color"
             }
+          },
+          "text": {
+            "amount": {
+              "value": "{semantic.text.brand.secondary}",
+              "type": "color",
+              "description": "Winning-now prize amount: 7slots secondary lemon; Winnita primary green."
+            }
           }
         }
       },

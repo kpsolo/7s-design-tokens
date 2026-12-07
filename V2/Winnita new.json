@@ -5345,6 +5345,13 @@
               "value": "{core.brand-60.300}",
               "type": "color"
             }
+          },
+          "text": {
+            "amount": {
+              "value": "{semantic.text.brand.primary}",
+              "type": "color",
+              "description": "Winning-now prize amount: 7slots secondary lemon; Winnita primary green."
+            }
           }
         }
       },
@@ -9482,9 +9489,9 @@
           "description": "Primary brand text accent; references existing green Core. Blue contextual roles use existing static accent roles."
         },
         "secondary": {
-          "value": "{core.additionals.accent-secondary}",
+          "value": "{core.brand-30.500}",
           "type": "color",
-          "description": "Secondary brand text accent via existing core.additionals.accent-secondary."
+          "description": "Secondary brand text accent: blue from existing Core. Winning-now amount uses its explicitly approved contextual role."
         }
       },
       "disabled": {

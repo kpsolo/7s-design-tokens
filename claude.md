@@ -269,3 +269,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-05: Removed radius core.150; arrow role → existing core.200 in both sets (8px/4px), approved by user. No new tokens; not pushed.
 
 - 2026-12-07: Social icon radius renamed to social-icon (8/full); profile/Welcome bonus → existingbutton.md. No token count increase/Core edits; not pushed.
+
+- 2026-12-07: Explicit user approval for ONE Winning-now amount contextual role (secondary7slots/primaryWinnita); Winnita secondary text accent nowblueCore.1708paths; Coreunchanged; not pushed.

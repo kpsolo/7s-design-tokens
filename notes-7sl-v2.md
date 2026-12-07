@@ -726,3 +726,9 @@ User explicitly requested reducing tokens: border-radius.homepage.section-item.n
 
 ## 2026-12-07 — Rename shared social radius (not pushed)
 User approved rename border-radius.header.desktop.special-menu-item → border-radius.social-icon in both sets andexport mappings, same token count. 7slots existingcore.200=8px retained; Winnita existingcore.full. Source Social icon uses renamed role; profile andWelcome bonus use existingbutton.md (7slots8/Winnitafull). Core unchanged; assetslinked.
+
+
+## 2026-12-07 — Explicitly approved Winning-now amount contextual role (not pushed)
+User explicitly approved ONE new matching path in both brands: contextual.homepage.winning-now.item.text.amount. 7slots→semantic.text.brand.secondary (lemon#FCFF71); Winnita→semantic.text.brand.primary (green#39CC59). Winnita semantic.text.brand.secondary now→existingcore.brand-30.500 (#0A5AC9). Core primitives unchanged. Source amount47175:358115 rebound. Prior preview70688:184518 has no active parent and yielded no text targets; preview was not updated and is not claimed complete.1708 matching paths per set; no other new paths.
+
+2026-12-07 PUBLICATION APPROVED: Winnita secondary text accentblueCore; one approved matching Winning-now amount role inbothsets (7slots lemonsecondary/Winnita greenprimary). Source masterbinding updated.1708paths,Core unchanged,aliasesvalidated.
