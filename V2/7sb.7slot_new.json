@@ -345,12 +345,6 @@
       }
     },
     "header": {
-      "desktop": {
-        "special-menu-item": {
-          "value": "{border-radius.core.200}",
-          "type": "borderRadius"
-        }
-      },
       "mobile-top-up": {
         "value": "{border-radius.core.200}",
         "type": "borderRadius"
@@ -519,6 +513,10 @@
         "value": "{border-radius.core.full}",
         "type": "borderRadius"
       }
+    },
+    "social-icon": {
+      "value": "{border-radius.core.200}",
+      "type": "borderRadius"
     }
   },
   "border": {

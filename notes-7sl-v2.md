@@ -722,3 +722,7 @@ User confirmed lemon amount reference#FCFF71. Existing core.additionals.accent-s
 
 ## 2026-12-05 — Remove radius core.150 (not pushed)
 User explicitly requested reducing tokens: border-radius.homepage.section-item.nav-arrow now aliases existing core.200 in both sets (7slots8px, Winnita4px); removed core.150 (previously6/3px) from both sets and any export maps. No new tokens. Figma source arrow wrapper roles remain nav-arrow; native visuals should reflect8/4px.
+
+
+## 2026-12-07 — Rename shared social radius (not pushed)
+User approved rename border-radius.header.desktop.special-menu-item → border-radius.social-icon in both sets andexport mappings, same token count. 7slots existingcore.200=8px retained; Winnita existingcore.full. Source Social icon uses renamed role; profile andWelcome bonus use existingbutton.md (7slots8/Winnitafull). Core unchanged; assetslinked.

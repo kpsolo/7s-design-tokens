@@ -267,3 +267,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-04: Winnita secondary brand accent → existing accent-secondary Core restored#FCFF71; gold/purple and7slots unchanged.1708tokens; not pushed. See V2notes for affectedconsumers.
 
 - 2026-12-05: Removed radius core.150; arrow role → existing core.200 in both sets (8px/4px), approved by user. No new tokens; not pushed.
+
+- 2026-12-07: Social icon radius renamed to social-icon (8/full); profile/Welcome bonus → existingbutton.md. No token count increase/Core edits; not pushed.

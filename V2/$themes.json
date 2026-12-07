@@ -1230,7 +1230,6 @@
       "border-radius.popup.desktop.bottom-left": "2d2be62f0efb30260d87f8c9e1f00f927ee4cb65",
       "border-radius.popup.desktop.bottom-right": "27913735a405446c07baa23e440181f84766b7ba",
       "border-radius.popup.desktop.top-right": "7e7f20302fea78332dcec5677ca50de3043d494d",
-      "border-radius.header.desktop.special-menu-item": "85db9a979afe47dcc310f190fca23d20a91682dc",
       "border-radius.header.mobile-top-up": "8b4a65fe0549cad957769fad9d846bd13d068ade",
       "border-radius.header.general": "8dbe987e69469291954e218d579dff9bef1e5a31",
       "border-radius.menu-item": "ce68ebd877a5027e0a5a6b17e2ea535007b748b2",
@@ -1394,7 +1393,8 @@
       "tooltip.md.padding-vertical": "6be798ca062c549a8eb3738c7ac56db2015ca49e",
       "popup.bottom.min-height": "0f8e7b950f8fbf84f4a745b2dcc36113936d236f",
       "deals.promo-code-button.padding-left": "b4602ce5f77878923605484b6988ebaf94926ca0",
-      "deals.promo-code-button.padding-right": "f48fc91771aa5ee5ce87dc6dfd861023b9e87e6d"
+      "deals.promo-code-button.padding-right": "f48fc91771aa5ee5ce87dc6dfd861023b9e87e6d",
+      "border-radius.social-icon": "85db9a979afe47dcc310f190fca23d20a91682dc"
     },
     "$figmaCollectionId": "VariableCollectionId:57560:290218",
     "$figmaModeId": "57560:0"
