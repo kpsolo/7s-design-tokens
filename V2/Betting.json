@@ -2,14 +2,14 @@
   "primary": {
     "colorsPrimary1": {
       "10": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.text.default.heading}",
         "type": "color"
       },
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.heading}",
       "type": "color"
     },
     "colorsPrimary1-a10": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.heading}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -22,7 +22,7 @@
       }
     },
     "colorsPrimary1-a20": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.heading}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -35,7 +35,7 @@
       }
     },
     "colorsPrimary1-a30": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.heading}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -48,11 +48,11 @@
       }
     },
     "colorsPrimary2": {
-      "value": "{core.brand-60.800}",
+      "value": "{semantic.background.slate-2}",
       "type": "color"
     },
     "colorsPrimary2-a20": {
-      "value": "{core.brand-60.800}",
+      "value": "{semantic.background.slate-2}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -67,11 +67,11 @@
   },
   "secondary": {
     "colorsSecondary1": {
-      "value": "{core.brand-60.800}",
+      "value": "{contextual.betting.background}",
       "type": "color"
     },
     "colorsSecondary1-a80": {
-      "value": "{core.brand-60.800}",
+      "value": "{contextual.betting.background}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -84,7 +84,7 @@
       }
     },
     "colorsSecondary2": {
-      "value": "{core.brand-60.700}",
+      "value": "{semantic.background.page}",
       "type": "color"
     },
     "colorsSecondary3": {
@@ -202,11 +202,11 @@
   },
   "accent": {
     "colorsAccent1": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color"
     },
     "colorsAccent1-10": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -219,7 +219,7 @@
       }
     },
     "colorsAccent1-15": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -232,7 +232,7 @@
       }
     },
     "colorsAccent1-30": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -245,7 +245,7 @@
       }
     },
     "colorsAccent1-40": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -258,7 +258,7 @@
       }
     },
     "colorsAccent1-60": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -271,11 +271,11 @@
       }
     },
     "colorsAccent2": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color"
     },
     "colorsAccent3": {
-      "value": "{core.brand-10.400}",
+      "value": "{semantic.icon.static.accent}",
       "type": "color"
     }
   },
@@ -285,11 +285,11 @@
       "type": "color"
     },
     "textPrimary": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.primary}",
       "type": "color"
     },
     "textPrimary-a10": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.primary}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -302,7 +302,7 @@
       }
     },
     "textPrimary-a30": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.primary}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -315,7 +315,7 @@
       }
     },
     "textPrimary-a60": {
-      "value": "{core.white.a100}",
+      "value": "{semantic.text.default.primary}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {

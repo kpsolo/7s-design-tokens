@@ -7017,6 +7017,13 @@
           "description": "Mobile provider/search icon; preserves original7slots white"
         }
       }
+    },
+    "betting": {
+      "background": {
+        "value": "{core.brand-60.800}",
+        "type": "color",
+        "description": "Shared Betting card surface; preserves 7slots dark background and uses Winnita light-blue Core."
+      }
     }
   },
   "Casino": {

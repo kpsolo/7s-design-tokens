@@ -732,3 +732,31 @@ User approved rename border-radius.header.desktop.special-menu-item → border-r
 User explicitly approved ONE new matching path in both brands: contextual.homepage.winning-now.item.text.amount. 7slots→semantic.text.brand.secondary (lemon#FCFF71); Winnita→semantic.text.brand.primary (green#39CC59). Winnita semantic.text.brand.secondary now→existingcore.brand-30.500 (#0A5AC9). Core primitives unchanged. Source amount47175:358115 rebound. Prior preview70688:184518 has no active parent and yielded no text targets; preview was not updated and is not claimed complete.1708 matching paths per set; no other new paths.
 
 2026-12-07 PUBLICATION APPROVED: Winnita secondary text accentblueCore; one approved matching Winning-now amount role inbothsets (7slots lemonsecondary/Winnita greenprimary). Source masterbinding updated.1708paths,Core unchanged,aliasesvalidated.
+
+
+## 2026-12-07 — Betting alias preparation (local; not pushed)
+
+- Preserved all 41 existing Betting token names/types, including legacy token-plus-child paths. No new tokens.
+- Updated 22 aliases to existing semantic roles that ultimately resolve to Core: primary content -> semantic.text.default.heading/primary; dark/light surfaces -> semantic.background.slate-2/page; accent palette and alpha variants -> semantic.icon.static.accent.
+- Brand sets and Core unchanged. Recursively compared all 41 resolved Betting values/modifier chains on 7slots against HEAD: zero changes. All aliases resolve in both brands.
+- Existing notification.notificationError literal #B62D3E deliberately retained pending exact-match mapping; do not claim all values are Core-backed yet.
+- User requires preview blue card surface in Winnita. Existing semantic.background.slate-2 resolves white in Winnita, so final secondary.colorsSecondary1 mapping is pending explicit approval for one common brand role. No new role created.
+- Source masters not changed in this preparation. Preview state edits remain illustrative; actual Tokens Studio Apply cycle not yet verified.
+
+### Approved background role completion
+
+User explicitly approved one matching role per brand: contextual.betting.background. 7slots -> core.brand-60.800 (#111A32), Winnita -> core.brand-30.50 (#EBF1FF). Existing Betting secondary.colorsSecondary1 and -a80 now reference this role. Both brand schemas gain exactly one path; all pre-existing brand/Core tokens unchanged. All41 Betting names retained and aliases resolve in both brands; recursive7slots values/modifier-chain comparison against HEAD passes with zero differences. Local, not pushed. Figma master/sync verification remains outstanding.
+
+### Figma Betting implementation — 2026-12-07
+
+- Added source component set70820:32171 Betting / Odds button, variants Default70820:32172, Hover70820:32175, Selected70820:32178. Existing Betting fill roles secondary.colorsSecondary3-a15/-a30 and accent.colorsAccent1-15; selected stroke/accent text use accent.colorsAccent1. No new token names. Outcome/Odd exposed as TEXT properties.
+- Replaced six inline frames in source event masters68441:387207/387243 with instances70820:48857/48860/48863 and48866/48869/48872. Source values1/X/2,1.26/6.90/9.82 retained. Desktop124x50 Inter14/16; mobile126.667x36 Inter12/16 preserved. Assembled widgets remain1212x296 and896x270.
+- Source arrow frames68441:387173/387176 fill+border -> existing secondary.colorsSecondary3-a15; glyph68441:387175/387178 -> primary.colorsPrimary1. Native paints/effects retained on7slots. Background Blur4px applied only to Winnita preview arrows70788:31500/31503, not claimed as theme-switch fix.
+- Active category masters68441:387074/387084 border -> existing semantic.border.default.active: transparent7slots and blueWinnita. Inside1px avoids layout shifts. Existing fills preserved.
+- Source team logo backplates white10% retained: no existing role found that preserves7slots and becomes transparentWinnita. Transparent backplates remain preview-only.
+- Both comparison previews refreshed after replacing inline frames; explicit state variants used for first event+mobile. Winnita preview typography restored after inherited child replacement. Source typography unchanged.
+- Full Tokens Studio Apply cycle NOT executed. JSON aliases checked independently; preview remains illustrative, including sourceCore-versus-prod neutral shade differences. Existing notificationError#B62D3E still literal; exactCore mapping pending. No commit/push.
+
+### Publication approval — 2026-12-07
+
+User approved GitHub publication of the prepared Betting package after final read-only verification.41 names/types retained;22 existing aliases updated; one explicitly approved contextual.betting.background role added per brand. Core and all pre-existing brand values unchanged;7slots resolved Betting values/modifier chains match baseline. Full TokensStudioApply verification delegated to user after pull, enabling brand+Betting. Preview-only blur/team transparency and legacy literal error exception remain documented above.

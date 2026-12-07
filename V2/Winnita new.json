@@ -7131,6 +7131,13 @@
           "description": "Header/navigation controls inherit the default Winnita icon colour."
         }
       }
+    },
+    "betting": {
+      "background": {
+        "value": "{core.brand-30.50}",
+        "type": "color",
+        "description": "Shared Betting card surface; preserves 7slots dark background and uses Winnita light-blue Core."
+      }
     }
   },
   "Casino": {

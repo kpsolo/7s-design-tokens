@@ -271,3 +271,11 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-07: Social icon radius renamed to social-icon (8/full); profile/Welcome bonus → existingbutton.md. No token count increase/Core edits; not pushed.
 
 - 2026-12-07: Explicit user approval for ONE Winning-now amount contextual role (secondary7slots/primaryWinnita); Winnita secondary text accent nowblueCore.1708paths; Coreunchanged; not pushed.
+
+* 2026-12-07: Local Betting preparation preserves41names and7slots resolved outputs while routing22aliases through existing Core-backed semantic roles. Blue Winnita card mapping and literal error color remain pending; no push/master completion. See V2 notes.
+
+* 2026-12-07: Explicitly approved contextual.betting.background added to both brands; common Betting card role preserves7slots dark and Winnita blue Core. No pre-existing brand/Core values changed; local/not pushed.
+
+* 2026-12-07: Betting shared odds state master and6sourceinstances implemented; arrow color bindings and theme-safe category outline fixed. Source typography/Core unchanged. Team transparency and Winnita-onlyblur remain preview-only; TokensStudioApply verification pending. No push.
+
+* 2026-12-07: User approved publication of prepared Betting package; final alias/Core/baseline checks passed. User will verify TokensStudioApply after sync with Betting enabled.
