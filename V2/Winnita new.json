@@ -6401,7 +6401,7 @@
     "slider": {
       "carousel": {
         "dots": {
-          "value": "{core.grey.200}",
+          "value": "{core.white.a0}",
           "type": "color"
         }
       }
