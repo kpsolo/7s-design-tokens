@@ -3143,7 +3143,7 @@
             }
           },
           "container": {
-            "value": "{core.brand-30.100}",
+            "value": "{core.white.a20}",
             "type": "color"
           }
         },
@@ -6401,7 +6401,7 @@
     "slider": {
       "carousel": {
         "dots": {
-          "value": "{core.white.a20}",
+          "value": "{core.white.a0}",
           "type": "color"
         }
       }

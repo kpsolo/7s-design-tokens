@@ -864,3 +864,8 @@ User explicitly requested no 7slots visual/value changes and no variant swap. Ex
 ## 2026-12-08 — Soften Winnita inactive carousel dots
 
 Existing contextual.slider.carousel.dots aliases core.white.a20 instead of core.grey.200, matching7slots inactive-dot logic. Source Carousel slider dots master46860:605422 already has correct binding. Active dot and7slots/Core unchanged. Approved for publication together with preceding Default scrollbar white15% change.
+
+
+## 2026-12-08 — Correct carousel background versus inactive dots
+
+User clarified container background must be transparent. Winnita contextual.slider.carousel.dots restored to core.white.a0. Actual inactive dots bind contextual.progress-bar.normal.primary.container; changed existing Winnita alias from brand30.100 to white.a20, matching7slots logic. Shared Primary progress container also affected. Active track, scrollbar, Core and7slots unchanged. Source master bindings already correct; no Figma changes. Local pending publication.
