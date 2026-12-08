@@ -4920,7 +4920,7 @@
     "scroll": {
       "fill": {
         "default": {
-          "value": "{core.grey.200}",
+          "value": "{core.white.a15}",
           "type": "color"
         },
         "transparent": {
@@ -6401,7 +6401,7 @@
     "slider": {
       "carousel": {
         "dots": {
-          "value": "{core.white.a0}",
+          "value": "{core.white.a20}",
           "type": "color"
         }
       }

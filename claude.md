@@ -307,3 +307,7 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Winnita ticket dashed border opacity reduced to50% via existing token modifier; approved for publication.
 
 - 2026-12-08: Tabs source labels migrated to text.md-stronger; contextual.tabs.typography removed from both brands; publication approved.
+
+- 2026-12-08: Winnita Default scrollbar→white15%; existing binding/variant kept, 7slots unchanged. Approved for publication.
+
+- 2026-12-08: Winnita inactive carousel dots→white20%; active dot unchanged. Approved for publication.

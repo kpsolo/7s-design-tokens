@@ -854,3 +854,13 @@ Existing contextual.lottery-tournament.tiket.background.border keeps core.brand-
 ## 2026-12-08 — Remove tab typography intermediate role
 
 User approved replacing contextual.tabs.typography with text.md-stronger. Rebound12 source tab labels across Normal/Banner/Section states on Tabs page. Removed the existing intermediate token from both brand sets; all other token data unchanged, including Core and text.md-stronger. No new tokens. Also migrated14 stale nested bindings on Tabs page; Tournament page audit found no remaining old bindings. Figma native typography not overridden; Tokens Studio Apply updates Winnita to shared AksharMedium17/24 instead of former TekoRegular22/24. User approved publication.
+
+
+## 2026-12-08 — Soften Winnita Default scrollbar
+
+User explicitly requested no 7slots visual/value changes and no variant swap. Existing Winnita contextual.scroll.fill.default now aliases core.white.a15 (was core.grey.200). Default master binding retained; transperrent variant and external pagination unchanged. Affects all Winnita consumers of Default scrollbar, not only tournament/lottery. No Core/new token/7slots changes. Approved for publication.
+
+
+## 2026-12-08 — Soften Winnita inactive carousel dots
+
+Existing contextual.slider.carousel.dots aliases core.white.a20 instead of core.grey.200, matching7slots inactive-dot logic. Source Carousel slider dots master46860:605422 already has correct binding. Active dot and7slots/Core unchanged. Approved for publication together with preceding Default scrollbar white15% change.
