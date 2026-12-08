@@ -303,3 +303,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Restored 7slots provider fill alias; no 7slots value edits without separate explicit approval.
 
 - 2026-12-08: Winnita blue tournament/lottery card roles use existing Core; scoped source bindings updated, no 7slots JSON changes.
+
+- 2026-12-08: Winnita ticket dashed border opacity reduced to50% via existing token modifier; approved for publication.

@@ -299,7 +299,7 @@ Validated 11 changed token objects restricted to filter item roles and its radiu
 
 ## 2026-11-30 — Winnita heading.ml Regular (local)
 
-Approved heading.ml fontWeight Semibold600 → Regular400. Existing font family Teko, scale-5=22px, line-height lg=24px unchanged. All existing consumers, including header.desctop.menu-items alias, inherit400. No core, schema or 7slots changes. Figma preview70125:87894 already shows Regular. Prepared locally; not pushed.
+Approved heading.ml fontWeight Semibold600 → Regular400. Existing font family Teko, scale-5=22px, line-height lg=24px unchanged. All existing consumers, including header.desctop.menu-items alias, inherit400. No core, schema or 7slots changes. Figma preview70125:87894 already shows Regular. Approved for publication by user.
 
 Heading.ml Regular change approved for export. Verified sole token difference is fontWeight, resolves400 at22/24; 7slots byte-identical. Supersedes local/not-pushed status above.
 
@@ -844,3 +844,8 @@ Reverted the unapproved 7slots contextual.gamehall.thumb-providers.background.fi
 ## 2026-12-08 — Blue Winnita tournament/lottery cards
 
 Approved blue direction uses existing Core shades: cart.fill→brand60.500, tabs.fill and active tab→brand60.400, ticket.fill→brand60.600, ticket border→brand60.100. Existing tournament tab text and ticket text roles use white / white70. Scoped master text bindings use existing banner light roles; amount reuses existing winning-now amount role (7slots lemon, Winnita green). Outline buttons use existing white banner role. Lock icon uses banner icon primary and input.md radius binding. No new tokens, Core edits or 7slots JSON edits. Native source paints retained except lock radius8; brand application comes from Tokens Studio. Global ordinary Section tabs unchanged.
+
+
+## 2026-12-08 — Soften Winnita ticket dashed border
+
+Existing contextual.lottery-tournament.tiket.background.border keeps core.brand-60.100, with Tokens Studio alpha modifier0.5. No color, width, Core or 7slots changes. Approved for publication by user.

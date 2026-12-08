@@ -2590,7 +2590,16 @@
         "background": {
           "border": {
             "value": "{core.brand-60.100}",
-            "type": "color"
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.5",
+                  "space": "lch"
+                }
+              }
+            }
           },
           "fill": {
             "value": "{core.brand-60.600}",
