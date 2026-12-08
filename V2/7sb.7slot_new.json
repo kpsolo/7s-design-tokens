@@ -2533,7 +2533,7 @@
             "type": "color"
           },
           "border": {
-            "value": "{core.white.a20}",
+            "value": "{core.brand-10.200}",
             "type": "color"
           }
         },

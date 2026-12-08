@@ -2555,11 +2555,11 @@
       "tabs": {
         "state-2": {
           "fill": {
-            "value": "{core.brand-60.700}",
+            "value": "{semantic.background.slate-4}",
             "type": "color"
           },
           "border": {
-            "value": "{core.white.a20}",
+            "value": "{core.brand-10.500}",
             "type": "color"
           }
         },
