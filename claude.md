@@ -305,3 +305,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Winnita blue tournament/lottery card roles use existing Core; scoped source bindings updated, no 7slots JSON changes.
 
 - 2026-12-08: Winnita ticket dashed border opacity reduced to50% via existing token modifier; approved for publication.
+
+- 2026-12-08: Tabs source labels migrated to text.md-stronger; contextual.tabs.typography removed from both brands; publication approved.

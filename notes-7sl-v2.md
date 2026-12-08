@@ -849,3 +849,8 @@ Approved blue direction uses existing Core shades: cart.fill→brand60.500, tabs
 ## 2026-12-08 — Soften Winnita ticket dashed border
 
 Existing contextual.lottery-tournament.tiket.background.border keeps core.brand-60.100, with Tokens Studio alpha modifier0.5. No color, width, Core or 7slots changes. Approved for publication by user.
+
+
+## 2026-12-08 — Remove tab typography intermediate role
+
+User approved replacing contextual.tabs.typography with text.md-stronger. Rebound12 source tab labels across Normal/Banner/Section states on Tabs page. Removed the existing intermediate token from both brand sets; all other token data unchanged, including Core and text.md-stronger. No new tokens. Also migrated14 stale nested bindings on Tabs page; Tournament page audit found no remaining old bindings. Figma native typography not overridden; Tokens Studio Apply updates Winnita to shared AksharMedium17/24 instead of former TekoRegular22/24. User approved publication.

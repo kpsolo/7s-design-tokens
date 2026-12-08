@@ -3073,10 +3073,6 @@
           "value": "{core.white.a8}",
           "type": "color"
         }
-      },
-      "typography": {
-        "value": "{text.md-stronger}",
-        "type": "typography"
       }
     },
     "badge": {

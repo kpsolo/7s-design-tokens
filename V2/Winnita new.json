@@ -3091,16 +3091,6 @@
           "value": "{semantic.divider.default.primary}",
           "type": "color"
         }
-      },
-      "typography": {
-        "value": {
-          "fontFamily": "{accent}",
-          "fontWeight": "{Regular}",
-          "fontSize": "{scale-5}",
-          "lineHeight": "{lg}",
-          "textCase": "{text-case.none}"
-        },
-        "type": "typography"
       }
     },
     "badge": {
