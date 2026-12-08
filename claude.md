@@ -297,3 +297,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Removed 180 obsolete `Winnita V2 light draft:` descriptions only; token data unchanged. See notes-7sl-v2.md.
 
 - 2026-12-08: Winnita heading.lg-strong / lg-stronger unified at 24/24 uppercase, weights400/500; existing aliases only.
+
+- 2026-12-08: Provider tile masters use existing provider-specific fill/radius roles; Winnita #243464/2px, 7slots native #293C6A/12px preserved.

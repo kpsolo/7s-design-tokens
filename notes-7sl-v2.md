@@ -829,3 +829,8 @@ Removed 180 template descriptions beginning `Winnita V2 light draft:` from `V2/W
 ## 2026-12-08 — Align Winnita LG headings
 
 User approved heading.lg-strong = Teko Regular400 and heading.lg-stronger = Teko Medium500. Both reuse scale-6 (24px), lg line-height (24px), and text-case.uppercase. Only these two existing typography composites changed; no new tokens, Core or 7slots changes. Applies to all existing consumers after Tokens Studio sync/apply.
+
+
+## 2026-12-08 — Provider tile roles
+
+Provider masters 47530:476028 / 47530:515570 now bind existing contextual.gamehall.thumb-providers.background.fill and border-radius.gamehall.thumb-providers. Winnita fill aliases core.brand-60.600 (#243464), radius core100 (2px). 7slots provider fill aliases core.brand-60.500 (#293C6A), preserving native source tile appearance after migration from thumb-games.empty.fill; radius unchanged12px. Game placeholders, Core and logo assets unchanged. No new tokens. One existing provider fill role covers both states; lighter hover remains preview-only.

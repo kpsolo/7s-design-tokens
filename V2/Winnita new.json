@@ -458,7 +458,7 @@
     },
     "gamehall": {
       "thumb-providers": {
-        "value": "{border-radius.core.300}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
@@ -6379,7 +6379,7 @@
             "type": "color"
           },
           "fill": {
-            "value": "{semantic.gradients.8}",
+            "value": "{core.brand-60.600}",
             "type": "color"
           }
         }

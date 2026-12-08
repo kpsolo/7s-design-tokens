@@ -6352,7 +6352,7 @@
             "type": "color"
           },
           "fill": {
-            "value": "{semantic.gradients.8}",
+            "value": "{core.brand-60.500}",
             "type": "color"
           }
         }
