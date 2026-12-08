@@ -7462,7 +7462,7 @@
     "xl": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Expanded}",
+        "fontWeight": "{Light}",
         "fontSize": "{scale-7}",
         "lineHeight": "{xl}"
       },
@@ -7471,7 +7471,7 @@
     "xl-strong": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Medium}",
+        "fontWeight": "{Expanded}",
         "fontSize": "{scale-7}",
         "lineHeight": "{xl}"
       },
@@ -7480,7 +7480,7 @@
     "xl-stronger": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Semibold}",
+        "fontWeight": "{Medium}",
         "fontSize": "{scale-7}",
         "lineHeight": "{xl}"
       },

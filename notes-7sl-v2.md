@@ -797,3 +797,7 @@ User approved push on2026-12-07. Publication contains4existing Betting alias cha
 ## 2026-12-08 — Winnita Banner tab text on tournament/lottery headers
 
 Changed four existing contextual.tabs.item.banner.text aliases: default → semantic.text.banner-cart.secondary (white85), active/hover → semantic.text.banner-cart.primary (white100), disabled → semantic.text.disabled.on-brand (white50). Existing master bindings retained; audited 28 Banner Tab instances in Header_tornments 49088:166138, no stale fill-token overrides found. All Banner tabs using these shared roles are intentionally affected; Normal/Section tabs unchanged. Header card.general already resolves 12px in 7slots / 2px in Winnita. Core, paths/types, typography and 7slots token file unchanged. Figma native source active styling retained for 7slots; Winnita visual checked separately. Prepared locally, not pushed.
+
+## 2026-12-08 — Winnita XL heading weights
+
+User requested weight reduction by 100 for only heading.xl, heading.xl-strong and heading.xl-stronger: 400→300, 500→400, 600→500. Reused existing font-weight aliases; no changes to shared weight primitives, sizes, line heights, fonts, Core, paths/types or 7slots. Prepared locally, not pushed.
