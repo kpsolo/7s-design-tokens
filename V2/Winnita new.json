@@ -2540,7 +2540,7 @@
           }
         },
         "fill": {
-          "value": "{semantic.background.slate-4}",
+          "value": "{core.brand-60.500}",
           "type": "color"
         }
       },
@@ -2558,17 +2558,17 @@
         "item": {
           "fill": {
             "default": {
-              "value": "{core.grey.800}",
+              "value": "{core.white.a0}",
               "type": "color"
             },
             "active": {
-              "value": "{core.grey.900a40}",
+              "value": "{core.brand-60.400}",
               "type": "color"
             }
           },
           "text": {
             "default": {
-              "value": "{core.brand-30.600a60}",
+              "value": "{core.white.a100}",
               "type": "color"
             },
             "disabled": {
@@ -2576,35 +2576,35 @@
               "type": "color"
             },
             "active": {
-              "value": "{core.brand-10.500}",
+              "value": "{core.white.a100}",
               "type": "color"
             }
           }
         },
         "fill": {
-          "value": "{contextual.tabs.item.section.fill.active}",
+          "value": "{core.brand-60.400}",
           "type": "color"
         }
       },
       "tiket": {
         "background": {
           "border": {
-            "value": "{core.grey.300}",
+            "value": "{core.brand-60.100}",
             "type": "color"
           },
           "fill": {
-            "value": "{semantic.background.slate-2}",
+            "value": "{core.brand-60.600}",
             "type": "color"
           }
         },
         "text": {
           "primary": {
-            "value": "{semantic.text.static.primary}",
+            "value": "{core.white.a100}",
             "type": "color",
             "description": "Tiket"
           },
           "secondary": {
-            "value": "{semantic.text.static.tertiary}",
+            "value": "{core.white.a70}",
             "type": "color",
             "description": "Tiket"
           }

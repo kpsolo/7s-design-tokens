@@ -301,3 +301,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Provider tile masters use existing provider-specific fill/radius roles; Winnita #243464/2px, 7slots native #293C6A/12px preserved.
 
 - 2026-12-08: Restored 7slots provider fill alias; no 7slots value edits without separate explicit approval.
+
+- 2026-12-08: Winnita blue tournament/lottery card roles use existing Core; scoped source bindings updated, no 7slots JSON changes.

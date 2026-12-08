@@ -839,3 +839,8 @@ Provider masters 47530:476028 / 47530:515570 now bind existing contextual.gameha
 ## 2026-12-08 — Restore 7slots provider role
 
 Reverted the unapproved 7slots contextual.gamehall.thumb-providers.background.fill change to semantic.gradients.8. Entire 7slots JSON matches commit3212613. Winnita provider changes retained. Do not change any 7slots token values without separate explicit approval. Figma master binding remains provider-specific; no claim of preserved appearance on reapply until reviewed.
+
+
+## 2026-12-08 — Blue Winnita tournament/lottery cards
+
+Approved blue direction uses existing Core shades: cart.fill→brand60.500, tabs.fill and active tab→brand60.400, ticket.fill→brand60.600, ticket border→brand60.100. Existing tournament tab text and ticket text roles use white / white70. Scoped master text bindings use existing banner light roles; amount reuses existing winning-now amount role (7slots lemon, Winnita green). Outline buttons use existing white banner role. Lock icon uses banner icon primary and input.md radius binding. No new tokens, Core edits or 7slots JSON edits. Native source paints retained except lock radius8; brand application comes from Tokens Studio. Global ordinary Section tabs unchanged.
