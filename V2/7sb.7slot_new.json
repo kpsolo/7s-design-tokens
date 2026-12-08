@@ -9123,7 +9123,7 @@
           "type": "color"
         },
         "secondary": {
-          "value": "{core.white.a85}",
+          "value": "{core.white.a80}",
           "type": "color"
         },
         "tertiary": {
