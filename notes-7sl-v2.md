@@ -801,3 +801,7 @@ Changed four existing contextual.tabs.item.banner.text aliases: default → sema
 ## 2026-12-08 — Winnita XL heading weights
 
 User requested weight reduction by 100 for only heading.xl, heading.xl-strong and heading.xl-stronger: 400→300, 500→400, 600→500. Reused existing font-weight aliases; no changes to shared weight primitives, sizes, line heights, fonts, Core, paths/types or 7slots. Prepared locally, not pushed.
+
+## 2026-12-08 — Winnita leader/prize radii
+
+Existing border-radius.lottery-tournament.players-place now aliases core.100 (2px), formerly core.200 (4px). 7slots remains core.200 (8px). No Core/path/type changes. Two old library bullet masters 51871:114366/114368 are remote/read-only. Replaced their three instances 51871:114427/114437/114449 inside local row masters 51871:114425/114435/114447 with existing local bullets 30276:434399/434401. Preserved text 4 and 16×16 dimensions. Local bullet bindings remain border-radius.bullet (4px 7slots / 2px Winnita); no new masters or tokens. Prepared locally, not pushed.

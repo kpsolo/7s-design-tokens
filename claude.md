@@ -287,3 +287,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-08: Winnita Banner Tab text uses existing white banner/disabled aliases in four contextual roles; no new tokens, Core or 7slots changes. See notes-7sl-v2.md.
 
 * 2026-12-08: Winnita heading.xl / xl-strong / xl-stronger weights reduced to 300 / 400 / 500 through existing aliases; 7slots unchanged. See V2 notes.
+
+* 2026-12-08: Winnita existing lottery-tournament.players-place radius maps to core.100 (2px); shared bullet master bindings repaired, 7slots unchanged. See V2 notes.

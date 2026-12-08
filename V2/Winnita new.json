@@ -468,7 +468,7 @@
         "type": "borderRadius"
       },
       "players-place": {
-        "value": "{border-radius.core.200}",
+        "value": "{border-radius.core.100}",
         "type": "borderRadius"
       }
     },
