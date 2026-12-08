@@ -283,3 +283,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-07: Remaining Betting source cleanup binds105text colors and4UI fills; theme-independent alpha edge mask replaces dark overlay. Four existing text aliases updated with user-approved semantic routing;41names andbothCorefiles unchanged. Local/not pushed; see V2notes and review70827:28873.
 
 * 2026-12-07: User approved publication of4existing Betting text alias changes and remaining source-cleanup notes.41productionnames andbrand/CoreJSONs unchanged;Prematch originalbinding restored,contrast deferred.
+
+* 2026-12-08: Winnita Banner Tab text uses existing white banner/disabled aliases in four contextual roles; no new tokens, Core or 7slots changes. See notes-7sl-v2.md.

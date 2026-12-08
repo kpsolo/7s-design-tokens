@@ -2978,19 +2978,19 @@
         "banner": {
           "text": {
             "default": {
-              "value": "{semantic.text.default.secondary}",
+              "value": "{semantic.text.banner-cart.secondary}",
               "type": "color"
             },
             "active": {
-              "value": "{semantic.text.default.primary}",
+              "value": "{semantic.text.banner-cart.primary}",
               "type": "color"
             },
             "hover": {
-              "value": "{semantic.text.default.primary}",
+              "value": "{semantic.text.banner-cart.primary}",
               "type": "color"
             },
             "disabled": {
-              "value": "{semantic.text.disabled.primary}",
+              "value": "{semantic.text.disabled.on-brand}",
               "type": "color"
             }
           },
