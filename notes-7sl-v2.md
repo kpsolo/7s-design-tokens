@@ -834,3 +834,8 @@ User approved heading.lg-strong = Teko Regular400 and heading.lg-stronger = Teko
 ## 2026-12-08 — Provider tile roles
 
 Provider masters 47530:476028 / 47530:515570 now bind existing contextual.gamehall.thumb-providers.background.fill and border-radius.gamehall.thumb-providers. Winnita fill aliases core.brand-60.600 (#243464), radius core100 (2px). 7slots provider fill aliases core.brand-60.500 (#293C6A), preserving native source tile appearance after migration from thumb-games.empty.fill; radius unchanged12px. Game placeholders, Core and logo assets unchanged. No new tokens. One existing provider fill role covers both states; lighter hover remains preview-only.
+
+
+## 2026-12-08 — Restore 7slots provider role
+
+Reverted the unapproved 7slots contextual.gamehall.thumb-providers.background.fill change to semantic.gradients.8. Entire 7slots JSON matches commit3212613. Winnita provider changes retained. Do not change any 7slots token values without separate explicit approval. Figma master binding remains provider-specific; no claim of preserved appearance on reapply until reviewed.
