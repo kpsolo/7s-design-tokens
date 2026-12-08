@@ -289,3 +289,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-08: Winnita heading.xl / xl-strong / xl-stronger weights reduced to 300 / 400 / 500 through existing aliases; 7slots unchanged. See V2 notes.
 
 * 2026-12-08: Winnita existing lottery-tournament.players-place radius maps to core.100 (2px); shared bullet master bindings repaired, 7slots unchanged. See V2 notes.
+
+* 2026-12-08: Approved Winnita tournament/lottery card and ticket palette, non-uppercase tab typography through five existing token values; source master radius bindings repaired. No new tokens, Core or 7slots value changes. See V2 notes.

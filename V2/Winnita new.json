@@ -2548,7 +2548,7 @@
           }
         },
         "fill": {
-          "value": "{core.brand-60.600}",
+          "value": "{semantic.background.slate-4}",
           "type": "color"
         }
       },
@@ -2590,18 +2590,18 @@
           }
         },
         "fill": {
-          "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
+          "value": "{contextual.tabs.item.section.fill.active}",
           "type": "color"
         }
       },
       "tiket": {
         "background": {
           "border": {
-            "value": "{core.white.a20}",
+            "value": "{core.grey.300}",
             "type": "color"
           },
           "fill": {
-            "value": "{core.brand-60.500}",
+            "value": "{semantic.background.slate-2}",
             "type": "color"
           }
         },
@@ -3100,7 +3100,13 @@
         }
       },
       "typography": {
-        "value": "{heading.ml}",
+        "value": {
+          "fontFamily": "{accent}",
+          "fontWeight": "{Regular}",
+          "fontSize": "{scale-5}",
+          "lineHeight": "{lg}",
+          "textCase": "{text-case.none}"
+        },
         "type": "typography"
       }
     },
