@@ -819,3 +819,8 @@ Prices: Git already resolves both md prices to scale-3 (7slots14 / Winnita17); p
 Existing contextual.lottery-tournament.tabs.state-2.fill in Winnita → semantic.background.slate-4 (light blue). This shared backdrop also affects the manual-ticket purchase wrapper that already uses the role. Existing state-2.border now points to core.brand-10.500 in Winnita (primary green #39CC59); in 7slots it points to core.brand-10.200 (#6CCC9C) to preserve the original source-master border appearance. The 7slots alias changes, but Core and its visible empty-state styling do not. User chose branded green over the initially proposed grey.
 
 Figma masters 47502:135888 / 47502:135896 / 51164:110056: replaced direct core.brand-10.200 border binding with the existing contextual state-2.border role; added existing border-radius.homepage.winning-now.web for exact 16px 7slots / 2px Winnita. Existing stroke1 and dash4/4 retained, images/gradient decorative assets and text bindings unchanged. No new tokens or masters. Preview IDs from the earlier approval were no longer present when finalizing; source masters and JSON are the deliverables. Text keeps existing text.ml-strong (Winnita20/20) rather than the preview-only20/24 override.
+
+
+## 2026-12-08 — Remove obsolete Winnita draft descriptions
+
+Removed 180 template descriptions beginning `Winnita V2 light draft:` from `V2/Winnita new.json` at user request. Token paths, types, values, aliases and remaining meaningful descriptions are unchanged. 7slots and Core values are unchanged. JSON parsed and compared against HEAD after removing only these descriptions. Local change; not pushed.

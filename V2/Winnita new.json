@@ -1840,23 +1840,19 @@
         "text": {
           "default": {
             "value": "{semantic.text.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.text.default.heading}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.text.default.heading}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.text.disabled.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           }
         },
         "border-color": {
@@ -2017,23 +2013,19 @@
         "text": {
           "default": {
             "value": "{semantic.text.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.text.default.heading}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.text.default.heading}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.text.disabled.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: button content on light neutral/transparent surfaces"
+            "type": "color"
           }
         },
         "border-color": {
@@ -2793,19 +2785,16 @@
         "card": {
           "fill": {
             "value": "{core.grey.50}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           },
           "border": {
             "value": "{core.white.a0}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "content": {
           "value": "{semantic.text.static.accent}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "normal": {
           "content": {
@@ -2851,20 +2840,17 @@
       "empty": {
         "content": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "fill": {
           "value": "{core.brand-30.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "text": {
         "primary": {
           "value": "{semantic.text.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "accent": {
           "value": "{core.brand-10.500}",
@@ -2944,8 +2930,7 @@
             },
             "active": {
               "value": "{core.brand-10.500}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "hover": {
               "value": "{core.white.a0}",
@@ -3091,8 +3076,7 @@
       "line": {
         "normal": {
           "value": "{semantic.divider.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "banner": {
           "value": "{semantic.divider.default.primary}",
@@ -3798,13 +3782,11 @@
         "primary": {
           "default": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "filled": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.background.slate-2}",
@@ -3813,25 +3795,21 @@
           },
           "active": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "validation": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.background.slate-1}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           }
         },
         "secondary": {
           "default": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.background.slate-2}",
@@ -3840,23 +3818,19 @@
           },
           "filled": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "validation": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.background.slate-1}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light input surface"
+            "type": "color"
           }
         }
       },
@@ -4066,8 +4040,7 @@
     "sidebar": {
       "border": {
         "value": "{semantic.divider.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: sidebar separator on white"
+        "type": "color"
       }
     },
     "header": {
@@ -4075,36 +4048,30 @@
         "menu-item": {
           "default": {
             "value": "{semantic.text.default.secondary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: production neutral navigation text #525252; selected navigation uses blue #0A5AC9"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.text.static.accent}",
-            "type": "color",
-            "description": "Winnita V2 light draft: desktop navigation in white header"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.text.static.accent}",
-            "type": "color",
-            "description": "Winnita V2 light draft: desktop navigation in white header"
+            "type": "color"
           }
         },
         "special-menu-item": {
           "fill": {
             "value": "{semantic.background.slate-4}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           },
           "current": {
             "fill": {
               "value": "{semantic.background.slate-4}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "icon": {
               "value": "{semantic.icon.default.primary}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "border": {
@@ -4114,20 +4081,17 @@
             },
             "hover": {
               "value": "{semantic.border.static.hover}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "text": {
             "default": {
               "value": "{semantic.text.default.primary}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "hover": {
               "value": "{semantic.text.static.accent}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "balance": {
@@ -4141,33 +4105,28 @@
         "background": {
           "fill": {
             "value": "{semantic.background.page}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           },
           "border": {
             "value": "{semantic.divider.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         }
       },
       "mobile": {
         "fill": {
           "value": "{semantic.background.page}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "top-up": {
           "fill": {
             "value": "{semantic.background.slate-4}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "content": {
           "value": "{semantic.text.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "notification": {
@@ -4181,31 +4140,26 @@
         },
         "text": {
           "value": "{core.white.a100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "item": {
         "text": {
           "default": {
             "value": "{semantic.text.default.secondary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: production neutral navigation text #525252; selected navigation uses blue #0A5AC9"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.text.static.accent}",
-            "type": "color",
-            "description": "Winnita V2 light draft: header text on white"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.text.static.accent}",
-            "type": "color",
-            "description": "Winnita V2 light draft: header text on white"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.text.disabled.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: header text on white"
+            "type": "color"
           }
         },
         "fill": {
@@ -4230,23 +4184,19 @@
         "icon": {
           "default": {
             "value": "{semantic.icon.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: remove dark-theme gradient icon"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.icon.brand.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: remove dark-theme gradient icon"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.icon.brand.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: remove dark-theme gradient icon"
+            "type": "color"
           },
           "disabled": {
             "value": "{semantic.icon.default.disabled}",
-            "type": "color",
-            "description": "Winnita V2 light draft: remove dark-theme gradient icon"
+            "type": "color"
           }
         },
         "border": {
@@ -4271,8 +4221,7 @@
       "background": {
         "fill-current": {
           "value": "{semantic.background.page}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       }
     },
@@ -4342,23 +4291,19 @@
       "fill": {
         "default": {
           "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar item surface"
+          "type": "color"
         },
         "hover": {
           "value": "{semantic.background.slate-1}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar item surface"
+          "type": "color"
         },
         "active": {
           "value": "{core.brand-30.25}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar item surface"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar item surface"
+          "type": "color"
         }
       },
       "text": {
@@ -4382,23 +4327,19 @@
       "icon": {
         "default": {
           "value": "{semantic.icon.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar icon on white"
+          "type": "color"
         },
         "hover": {
           "value": "{semantic.icon.brand.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar icon on white"
+          "type": "color"
         },
         "active": {
           "value": "{semantic.icon.brand.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar icon on white"
+          "type": "color"
         },
         "disabled": {
           "value": "{semantic.icon.default.disabled}",
-          "type": "color",
-          "description": "Winnita V2 light draft: sidebar icon on white"
+          "type": "color"
         }
       },
       "mob": {
@@ -4462,23 +4403,19 @@
       "border": {
         "default": {
           "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
+          "type": "color"
         },
         "hover": {
           "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
+          "type": "color"
         },
         "active": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Winnita V2 light draft: selection uses blue fill and text without new geometry"
+          "type": "color"
         }
       }
     },
@@ -4872,8 +4809,7 @@
           },
           "selected": {
             "value": "{semantic.background.slate-4}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.background.slate-4}",
@@ -4971,13 +4907,11 @@
       },
       "bg": {
         "value": "{semantic.background.slate-1}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "border": {
         "value": "{semantic.border.default.default}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "ovelray-fill": {
         "value": "linear-gradient(180deg, {core.white.a0} 0%, {core.white.a100} 50%)",
@@ -5158,32 +5092,27 @@
       "nav-menu": {
         "fill": {
           "value": "{semantic.background.page}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "item": {
           "text": {
             "default": {
               "value": "{semantic.text.default.secondary}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "hover-active": {
               "value": "{semantic.text.static.accent}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "icon": {
             "default": {
               "value": "{semantic.icon.default.secondary}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "hover-active": {
               "value": "{semantic.icon.brand.primary}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "fill": {
@@ -5199,8 +5128,7 @@
           "border": {
             "border-active-state": {
               "value": "{semantic.border.default.active}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           }
         },
@@ -5208,19 +5136,16 @@
           "fill": {
             "default": {
               "value": "{semantic.background.slate-2}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "hover-active": {
               "value": "{semantic.background.slate-4}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           },
           "content": {
             "value": "{semantic.icon.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "mobile": {
@@ -5264,21 +5189,18 @@
         "background": {
           "background-card": {
             "value": "{semantic.background.slate-4}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light blue collection category surface for readable dark title"
+            "type": "color"
           }
         },
         "item": {
           "title": {
             "value": "{semantic.text.default.heading}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "title": {
           "value": "{semantic.text.default.heading}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "slider": {
@@ -5316,8 +5238,7 @@
       "title&show-all": {
         "icon": {
           "value": "{semantic.icon.default.secondary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "link": {
           "default": {
@@ -5489,19 +5410,16 @@
       },
       "fill": {
         "value": "{semantic.background.slate-2}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "text": {
         "primary": {
           "value": "{semantic.text.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "accent": {
           "value": "{semantic.text.static.accent}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "warning": {
           "value": "{core.validation.danger.600}",
@@ -5509,31 +5427,26 @@
         },
         "secondary": {
           "value": "{semantic.text.default.secondary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "tertiary": {
           "value": "{semantic.text.default.tertiary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "devider": {
         "value": "{semantic.divider.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "item": {
         "text": {
           "default": {
             "value": "{semantic.text.default.primary}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           },
           "hover-active": {
             "value": "{semantic.text.static.accent}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "new": {
@@ -5549,8 +5462,7 @@
         "fill": {
           "active": {
             "value": "{semantic.background.slate-4}",
-            "type": "color",
-            "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+            "type": "color"
           }
         },
         "notification": {
@@ -5565,8 +5477,7 @@
         },
         "icon-left": {
           "value": "{semantic.icon.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "balance-number": {
@@ -5581,14 +5492,12 @@
       },
       "icon": {
         "value": "{semantic.icon.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "quick-pay": {
         "fill": {
           "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "item": {
           "text": {
@@ -5631,13 +5540,11 @@
           "inform": {
             "fill": {
               "value": "{semantic.background.slate-2}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             },
             "border": {
               "value": "{semantic.border.default.default}",
-              "type": "color",
-              "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+              "type": "color"
             }
           }
         },
@@ -5655,14 +5562,12 @@
         },
         "divider": {
           "value": "{semantic.divider.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "overlay": {
         "value": "{semantic.background.slate-2}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "status": {
         "fill": {
@@ -5822,8 +5727,7 @@
     "segment-control": {
       "fill": {
         "value": "{semantic.background.slate-1}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light segmented control"
+        "type": "color"
       },
       "devider": {
         "value": "{core.white.a0}",
@@ -5839,13 +5743,11 @@
           },
           "hover": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: selected segment on light container"
+            "type": "color"
           },
           "active": {
             "value": "{semantic.background.slate-2}",
-            "type": "color",
-            "description": "Winnita V2 light draft: selected segment on light container"
+            "type": "color"
           }
         },
         "text": {
@@ -5868,13 +5770,11 @@
         "border": {
           "active": {
             "value": "{semantic.border.default.default}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light segment border"
+            "type": "color"
           },
           "hover": {
             "value": "{semantic.border.default.default}",
-            "type": "color",
-            "description": "Winnita V2 light draft: light segment border"
+            "type": "color"
           },
           "default": {
             "value": "{core.white.a0}",
@@ -5898,38 +5798,32 @@
       },
       "border": {
         "value": "{semantic.border.default.default}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light segmented control"
+        "type": "color"
       }
     },
     "popup": {
       "fill": {
         "value": "{semantic.background.slate-2}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "additional-block": {
         "fill": {
           "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "border": {
           "value": "{semantic.border.default.active}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "slate": {
         "1": {
           "value": "{semantic.background.slate-1}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "2": {
           "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "overlay": {
@@ -5939,18 +5833,15 @@
       "text": {
         "heading": {
           "value": "{semantic.text.default.heading}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "content": {
           "value": "{semantic.text.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "secondary": {
           "value": "{semantic.text.default.secondary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         },
         "tertiary": {
           "value": "{semantic.text.static.tertiary}",
@@ -5980,14 +5871,12 @@
       "icon": {
         "1": {
           "value": "{semantic.icon.default.primary}",
-          "type": "color",
-          "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+          "type": "color"
         }
       },
       "close-icon-fill": {
         "value": "{semantic.icon.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "bottom": {
         "fill": {
@@ -6001,18 +5890,15 @@
       },
       "border": {
         "value": "{semantic.border.default.default}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "devider": {
         "value": "{semantic.divider.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "devider-2": {
         "value": "{semantic.divider.default.primary}",
-        "type": "color",
-        "description": "Winnita V2 light draft: contextual light-theme compatibility for validation screen"
+        "type": "color"
       },
       "additional-blick": {
         "border": {
@@ -6568,8 +6454,7 @@
       "fill": {
         "default": {
           "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "Winnita V2 light draft: category card surface on white"
+          "type": "color"
         },
         "hover": {
           "value": "{core.brand-30.100}",
@@ -6578,8 +6463,7 @@
         },
         "active": {
           "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "Winnita V2 light draft: category card surface on white"
+          "type": "color"
         }
       },
       "border": {
@@ -6593,8 +6477,7 @@
         },
         "active": {
           "value": "{semantic.border.default.active}",
-          "type": "color",
-          "description": "Winnita V2 light draft: blue selected category"
+          "type": "color"
         }
       }
     },
@@ -9102,48 +8985,39 @@
     "background": {
       "1": {
         "value": "{core.white.a100}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "2": {
         "value": "{core.grey.25}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "3": {
         "value": "{core.brand-30.50}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "4": {
         "value": "{core.grey.50}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "slate-1": {
         "value": "{core.grey.25}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "slate-2": {
         "value": "{core.white.a100}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "slate-3": {
         "value": "{core.grey.50}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "slate-on-card": {
         "value": "{core.grey.25}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "page": {
         "value": "{core.white.a100}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "brand": {
         "primary": {
@@ -9164,8 +9038,7 @@
           },
           "disabled": {
             "value": "rgba(57, 204, 89, 0.4)",
-            "type": "color",
-            "description": "Winnita V2 light draft: disabled action at 40% opacity"
+            "type": "color"
           }
         },
         "emphasizing": {
@@ -9318,8 +9191,7 @@
           },
           "active": {
             "value": "{core.brand-30.100}",
-            "type": "color",
-            "description": "Winnita V2 light draft: transparent/light interaction surface"
+            "type": "color"
           },
           "disabled": {
             "value": "{core.white.a0}",
@@ -9330,31 +9202,26 @@
       },
       "slate-4": {
         "value": "{core.brand-30.50}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       },
       "slate-5": {
         "value": "{core.brand-10.50}",
-        "type": "color",
-        "description": "Winnita V2 light draft: light surface role; component consumers require visual review"
+        "type": "color"
       }
     },
     "divider": {
       "default": {
         "primary": {
           "value": "{core.grey.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme divider.default role"
+          "type": "color"
         },
         "secondary": {
           "value": "{core.grey.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme divider.default role"
+          "type": "color"
         },
         "accent": {
           "value": "{core.brand-30.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme divider.default role"
+          "type": "color"
         }
       }
     },
@@ -9362,28 +9229,23 @@
       "static": {
         "primary": {
           "value": "{core.grey.400}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.static role"
+          "type": "color"
         },
         "secondary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.static role"
+          "type": "color"
         },
         "tertiary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.static role"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.grey.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.static role"
+          "type": "color"
         },
         "accent": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.static role"
+          "type": "color"
         }
       },
       "default": {
@@ -9403,45 +9265,37 @@
         },
         "secondary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.default role"
+          "type": "color"
         },
         "tertiary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.default role"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.grey.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.default role"
+          "type": "color"
         }
       },
       "brand": {
         "primary": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.brand role"
+          "type": "color"
         },
         "secondary": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.brand role"
+          "type": "color"
         },
         "on-brand": {
           "value": "{core.white.a100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.brand role"
+          "type": "color"
         },
         "on-brand-secondary": {
           "value": "{core.white.a100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.brand role"
+          "type": "color"
         },
         "on-brand-tertiary": {
           "value": "{core.grey.600}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme icon.brand role"
+          "type": "color"
         }
       },
       "banner-cart": {
@@ -9467,8 +9321,7 @@
       "default": {
         "heading": {
           "value": "{core.grey.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.default role"
+          "type": "color"
         },
         "primary": {
           "value": "{core.grey.600}",
@@ -9486,13 +9339,11 @@
         },
         "secondary": {
           "value": "{core.grey.400}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.default role"
+          "type": "color"
         },
         "tertiary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.default role"
+          "type": "color"
         }
       },
       "brand": {
@@ -9510,13 +9361,11 @@
       "disabled": {
         "primary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.disabled role"
+          "type": "color"
         },
         "brand": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.disabled role"
+          "type": "color"
         },
         "on-brand": {
           "value": "{core.white.a50}",
@@ -9528,66 +9377,55 @@
         },
         "secondary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.disabled role"
+          "type": "color"
         }
       },
       "static": {
         "primary": {
           "value": "{core.grey.600}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.static role"
+          "type": "color"
         },
         "secondary": {
           "value": "{core.grey.400}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.static role"
+          "type": "color"
         },
         "tertiary": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.static role"
+          "type": "color"
         },
         "accent": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme text.static role"
+          "type": "color"
         }
       },
       "danger": {
         "default": {
           "value": "{core.validation.danger.600}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         },
         "static": {
           "value": "{core.validation.danger.600}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         }
       },
       "success": {
         "default": {
           "value": "{core.validation.success.700}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         },
         "static": {
           "value": "{core.validation.success.700}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         }
       },
       "warning": {
         "default": {
           "value": "{core.validation.warning.800}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         },
         "static": {
           "value": "{core.validation.warning.800}",
-          "type": "color",
-          "description": "Winnita V2 light draft: status text on light surfaces; final contrast to review on exact components"
+          "type": "color"
         }
       },
       "banner-cart": {
@@ -9772,62 +9610,51 @@
       "active": {
         "element": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: blue focus/selection border replaces decorative gold gradient"
+          "type": "color"
         }
       },
       "static": {
         "default": {
           "value": "{core.grey.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         },
         "filled": {
           "value": "{core.grey.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         },
         "hover": {
           "value": "{core.brand-30.400}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         },
         "active": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         },
         "validation": {
           "value": "{core.validation.danger.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.grey.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.static role"
+          "type": "color"
         }
       },
       "default": {
         "default": {
           "value": "{core.grey.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.default role"
+          "type": "color"
         },
         "hover": {
           "value": "{core.grey.200}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.default role"
+          "type": "color"
         },
         "active": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.default role"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.grey.100}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme border.default role"
+          "type": "color"
         }
       }
     },
@@ -9835,42 +9662,35 @@
       "default": {
         "default": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.default role"
+          "type": "color"
         },
         "disabled": {
           "value": "{core.grey.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.default role"
+          "type": "color"
         },
         "hover": {
           "value": "{core.brand-30.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.default role"
+          "type": "color"
         }
       },
       "accent": {
         "default": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.accent role"
+          "type": "color"
         },
         "hover": {
           "value": "{core.brand-30.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.accent role"
+          "type": "color"
         }
       },
       "static": {
         "default": {
           "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.static role"
+          "type": "color"
         },
         "hover": {
           "value": "{core.brand-30.300}",
-          "type": "color",
-          "description": "Winnita V2 light draft: light-theme link.static role"
+          "type": "color"
         }
       }
     }

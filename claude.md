@@ -293,3 +293,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 * 2026-12-08: Approved Winnita tournament/lottery card and ticket palette, non-uppercase tab typography through five existing token values; source master radius bindings repaired. No new tokens, Core or 7slots value changes. See V2 notes.
 
 * 2026-12-08: Winnita empty states use light shared backdrop and primary-green dashed border through existing state-2 roles. Three source masters bound to shared border/radius roles; 7slots prior green visual retained by one existing alias adjustment. Core unchanged. See V2 notes.
+
+- 2026-12-08: Removed 180 obsolete `Winnita V2 light draft:` descriptions only; token data unchanged. See notes-7sl-v2.md.
