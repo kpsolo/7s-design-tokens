@@ -7332,19 +7332,20 @@
     "lg-strong": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Medium}",
+        "fontWeight": "{Regular}",
         "fontSize": "{scale-6}",
-        "lineHeight": "{lg}"
+        "lineHeight": "{lg}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
     "lg-stronger": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Regular}",
-        "fontSize": "{scale-7}",
-        "lineHeight": "{xl}",
-        "textCase": "uppercase"
+        "fontWeight": "{Medium}",
+        "fontSize": "{scale-6}",
+        "lineHeight": "{lg}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },

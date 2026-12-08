@@ -824,3 +824,8 @@ Figma masters 47502:135888 / 47502:135896 / 51164:110056: replaced direct core.b
 ## 2026-12-08 — Remove obsolete Winnita draft descriptions
 
 Removed 180 template descriptions beginning `Winnita V2 light draft:` from `V2/Winnita new.json` at user request. Token paths, types, values, aliases and remaining meaningful descriptions are unchanged. 7slots and Core values are unchanged. JSON parsed and compared against HEAD after removing only these descriptions. Local change; not pushed.
+
+
+## 2026-12-08 — Align Winnita LG headings
+
+User approved heading.lg-strong = Teko Regular400 and heading.lg-stronger = Teko Medium500. Both reuse scale-6 (24px), lg line-height (24px), and text-case.uppercase. Only these two existing typography composites changed; no new tokens, Core or 7slots changes. Applies to all existing consumers after Tokens Studio sync/apply.
