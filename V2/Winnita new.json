@@ -5524,15 +5524,33 @@
           },
           "indicator": {
             "success": {
-              "value": "{core.validation.success.a20}",
-              "type": "color"
+              "value": "{core.validation.success.500}",
+              "type": "color",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.1",
+                    "space": "lch"
+                  }
+                }
+              }
             },
             "error": {
-              "value": "{core.validation.danger.a20}",
-              "type": "color"
+              "value": "{core.validation.danger.500}",
+              "type": "color",
+              "$extensions": {
+                "studio.tokens": {
+                  "modify": {
+                    "type": "alpha",
+                    "value": "0.1",
+                    "space": "lch"
+                  }
+                }
+              }
             },
             "progress": {
-              "value": "{core.brand-60.600}",
+              "value": "{semantic.background.slate-4}",
               "type": "color"
             }
           },
@@ -5556,7 +5574,7 @@
           "type": "color"
         },
         "fill-v2": {
-          "value": "linear-gradient(93deg, rgba(40, 127, 159, 0.80) 14.02%, rgba(23, 98, 127, 0.80) 57.01%, rgba(18, 74, 101, 0.80) 100%)",
+          "value": "{semantic.background.slate-4}",
           "type": "color"
         },
         "divider": {

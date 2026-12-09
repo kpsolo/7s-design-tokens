@@ -869,3 +869,8 @@ Existing contextual.slider.carousel.dots aliases core.white.a20 instead of core.
 ## 2026-12-08 — Correct carousel background versus inactive dots
 
 User clarified container background must be transparent. Winnita contextual.slider.carousel.dots restored to core.white.a0. Actual inactive dots bind contextual.progress-bar.normal.primary.container; changed existing Winnita alias from brand30.100 to white.a20, matching7slots logic. Shared Primary progress container also affected. Active track, scrollbar, Core and7slots unchanged. Source master bindings already correct; no Figma changes. Local pending publication.
+
+
+## 2026-12-09 — Winnita Quick-pay light theme
+
+Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.quick-pay.fill-v2 and item.indicator.progress→semantic.background.slate-4; item.indicator.success/error→existing validation success/danger500 with contextual alpha0.1. Source radius bindings60339:247819,68462:445445/446/447 now border-radius.input.md; root Default60339:247835 already bound. Native source geometry/paints/effects retained; Glass untouched. No new tokens, Core or7slots JSON changes. Apply Winnita to see light backgrounds,10% status fills and2px corners. Publication approved.

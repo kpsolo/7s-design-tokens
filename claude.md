@@ -313,3 +313,5 @@ The token files follow the W3C Design Tokens Community Group specification forma
 - 2026-12-08: Winnita inactive carousel dots→white20%; active dot unchanged. Approved for publication.
 
 - 2026-12-08: Carousel correction: background white0, actual inactive-dot/Primary-progress container white20; Winnita only, local.
+
+- 2026-12-09: Winnita Quick-pay light surfaces/status10%; source radius bindings unified to input.md. Core/7slots unchanged; publication approved.
