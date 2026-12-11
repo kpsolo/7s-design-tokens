@@ -3263,7 +3263,7 @@
         "description": "border color for buttons disabled"
       },
       "quaternary": {
-        "value": "{button.border.tertiary-light}",
+        "value": "rgba(12, 5, 14, 0.80)",
         "type": "color",
         "description": "border color for buttons quaternary"
       },
@@ -3350,7 +3350,7 @@
         "description": "Text color on tertiary disabled button"
       },
       "quaternary": {
-        "value": "{button.text.tertiary-light}",
+        "value": "rgba(12, 5, 14, 0.80)",
         "type": "color",
         "description": "color on quaternary buttons"
       },
@@ -4880,7 +4880,7 @@
       }
     },
     "confirm-bg": {
-      "value": "#641C5C",
+      "value": "{base.light}",
       "type": "color",
       "description": "for success bg"
     },
@@ -4909,7 +4909,7 @@
       "description": "Use for jackpot anoungt background for new widget"
     },
     "verification-notice": {
-      "value": "#CA7600",
+      "value": "#E9C45B",
       "type": "color",
       "description": "Use for verification-notice background"
     }
