@@ -879,3 +879,11 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 - Audited all 72 Figma pages; Homepage checked in smaller sections after full-page timeout. No Casino.sport bindings found. No aliases reference it in either V2 brand set.
 - Removed Casino.sport and its empty Casino group from both brand sets at user request. No Core changes.
 - semantic.gradients.16 remains in use via contextual.bonuses.sport.active on two Bonuses masters and 14 instances in Profile/Ingame. Reference 71005:192714 has three gradient stops, unlike the current two-stop token; user confirmed changing only 7slots. Updated semantic.gradients.16 to the reference three-stop structure: core.brand-10.500 at 0%, sampled #1F904C at 52.88461446762085%, core.brand-10.700 at 100%, 225deg. Existing master bindings remain unchanged. Winnita gradient and both Core sets remain unchanged.
+
+## 2026-12-18 — Consolidate XL timer typography
+- User approved assigning heading.xl-stronger directly. Replaced contextual.timer.typography.xl on source text 48738:2098745 in component 48738:2098744, plus eight nested bindings on Timer page. Native 7slots Inter Semi Bold 26/32 retained.
+- Removed contextual.timer.typography.xl from both brand sets. Winnita now uses Teko Medium500 28/32 via direct heading.xl-stronger after Apply (previously Teko400). No Core or shared heading definition changes; no new tokens. Other-page instance overrides were not audited in this step.
+
+## 2026-12-18 — Consolidate Tooltip typography
+- User approved direct text.sm for both brands; removed contextual.tooltip.typography.label from both sets. No new tokens or Core/text.sm definition changes. 7slots remains Inter400 12/16; Winnita becomes Akshar300 16/20, tracking -0.2px, after Apply (was Akshar400).
+- Assigned text.sm on five source labels: 27894:323536, 27894:323542, 27903:546305 within component 27894:323553; 32634:38697 and 32634:38702 within component 32634:38707. Migrated old nested bindings on Tooltip page. Native styling preserved. Other-page overrides not audited. Not pushed.

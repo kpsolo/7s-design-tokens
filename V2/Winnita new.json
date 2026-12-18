@@ -5733,12 +5733,6 @@
       "border": {
         "value": "{core.grey.200}",
         "type": "color"
-      },
-      "typography": {
-        "label": {
-          "value": "{text.sm-strong}",
-          "type": "typography"
-        }
       }
     },
     "segment-control": {
@@ -6807,12 +6801,6 @@
       "dots": {
         "value": "{core.grey.300}",
         "type": "color"
-      },
-      "typography": {
-        "xl": {
-          "value": "{heading.xl-strong}",
-          "type": "typography"
-        }
       }
     },
     "strip": {

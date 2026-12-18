@@ -5681,12 +5681,6 @@
       "border": {
         "value": "{core.white.a0}",
         "type": "color"
-      },
-      "typography": {
-        "label": {
-          "value": "{text.sm}",
-          "type": "typography"
-        }
       }
     },
     "segment-control": {
@@ -6782,12 +6776,6 @@
               "space": "lch"
             }
           }
-        }
-      },
-      "typography": {
-        "xl": {
-          "value": "{heading.xl-stronger}",
-          "type": "typography"
         }
       }
     },
