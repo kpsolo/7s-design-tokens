@@ -132,7 +132,7 @@
       },
       "padding": {
         "sm": {
-          "value": "{spacing.50}",
+          "value": "{spacing.100}",
           "type": "spacing"
         },
         "md": {

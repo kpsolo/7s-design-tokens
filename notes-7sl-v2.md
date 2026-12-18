@@ -923,3 +923,10 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 - User reiterated removing all three added size primitives and using existing scale only. Removed size.20px, size.22px, size.32px from both sets after prior full72-page direct-binding audit found no consumers.
 - Winnita text-button height SM/MD/LG now24/32/40 through size.300/400/500; icon-only size SM/MD/LG also24/32/40 through same standard tokens. size.200 remains16; internal icon roles unchanged. Includes preceding approved Winnita size.40036->32 change.
 - 7slots: only three added unused primitives removed; standard size scale and all button height/icon-only size roles verified equal to original6f28fed baseline. Core unchanged. Existing source bindings to button.height.* now yield same Winnita24/32/40, so no master-binding migration required for this decision. Supersedes prior proposed24/36/40 and equal icon-only MD/LG36. Not pushed.
+
+## 2026-12-18 — Bind remaining SM icon-button geometry
+- User approved existing-token solution for12 Tertiary/Static/Ghost SM icon-only variants. Audited2532 component masters across72 pages: no existing bindings of button.icon-only-type.padding.sm found; Buttons page full-node audit also found none. Other-page nested override bindings not separately audited.
+- Winnita button.icon-only-type.padding.sm -> existing spacing.100 (4), previously spacing.50 (2). No new paths, no 7slots JSON changes.
+- Working source set27590:27154:12 masters now Hug/Hug with horizontalPadding/verticalPadding -> button.icon-only-type.padding.sm; native padding8 retains32x32 in7slots. Matching12 masters in user-applied Winnita set71060:639784 use native padding4 giving24x24.
+- Bound icons in all20 SM icon-only variants in each source set to icon.size.sm (16 both brands), preserving linked assets and geometry. No use of incompatible7slots button.icon.size.sm=36.
+- Verified standalone source dimensions and six temporary source instances (removed after validation); Winnita source visual screenshot checked. No source paints, typography, component content or assets changed. Not pushed.
