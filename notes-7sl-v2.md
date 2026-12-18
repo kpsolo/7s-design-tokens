@@ -874,3 +874,8 @@ User clarified container background must be transparent. Winnita contextual.slid
 ## 2026-12-09 — Winnita Quick-pay light theme
 
 Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.quick-pay.fill-v2 and item.indicator.progress→semantic.background.slate-4; item.indicator.success/error→existing validation success/danger500 with contextual alpha0.1. Source radius bindings60339:247819,68462:445445/446/447 now border-radius.input.md; root Default60339:247835 already bound. Native source geometry/paints/effects retained; Glass untouched. No new tokens, Core or7slots JSON changes. Apply Winnita to see light backgrounds,10% status fills and2px corners. Publication approved.
+
+## 2026-12-18 — Remove unused Casino.sport
+- Audited all 72 Figma pages; Homepage checked in smaller sections after full-page timeout. No Casino.sport bindings found. No aliases reference it in either V2 brand set.
+- Removed Casino.sport and its empty Casino group from both brand sets at user request. No Core changes.
+- semantic.gradients.16 remains in use via contextual.bonuses.sport.active on two Bonuses masters and 14 instances in Profile/Ingame. Reference 71005:192714 has three gradient stops, unlike the current two-stop token; user confirmed changing only 7slots. Updated semantic.gradients.16 to the reference three-stop structure: core.brand-10.500 at 0%, sampled #1F904C at 52.88461446762085%, core.brand-10.700 at 100%, 225deg. Existing master bindings remain unchanged. Winnita gradient and both Core sets remain unchanged.

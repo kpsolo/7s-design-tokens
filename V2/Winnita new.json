@@ -7046,12 +7046,6 @@
       }
     }
   },
-  "Casino": {
-    "sport": {
-      "value": "{semantic.gradients.2}",
-      "type": "color"
-    }
-  },
   "scale-1": {
     "value": "13px",
     "type": "fontSizes"
