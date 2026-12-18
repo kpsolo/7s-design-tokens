@@ -2858,12 +2858,6 @@
           }
         }
       },
-      "typography": {
-        "demo": {
-          "value": "{text.md-strong}",
-          "type": "typography"
-        }
-      },
       "overlay-stops": {
         "middle": {
           "value": "{core.grey.600}",

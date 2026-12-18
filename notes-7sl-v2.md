@@ -887,3 +887,8 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 ## 2026-12-18 — Consolidate Tooltip typography
 - User approved direct text.sm for both brands; removed contextual.tooltip.typography.label from both sets. No new tokens or Core/text.sm definition changes. 7slots remains Inter400 12/16; Winnita becomes Akshar300 16/20, tracking -0.2px, after Apply (was Akshar400).
 - Assigned text.sm on five source labels: 27894:323536, 27894:323542, 27903:546305 within component 27894:323553; 32634:38697 and 32634:38702 within component 32634:38707. Migrated old nested bindings on Tooltip page. Native styling preserved. Other-page overrides not audited. Not pushed.
+
+## 2026-12-18 — Consolidate Demo link typography
+- User approved direct text.md-strong and publication. btn-link set 46536:453369 already uses text.md-strong in all four text variants; left its masters unchanged.
+- Replaced contextual.thumb-games.typography.demo on nested btn-link text I49132:221283;46536:453372 in Game overlay source component 46586:522455, and one nested instance on Thumb page. No remaining old typography bindings on that page. Native appearance retained; no assets or other link overrides changed.
+- Removed contextual.thumb-games.typography.demo from both brand sets. 7slots remains Inter500 14/20. Winnita resolves Akshar400 17/24 instead of Akshar300 after Apply. Core and shared typography definitions unchanged. Other-page instance overrides not audited.

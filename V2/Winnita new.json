@@ -2876,12 +2876,6 @@
           "type": "color"
         }
       },
-      "typography": {
-        "demo": {
-          "value": "{text.md}",
-          "type": "typography"
-        }
-      },
       "overlay-stops": {
         "middle": {
           "value": "{core.grey.600}",
