@@ -892,3 +892,7 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 - User approved direct text.md-strong and publication. btn-link set 46536:453369 already uses text.md-strong in all four text variants; left its masters unchanged.
 - Replaced contextual.thumb-games.typography.demo on nested btn-link text I49132:221283;46536:453372 in Game overlay source component 46586:522455, and one nested instance on Thumb page. No remaining old typography bindings on that page. Native appearance retained; no assets or other link overrides changed.
 - Removed contextual.thumb-games.typography.demo from both brand sets. 7slots remains Inter500 14/20. Winnita resolves Akshar400 17/24 instead of Akshar300 after Apply. Core and shared typography definitions unchanged. Other-page instance overrides not audited.
+
+## 2026-12-18 — Consolidate Tab bar typography
+- User approved direct text.xs-strong for default and text.xs-stronger for active. Removed contextual.tab-bar.typography.default and .active from both brand sets. Core and shared text definitions unchanged. 7slots unchanged visually; Winnita default becomes Akshar400 13/16 instead of300, tracking remains -0.2px. Active appearance unchanged.
+- Updated four source text layers (60129:440831,46941:862099,46941:862113,70537:32635) in Tab bar item set46941:862128, and ten nested bindings in owning tab-bar assemblies on Menu/Header page. No remaining old typography bindings on that page. Native paints/fonts/layout retained. Other-page overrides not audited. Not pushed.

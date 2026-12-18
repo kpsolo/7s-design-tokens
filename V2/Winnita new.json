@@ -6026,16 +6026,6 @@
           "value": "{core.grey.200}",
           "type": "color"
         }
-      },
-      "typography": {
-        "default": {
-          "value": "{text.xs}",
-          "type": "typography"
-        },
-        "active": {
-          "value": "{text.xs-stronger}",
-          "type": "typography"
-        }
       }
     },
     "sticky-notifications": {

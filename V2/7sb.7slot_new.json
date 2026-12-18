@@ -5969,16 +5969,6 @@
           "value": "{core.white.a0}",
           "type": "color"
         }
-      },
-      "typography": {
-        "default": {
-          "value": "{text.xs-strong}",
-          "type": "typography"
-        },
-        "active": {
-          "value": "{text.xs-stronger}",
-          "type": "typography"
-        }
       }
     },
     "sticky-notifications": {
