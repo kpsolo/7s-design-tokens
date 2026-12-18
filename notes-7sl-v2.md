@@ -938,3 +938,8 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 ## 2026-12-18 — Remove unused MD/LG icon-button padding roles
 - User approved removing button.icon-only-type.padding.md/lg from both brand sets. Repository aliases: none. Full Figma audit across72 pages and276252 frames/components/instances found no horizontalPadding/verticalPadding/paddingTop/paddingRight/paddingBottom/paddingLeft bindings. Buttons page all-token-key audit also found no consumers.
 - Only these two definitions removed per set. Working padding.sm and all other tokens retained exactly; no Core, geometry, typography or source-master changes. Not pushed.
+
+
+## 2026-12-18 · Basari V2 draft — third brand set
+
+Added `V2/Basari new.json` after Winnita in tokenSetOrder. Same 1687 token paths/types as 7slots and Winnita; no new roles. Draft based on published 7slots db98d6c: graphite surfaces, red primary, gold secondary, Fester, pill buttons. Supporting shades and font weights require desktop preview review. No Figma theme activation or mobile application. Existing production Basari/mobile and both existing V2 brand values unchanged. Shared architecture changes must be checked across all three sets; brand-specific edits remain scoped. Outstanding local Winnita SM padding work is excluded from this publication.
