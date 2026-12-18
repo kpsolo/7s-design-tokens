@@ -896,3 +896,13 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 ## 2026-12-18 — Consolidate Tab bar typography
 - User approved direct text.xs-strong for default and text.xs-stronger for active. Removed contextual.tab-bar.typography.default and .active from both brand sets. Core and shared text definitions unchanged. 7slots unchanged visually; Winnita default becomes Akshar400 13/16 instead of300, tracking remains -0.2px. Active appearance unchanged.
 - Updated four source text layers (60129:440831,46941:862099,46941:862113,70537:32635) in Tab bar item set46941:862128, and ten nested bindings in owning tab-bar assemblies on Menu/Header page. No remaining old typography bindings on that page. Native paints/fonts/layout retained. Other-page overrides not audited. Not pushed.
+
+## 2026-12-18 — Remove unused font size primitives
+- User approved removing font-size.15px and font-size.17px from both brand sets. Full Figma audit covered all72 pages and73273 text layers; no fontSize/typography bindings found. No repository aliases reference either token. Removed empty font-size group. No existing typography values or Core changed. Not pushed.
+
+## 2026-12-18 — Remove unused line height primitive
+- User approved removing line-height.15px from both brand sets. Full Figma audit covered all72 pages and73272 text layers; no lineHeight/typography bindings found. No repository aliases reference it. Removed empty line-height group. Existing typography and Core unchanged. Not pushed.
+
+## 2026-12-18 — Inline typography tracking values
+- User approved removing added tracking intermediates while retaining appearance. Full Figma audit:72 pages,73556 text nodes, no direct letterSpacing/typography bindings to letter-spacing.0px, .0-2px, .0-5px, .minus-0-2px.
+- Replaced seven Winnita typography aliases with their identical literal tracking values (0px,0.2px,0.5px,-0.2px) and removed the four primitives from both sets. Original letter-spacing.2 retained. All resolved typography values verified identical before/after; 7slots remaining tokens unchanged. Core unchanged. No Figma binding changes required. Not pushed.

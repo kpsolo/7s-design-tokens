@@ -9605,23 +9605,6 @@
     "2": {
       "value": "2%",
       "type": "letterSpacing"
-    },
-    "0px": {
-      "value": "0px",
-      "type": "letterSpacing"
-    },
-    "0-2px": {
-      "value": "0.2px",
-      "type": "letterSpacing"
-    },
-    "0-5px": {
-      "value": "0.5px",
-      "type": "letterSpacing"
-    },
-    "minus-0-2px": {
-      "value": "-0.2px",
-      "type": "letterSpacing",
-      "description": "Negative tracking; positive 0-2px button tracking remains unchanged"
     }
   },
   "Expanded": {
@@ -10203,22 +10186,6 @@
         },
         "type": "typography"
       }
-    }
-  },
-  "font-size": {
-    "15px": {
-      "value": "15px",
-      "type": "fontSizes"
-    },
-    "17px": {
-      "value": "17px",
-      "type": "fontSizes"
-    }
-  },
-  "line-height": {
-    "15px": {
-      "value": "15px",
-      "type": "lineHeights"
     }
   }
 }
