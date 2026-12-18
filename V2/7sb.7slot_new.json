@@ -144,20 +144,6 @@
           "type": "spacing"
         }
       }
-    },
-    "padding-vertical": {
-      "sm": {
-        "value": "{spacing.0}",
-        "type": "spacing"
-      },
-      "md": {
-        "value": "{spacing.0}",
-        "type": "spacing"
-      },
-      "lg": {
-        "value": "{spacing.0}",
-        "type": "spacing"
-      }
     }
   },
   "tab-bar": {

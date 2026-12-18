@@ -930,3 +930,7 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 - Working source set27590:27154:12 masters now Hug/Hug with horizontalPadding/verticalPadding -> button.icon-only-type.padding.sm; native padding8 retains32x32 in7slots. Matching12 masters in user-applied Winnita set71060:639784 use native padding4 giving24x24.
 - Bound icons in all20 SM icon-only variants in each source set to icon.size.sm (16 both brands), preserving linked assets and geometry. No use of incompatible7slots button.icon.size.sm=36.
 - Verified standalone source dimensions and six temporary source instances (removed after validation); Winnita source visual screenshot checked. No source paints, typography, component content or assets changed. Not pushed.
+
+## 2026-12-18 — Remove unused vertical button padding roles
+- User approved removing button.padding-vertical.sm/md/lg from both V2 brand sets. Repository aliases: none. Full Figma audit across72 pages,276252 frames/components/instances found no verticalPadding/paddingTop/paddingBottom bindings to these paths. Buttons page all-token-key audit also found no consumers.
+- Removed empty button.padding-vertical group only. All other token definitions retained exactly, including working button.icon-only-type.padding.sm and button.height.*. Core, geometry, typography and native/source-master values unchanged. No Figma edits necessary. Not pushed.
