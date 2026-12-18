@@ -906,3 +906,20 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 ## 2026-12-18 — Inline typography tracking values
 - User approved removing added tracking intermediates while retaining appearance. Full Figma audit:72 pages,73556 text nodes, no direct letterSpacing/typography bindings to letter-spacing.0px, .0-2px, .0-5px, .minus-0-2px.
 - Replaced seven Winnita typography aliases with their identical literal tracking values (0px,0.2px,0.5px,-0.2px) and removed the four primitives from both sets. Original letter-spacing.2 retained. All resolved typography values verified identical before/after; 7slots remaining tokens unchanged. Core unchanged. No Figma binding changes required. Not pushed.
+
+## 2026-12-18 — Consolidate button sizing into standard scale
+- User approved Winnita standard scale: button.height.sm and button.icon-only-type.size.sm -> size.300 (24); button.height.md and button.icon-only-type.size.md/lg -> size.400 (36). Retained button.height.lg=40 and size.200=16, including internal icon sizes.
+- Removed size.20px, size.22px, size.32px from both sets. Verified 7slots size scale, button.height and button.icon-only-type.size exactly match initial6f28fed baseline. No other 7slots values, Core, or Figma master bindings changed.
+- Direct sizing/width/height Figma audit covered all72 pages; Homepage split into15 blocks after full-page timeout. No references to removed size paths. Repo references migrated. Preview comparisons remain isolated and were not applied to source. Existing source icon-only bindings to button.height.* retained to preserve7slots; especially LG icon-only may still use Winnita height.lg=40 instead of new icon-only.size.lg=36 until a separately reviewed master-binding fix. Not pushed.
+
+## 2026-12-18 — Button size consolidation rejected after preview
+- User rejected SM24/MD36/LG40 and equal MD/LG icon-only36. Reverted the preceding unpushed size-token deletions and five Winnita alias changes to HEAD. Three size.*px tokens remain in both sets while a revised Winnita scale is reviewed. 7slots unchanged.
+- Candidate for discussion only: Winnita size.40036->32; text and icon-only SM24/MD32/LG40 through size.300/400/500. Additional repository consumers of size.400: icon.size.ml and datepicker.date.size. No revised scale change applied.
+
+## 2026-12-18 — Restore Winnita standard size.400 to32
+- User approved restoring only Winnita size.400 from36 to32; removed obsolete old32 description. Current repository consumers: icon.size.ml and datepicker.date.size. button.height.md still aliases size.32px at32; icon-only size roles still use existing size.*px pending consolidation. No 7slots, Core, other scale or source-master binding changes. Not pushed.
+
+## 2026-12-18 — Final standard button size consolidation
+- User reiterated removing all three added size primitives and using existing scale only. Removed size.20px, size.22px, size.32px from both sets after prior full72-page direct-binding audit found no consumers.
+- Winnita text-button height SM/MD/LG now24/32/40 through size.300/400/500; icon-only size SM/MD/LG also24/32/40 through same standard tokens. size.200 remains16; internal icon roles unchanged. Includes preceding approved Winnita size.40036->32 change.
+- 7slots: only three added unused primitives removed; standard size scale and all button height/icon-only size roles verified equal to original6f28fed baseline. Core unchanged. Existing source bindings to button.height.* now yield same Winnita24/32/40, so no master-binding migration required for this decision. Supersedes prior proposed24/36/40 and equal icon-only MD/LG36. Not pushed.

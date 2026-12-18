@@ -9644,18 +9644,6 @@
     "800": {
       "value": "64",
       "type": "sizing"
-    },
-    "20px": {
-      "value": "20",
-      "type": "sizing"
-    },
-    "22px": {
-      "value": "22",
-      "type": "sizing"
-    },
-    "32px": {
-      "value": "32",
-      "type": "sizing"
     }
   },
   "content": {

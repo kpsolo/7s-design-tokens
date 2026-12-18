@@ -40,11 +40,11 @@
   "button": {
     "height": {
       "sm": {
-        "value": "{size.22px}",
+        "value": "{size.300}",
         "type": "sizing"
       },
       "md": {
-        "value": "{size.32px}",
+        "value": "{size.400}",
         "type": "sizing"
       },
       "lg": {
@@ -118,15 +118,15 @@
     "icon-only-type": {
       "size": {
         "sm": {
-          "value": "{size.20px}",
+          "value": "{size.300}",
           "type": "sizing"
         },
         "md": {
-          "value": "{size.32px}",
+          "value": "{size.400}",
           "type": "sizing"
         },
         "lg": {
-          "value": "{size.32px}",
+          "value": "{size.500}",
           "type": "sizing"
         }
       },
@@ -10001,9 +10001,8 @@
       "type": "sizing"
     },
     "400": {
-      "value": "36",
-      "type": "sizing",
-      "description": "old 32"
+      "value": "32",
+      "type": "sizing"
     },
     "500": {
       "value": "40",
@@ -10015,18 +10014,6 @@
     },
     "800": {
       "value": "64",
-      "type": "sizing"
-    },
-    "20px": {
-      "value": "20",
-      "type": "sizing"
-    },
-    "22px": {
-      "value": "22",
-      "type": "sizing"
-    },
-    "32px": {
-      "value": "32",
       "type": "sizing"
     }
   },
