@@ -934,3 +934,7 @@ Approved preview70947:15792. Updated4 existing Winnita roles: contextual.menu.qu
 ## 2026-12-18 — Remove unused vertical button padding roles
 - User approved removing button.padding-vertical.sm/md/lg from both V2 brand sets. Repository aliases: none. Full Figma audit across72 pages,276252 frames/components/instances found no verticalPadding/paddingTop/paddingBottom bindings to these paths. Buttons page all-token-key audit also found no consumers.
 - Removed empty button.padding-vertical group only. All other token definitions retained exactly, including working button.icon-only-type.padding.sm and button.height.*. Core, geometry, typography and native/source-master values unchanged. No Figma edits necessary. Not pushed.
+
+## 2026-12-18 — Remove unused MD/LG icon-button padding roles
+- User approved removing button.icon-only-type.padding.md/lg from both brand sets. Repository aliases: none. Full Figma audit across72 pages and276252 frames/components/instances found no horizontalPadding/verticalPadding/paddingTop/paddingRight/paddingBottom/paddingLeft bindings. Buttons page all-token-key audit also found no consumers.
+- Only these two definitions removed per set. Working padding.sm and all other tokens retained exactly; no Core, geometry, typography or source-master changes. Not pushed.
