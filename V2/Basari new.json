@@ -341,7 +341,7 @@
       "type": "borderRadius"
     },
     "menu-item-mob": {
-      "value": "{border-radius.core.300}",
+      "value": "{border-radius.core.full}",
       "type": "borderRadius"
     },
     "menu": {
@@ -4290,15 +4290,15 @@
       "mob": {
         "icon": {
           "default": {
-            "value": "{semantic.gradients.15}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{semantic.gradients.15}",
+            "value": "{core.white.a100}",
             "type": "color"
           },
           "active-login": {
-            "value": "{semantic.gradients.14}",
+            "value": "{semantic.icon.brand.primary}",
             "type": "color"
           }
         },
@@ -4318,15 +4318,15 @@
         },
         "fill": {
           "default": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.white.a20}",
             "type": "color"
           },
           "active-logout": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.white.a20}",
             "type": "color"
           },
           "active-login": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.white.a20}",
             "type": "color"
           }
         },
@@ -6951,7 +6951,7 @@
       "control": {
         "fill": {
           "default": {
-            "value": "{core.brand-30.50a25}",
+            "value": "{core.white.a20}",
             "type": "color",
             "description": "Provider/search controls separated from category surfaces"
           }
