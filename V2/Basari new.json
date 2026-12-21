@@ -2563,7 +2563,7 @@
             "description": "Tiket"
           },
           "secondary": {
-            "value": "{semantic.text.static.tertiary}",
+            "value": "{core.white.a70}",
             "type": "color",
             "description": "Tiket"
           }

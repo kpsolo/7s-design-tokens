@@ -970,3 +970,8 @@ Source verification completed: Providers master60306:628126 / Text input60306:62
 ## 2026-12-21 · Basari header fade production trial (publication approved)
 
 User approved trying production black fade in existing contextual.header.background.fill-current, replacing inherited blue literals. Verified live --header-bg-main/--header-bg-sticky: black alpha80/67/52/22/6/0% at0/28.65/53.65/76.04/89.06/100%,180deg. Standard rgba syntax used. No new paths, no Core/7slots/Winnita changes. JSON preparation only; Figma Apply visual verification pending.
+
+
+### 2026-12-21 · Basari ticket old-price contrast
+- Basari only: `contextual.lottery-tournament.tiket.text.secondary` now aliases `{core.white.a70}` instead of `{semantic.text.static.tertiary}`. Existing old-price typography and strike-through stay unchanged.
+- No new tokens, Core edits, or 7slots/Winnita edits. JSON parsed; diff checked. Prepared for push.
