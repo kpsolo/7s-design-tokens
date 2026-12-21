@@ -3999,11 +3999,11 @@
             "type": "color"
           },
           "hover": {
-            "value": "{core.brand-10.500}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-10.500}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           }
         },
@@ -4097,11 +4097,11 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.gradients.14}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.gradients.14}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           },
           "disabled": {
@@ -4133,11 +4133,11 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.gradients.14}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.gradients.14}",
+            "value": "{core.brand-10.400}",
             "type": "color"
           },
           "disabled": {
@@ -4280,7 +4280,7 @@
           "type": "color"
         },
         "active": {
-          "value": "{semantic.gradients.14}",
+          "value": "{core.brand-10.400}",
           "type": "color"
         },
         "disabled": {
@@ -7129,7 +7129,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.strong}",
         "fontSize": "{scale-3}",
-        "lineHeight": "{ml}"
+        "lineHeight": "{ml}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
@@ -7192,7 +7193,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.strongest}",
         "fontSize": "{scale-3}",
-        "lineHeight": "{md}"
+        "lineHeight": "{md}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
@@ -7201,7 +7203,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.strongest}",
         "fontSize": "{scale-2}",
-        "lineHeight": "{sm}"
+        "lineHeight": "{sm}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
@@ -7210,7 +7213,8 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.strongest}",
         "fontSize": "{scale-2}",
-        "lineHeight": "{sm}"
+        "lineHeight": "{sm}",
+        "textCase": "{text-case.uppercase}"
       },
       "type": "typography"
     },
@@ -9875,7 +9879,13 @@
   "header": {
     "desctop": {
       "menu-items": {
-        "value": "{heading.ml}",
+        "value": {
+          "fontFamily": "{accent}",
+          "fontWeight": "{text.stronger}",
+          "fontSize": "{scale-5}",
+          "lineHeight": "{ml}",
+          "textCase": "{text-case.uppercase}"
+        },
         "type": "typography"
       }
     }
