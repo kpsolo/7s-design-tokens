@@ -493,7 +493,7 @@
       }
     },
     "social-icon": {
-      "value": "{border-radius.core.200}",
+      "value": "{border-radius.core.full}",
       "type": "borderRadius"
     }
   },
