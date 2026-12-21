@@ -388,9 +388,8 @@
       },
       "section-item": {
         "nav-arrow": {
-          "value": "{border-radius.core.200}",
-          "type": "borderRadius",
-          "description": "Category/navigation arrows use existing core.200 in both brands."
+          "value": "{border-radius.core.full}",
+          "type": "borderRadius"
         }
       }
     },
