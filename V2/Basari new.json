@@ -7129,7 +7129,7 @@
         "fontWeight": "{text.strong}",
         "fontSize": "{scale-3}",
         "lineHeight": "{ml}",
-        "textCase": "{text-case.uppercase}"
+        "textCase": "{text-case.none}"
       },
       "type": "typography"
     },
