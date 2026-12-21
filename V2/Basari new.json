@@ -2494,12 +2494,12 @@
       "cart": {
         "top": {
           "fill": {
-            "value": "{semantic.gradients.1}",
+            "value": "{semantic.gradients.11}",
             "type": "color"
           }
         },
         "fill": {
-          "value": "{core.brand-60.600}",
+          "value": "{semantic.gradients.11}",
           "type": "color"
         }
       },
@@ -8573,9 +8573,9 @@
         "description": "gradients.Emerald 600"
       },
       "11": {
-        "value": "linear-gradient(180deg, #1A1305 0%, #100C03 100%)",
+        "value": "linear-gradient(176deg, #771F1E 0%, #521A19 40%, #31090B 78%, #31090B 100%)",
         "type": "color",
-        "description": "gradients.Black 600"
+        "description": "Basari tournament/lottery burgundy surface; mobile-reference preview."
       },
       "12": {
         "value": "radial-gradient(50% 50% at 50% 50%, rgba(87, 174, 255, 0.40) 0%, rgba(87, 174, 255, 0.00) 100%)",

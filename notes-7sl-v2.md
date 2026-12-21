@@ -953,3 +953,8 @@ Audited Nav-menu master46776:140484 and Menu item46603:508949 on page28031:66761
 ## 2026-12-21 · Basari font scale trial (publication approved)
 
 User approved Basari-only trial: scale-1 10→12px, scale-2 12→14px, scale-3 14→16px, scale-4 16→18px. Existing references inherit increases; no new paths, no changes to scale-5…8, line heights or component dimensions. 7slots/Winnita file hashes unchanged by this task. Figma preview blocked before any canvas mutation because Fester is unavailable to the tool. User approved publication to apply locally; visual overflow verification pending.
+
+
+## 2026-12-21 · Basari tournament burgundy gradient11 (publication approved)
+
+User approved reuse of existing semantic.gradients.11 rather than gradient1. All three V2 JSONs have zero pre-existing aliases to gradient11; 7slots/Winnita values and files preserved. Basari11 now matches approved mobile-reference preview (#771F1E0%, #521A1940%, #31090B78–100%,176deg). cart.fill and cart.top.fill point to11. tabs.fill already points to tabs.item.fill.active (grey900 alpha40), matching approved preview. Gradient1 unchanged. 1687 paths/types unchanged. Direct on-canvas whole-file assignment audit did not finish and was stopped; direct Figma usage remains unverified; user explicitly approved publication after this limitation was disclosed. Preview71156:100524 is native-only; no source master/Figma token-store mutation made here.
