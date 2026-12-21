@@ -948,3 +948,8 @@ Added `V2/Basari new.json` after Winnita in tokenSetOrder. Same 1687 token paths
 ## 2026-12-21 · Basari uppercase navigation/buttons + red selection (publication approved)
 
 Audited Nav-menu master46776:140484 and Menu item46603:508949 on page28031:66761: category labels and sidebar Dropdown items use text.md-strong; category cards60407:10516 and Header item52057:15880 also use it. Basari text.md-strong and three button text composites now uppercase. Existing header.desctop.menu-items role expands heading.ml composite with uppercase, leaving heading.ml itself unchanged. Active/hover Header item icon/text and Menu item active icon now use core.brand-10.400 (#FB3C3C), replacing inherited green gradient14 only for these consumers. 12 existing token values changed,1687 paths/types preserved, no new roles. Generic text.md-strong consumers across Basari also inherit uppercase; text.md normal/input values remain unchanged. No Figma native casing/master changes: existing bindings consume brand tokens. Existing green gradient14 kept for unrelated consumers. No 7slots/Winnita or production set changes; publication approved; visual Apply verification pending.
+
+
+## 2026-12-21 · Basari font scale trial (publication approved)
+
+User approved Basari-only trial: scale-1 10→12px, scale-2 12→14px, scale-3 14→16px, scale-4 16→18px. Existing references inherit increases; no new paths, no changes to scale-5…8, line heights or component dimensions. 7slots/Winnita file hashes unchanged by this task. Figma preview blocked before any canvas mutation because Fester is unavailable to the tool. User approved publication to apply locally; visual overflow verification pending.

@@ -6972,19 +6972,19 @@
     }
   },
   "scale-1": {
-    "value": "10px",
-    "type": "fontSizes"
-  },
-  "scale-2": {
     "value": "12px",
     "type": "fontSizes"
   },
-  "scale-3": {
+  "scale-2": {
     "value": "14px",
     "type": "fontSizes"
   },
-  "scale-4": {
+  "scale-3": {
     "value": "16px",
+    "type": "fontSizes"
+  },
+  "scale-4": {
+    "value": "18px",
     "type": "fontSizes"
   },
   "scale-5": {
