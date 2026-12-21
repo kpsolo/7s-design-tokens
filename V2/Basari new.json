@@ -479,7 +479,7 @@
     },
     "tab-bar": {
       "top": {
-        "value": "{border-radius.core.300}",
+        "value": "24",
         "type": "borderRadius"
       },
       "bottom": {
@@ -5890,16 +5890,16 @@
     },
     "tab-bar": {
       "fill": {
-        "value": "linear-gradient(180deg, rgba(60, 86, 125, 0.40) 0%, rgba(28, 33, 46, 0.40) 100%)",
+        "value": "rgba(98, 90, 90, 0.40)",
         "type": "color"
       },
       "text": {
         "default": {
-          "value": "{core.white.a80}",
+          "value": "{core.white.a60}",
           "type": "color"
         },
         "active": {
-          "value": "{semantic.gradients.14}",
+          "value": "{core.white.a100}",
           "type": "color"
         }
       },
@@ -5929,11 +5929,11 @@
           }
         },
         "active": {
-          "value": "{semantic.gradients.14}",
+          "value": "{core.white.a100}",
           "type": "color"
         },
         "default": {
-          "value": "{semantic.gradients.15}",
+          "value": "{core.white.a60}",
           "type": "color"
         },
         "special": {

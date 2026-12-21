@@ -975,3 +975,9 @@ User approved trying production black fade in existing contextual.header.backgro
 ### 2026-12-21 · Basari ticket old-price contrast
 - Basari only: `contextual.lottery-tournament.tiket.text.secondary` now aliases `{core.white.a70}` instead of `{semantic.text.static.tertiary}`. Existing old-price typography and strike-through stay unchanged.
 - No new tokens, Core edits, or 7slots/Winnita edits. JSON parsed; diff checked. Prepared for push.
+
+
+### 2026-12-21 · Basari bottom tab bar approved preview
+- Basari only: `contextual.tab-bar.fill` → `rgba(98, 90, 90, 0.40)`; text/icon default → `{core.white.a60}`, active → `{core.white.a100}`; `border-radius.tab-bar.top` → `24`.
+- Source master `46941:882008` already binds fill and both upper corners to these roles. Red central action, lower corners, assets, other brands and Core unchanged. No new tokens.
+- JSON parsed; diff checked. Canvas application remains through Tokens Studio sync/apply; prepared for push.
