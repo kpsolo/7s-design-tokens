@@ -965,3 +965,8 @@ User approved reuse of existing semantic.gradients.11 rather than gradient1. All
 Approved eight existing-value edits: menu-item-mob radius→core.full; three menu-item.mob fill states→white.a20; default/active-logout icons→white.a100; active-login icon→semantic.icon.brand.primary; navmenu.control.fill.default→white.a20. Logged-out active white text/border and logged-in red accent preserved. No new tokens/Core/page background/7slots/Winnita changes. Shared navmenu.control fill may also affect desktop provider/search controls; source consumer audit pending. Provider/search mobile radius and border bindings need master verification; do not change generic Input or desktop radius. Figma write tool previously unavailable; no native/master application claimed.
 
 Source verification completed: Providers master60306:628126 / Text input60306:628102 and mobile nav owning master60294:183088 / search frameI60306:628184;60288:384582 already bind radius→menu-item-mob, fill→navmenu.control.fill.default, border→semantic.border.static.default. Both have native1px white10% strokes. No master edits or generic Input radius edits needed; existing Basari role edits supply pill/circle shapes and neutral fills after Apply. Repository alias validation passed; visual Apply review pending.
+
+
+## 2026-12-21 · Basari header fade production trial (publication approved)
+
+User approved trying production black fade in existing contextual.header.background.fill-current, replacing inherited blue literals. Verified live --header-bg-main/--header-bg-sticky: black alpha80/67/52/22/6/0% at0/28.65/53.65/76.04/89.06/100%,180deg. Standard rgba syntax used. No new paths, no Core/7slots/Winnita changes. JSON preparation only; Figma Apply visual verification pending.
