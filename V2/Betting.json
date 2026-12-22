@@ -202,11 +202,11 @@
   },
   "accent": {
     "colorsAccent1": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color"
     },
     "colorsAccent1-10": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -219,7 +219,7 @@
       }
     },
     "colorsAccent1-15": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -232,7 +232,7 @@
       }
     },
     "colorsAccent1-30": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -245,7 +245,7 @@
       }
     },
     "colorsAccent1-40": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -258,7 +258,7 @@
       }
     },
     "colorsAccent1-60": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color",
       "$extensions": {
         "studio.tokens": {
@@ -271,11 +271,11 @@
       }
     },
     "colorsAccent2": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color"
     },
     "colorsAccent3": {
-      "value": "{semantic.icon.static.accent}",
+      "value": "{contextual.betting.accent}",
       "type": "color"
     }
   },

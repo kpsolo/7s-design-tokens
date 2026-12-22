@@ -991,3 +991,9 @@ User approved trying production black fade in existing contextual.header.backgro
 ### 2026-12-22 · Basari ticket surface uses existing Core only
 - Replace direct `#5B3034` in `contextual.lottery-tournament.tiket.background.fill` with `{core.white.a15}`. Translucent white inherits the burgundy underlay; appearance varies with the underlay instead of reproducing the exact flat preview color.
 - No Core additions, other brand changes or token additions. JSON parsed; diff checked. Prepared for push.
+
+
+### 2026-12-22 · Brand-resolved Betting accent
+- Add `contextual.betting.accent` in each new brand: 7slots → `{core.brand-10.400}`, Winnita → `{core.brand-30.500}`, Basari → `{core.additionals.accent-secondary}`. All references use existing Core.
+- Redirect all eight `accent.colorsAccent*` entries in shared Betting to this role; names and alpha modifiers unchanged. Result: 7slots #2DD890, Winnita #0A5AC9, Basari #FFC02E.
+- Verified existing brand tokens/Core unchanged; all shared Betting resolved values preserved in 7slots/Winnita; no missing aliases or cycles on resolved paths. One new role per brand, no new Betting paths. Prepared for push; Tokens Studio Apply remains manual.

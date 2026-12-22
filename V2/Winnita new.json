@@ -6993,6 +6993,10 @@
         "value": "{core.brand-30.50}",
         "type": "color",
         "description": "Shared Betting card surface; preserves 7slots dark background and uses Winnita light-blue Core."
+      },
+      "accent": {
+        "value": "{core.brand-30.500}",
+        "type": "color"
       }
     }
   },
