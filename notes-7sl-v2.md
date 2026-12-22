@@ -981,3 +981,8 @@ User approved trying production black fade in existing contextual.header.backgro
 - Basari only: `contextual.tab-bar.fill` → `rgba(98, 90, 90, 0.40)`; text/icon default → `{core.white.a60}`, active → `{core.white.a100}`; `border-radius.tab-bar.top` → `24`.
 - Source master `46941:882008` already binds fill and both upper corners to these roles. Red central action, lower corners, assets, other brands and Core unchanged. No new tokens.
 - JSON parsed; diff checked. Canvas application remains through Tokens Studio sync/apply; prepared for push.
+
+
+### 2026-12-22 · Basari ticket background from approved preview
+- `contextual.lottery-tournament.tiket.background.fill`: `{core.brand-60.500}` → `#5B3034`, matching the approved warm burgundy preview. Existing token name/bindings retained.
+- Basari only; border and old-price token unchanged. No Core or other brand changes. JSON parsed and diff checked.
