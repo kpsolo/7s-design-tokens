@@ -986,3 +986,8 @@ User approved trying production black fade in existing contextual.header.backgro
 ### 2026-12-22 · Basari ticket background from approved preview
 - `contextual.lottery-tournament.tiket.background.fill`: `{core.brand-60.500}` → `#5B3034`, matching the approved warm burgundy preview. Existing token name/bindings retained.
 - Basari only; border and old-price token unchanged. No Core or other brand changes. JSON parsed and diff checked.
+
+
+### 2026-12-22 · Basari ticket surface uses existing Core only
+- Replace direct `#5B3034` in `contextual.lottery-tournament.tiket.background.fill` with `{core.white.a15}`. Translucent white inherits the burgundy underlay; appearance varies with the underlay instead of reproducing the exact flat preview color.
+- No Core additions, other brand changes or token additions. JSON parsed; diff checked. Prepared for push.

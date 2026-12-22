@@ -2552,7 +2552,7 @@
             "type": "color"
           },
           "fill": {
-            "value": "#5B3034",
+            "value": "{core.white.a15}",
             "type": "color"
           }
         },
