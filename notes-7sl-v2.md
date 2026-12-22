@@ -997,3 +997,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - Add `contextual.betting.accent` in each new brand: 7slots → `{core.brand-10.400}`, Winnita → `{core.brand-30.500}`, Basari → `{core.additionals.accent-secondary}`. All references use existing Core.
 - Redirect all eight `accent.colorsAccent*` entries in shared Betting to this role; names and alpha modifiers unchanged. Result: 7slots #2DD890, Winnita #0A5AC9, Basari #FFC02E.
 - Verified existing brand tokens/Core unchanged; all shared Betting resolved values preserved in 7slots/Winnita; no missing aliases or cycles on resolved paths. One new role per brand, no new Betting paths. Prepared for push; Tokens Studio Apply remains manual.
+
+
+### 2026-12-22 · Publish approved Betting backgrounds for 7slots and Basari
+- 7slots `contextual.betting.background` → `{core.grey.500}` (#1E2B52).
+- Basari `contextual.betting.background` → `{core.brand-60.600}` (#2D2D2D).
+- Only existing aliases changed. Core, shared Betting names, accents and Winnita unchanged. Full-layout 7slots previews audited; Basari desktop/mobile preview approved. JSON parsed; diff checked.
