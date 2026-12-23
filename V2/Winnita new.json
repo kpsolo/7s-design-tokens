@@ -9408,7 +9408,7 @@
           "type": "color"
         },
         "accent": {
-          "value": "{core.additionals.accent-secondary}",
+          "value": "{core.brand-10.500}",
           "type": "color"
         },
         "accent-2": {

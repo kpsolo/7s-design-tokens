@@ -1016,3 +1016,11 @@ User approved trying production black fade in existing contextual.header.backgro
 - User explicitly chose direct color inside existing `semantic.gradients.8`, matching original reference card: `rgba(35, 24, 21, 0.90)` (solid translucent paint, not a fabricated gradient).
 - Restore welcome-bonus-card background active/inactive → `{semantic.gradients.8}`. Provider background already consumes the same role and receives the approved fill.
 - No new paths or Core edits; 7slots/Winnita hashes unchanged. Three existing value changes only. Radii, typography, sum and progress bindings unchanged. JSON parsed; diff checked.
+
+
+### 2026-12-23 · Publish welcome accent and semantic border updates
+- Basari progress active / steps.steps.fill / steps.steps.icon now use `{core.additionals.accent-secondary}` (#FFC02E).
+- Basari welcome-bonus-card.border.active again references `{semantic.border.active.element}`; original semantic gold gradient retained unchanged.
+- Winnita `semantic.text.banner-cart.accent` → `{core.brand-10.500}` (#39CC59), required for the approved green banner/welcome amount. Existing 7slots lemon and Basari yellow banner accent values unchanged. Unrelated local Winnita button padding excluded.
+- Figma source amount nodes 62141:248380 and 62140:242024 bind to semantic.text.banner-cart.accent; heading typography unchanged. Assembled binding verified; existing native fill awaits Apply.
+- JSON parsed, staged changes checked. No Core edits/new tokens.

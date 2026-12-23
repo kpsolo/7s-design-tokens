@@ -2010,13 +2010,13 @@
     "welcome-bonus": {
       "progress": {
         "active": {
-          "value": "{core.brand-10.400}",
+          "value": "{core.additionals.accent-secondary}",
           "type": "color"
         },
         "steps": {
           "steps": {
             "fill": {
-              "value": "{core.brand-10.400}",
+              "value": "{core.additionals.accent-secondary}",
               "type": "color"
             },
             "fill-empty": {
@@ -2024,7 +2024,7 @@
               "type": "color"
             },
             "icon": {
-              "value": "{core.brand-10.400}",
+              "value": "{core.additionals.accent-secondary}",
               "type": "color"
             }
           }
@@ -4951,7 +4951,7 @@
       "welcome-bonus-card": {
         "border": {
           "active": {
-            "value": "{core.brand-30.200}",
+            "value": "{semantic.border.active.element}",
             "type": "color"
           },
           "default": {
