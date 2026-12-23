@@ -1003,3 +1003,10 @@ User approved trying production black fade in existing contextual.header.backgro
 - 7slots `contextual.betting.background` → `{core.grey.500}` (#1E2B52).
 - Basari `contextual.betting.background` → `{core.brand-60.600}` (#2D2D2D).
 - Only existing aliases changed. Core, shared Betting names, accents and Winnita unchanged. Full-layout 7slots previews audited; Basari desktop/mobile preview approved. JSON parsed; diff checked.
+
+
+### 2026-12-23 · Basari welcome bonus card colors only
+- Approved Basari-only set adaptation: welcome-bonus-card background active/inactive use `linear-gradient(180deg, {core.brand-30.900} 0%, {core.grey.900} 100%)`; active card border → `{core.brand-30.200}`; active tab border → `{core.additionals.accent-secondary}`. All references existing Core.
+- Exactly four value leaves changed; no new paths, Core edits, global gradient edits, 7slots/Winnita edits, or master binding edits. JSON parsed; references verified; other brand file hashes unchanged.
+- Radius 10px adjustment remains preview-only: actual bonus-tab masters still reference button radius / legacy radius.button / core200. User explicitly restricted this change to Basari set, so shared bindings untouched. Cannot reproduce standard segment radius from set values alone without altering shared button radius. Typography already uses shared roles resolving to Basari Fester, not visually verifiable with current tool font availability.
+- Prepared for push; Tokens Studio Apply remains manual.

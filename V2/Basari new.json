@@ -4951,7 +4951,7 @@
       "welcome-bonus-card": {
         "border": {
           "active": {
-            "value": "{semantic.border.active.element}",
+            "value": "{core.brand-30.200}",
             "type": "color"
           },
           "default": {
@@ -4961,11 +4961,11 @@
         },
         "background": {
           "inactive": {
-            "value": "{semantic.gradients.8}",
+            "value": "linear-gradient(180deg, {core.brand-30.900} 0%, {core.grey.900} 100%)",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.gradients.8}",
+            "value": "linear-gradient(180deg, {core.brand-30.900} 0%, {core.grey.900} 100%)",
             "type": "color"
           }
         },
@@ -4976,7 +4976,7 @@
           },
           "border": {
             "active": {
-              "value": "#FFD284",
+              "value": "{core.additionals.accent-secondary}",
               "type": "color"
             },
             "inactive": {
