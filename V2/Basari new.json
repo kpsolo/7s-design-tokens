@@ -2033,6 +2033,21 @@
           "value": "{core.white.a40}",
           "type": "color"
         }
+      },
+      "empty": {
+        "border": {
+          "value": "{core.brand-30.500}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.4",
+                "space": "lch"
+              }
+            }
+          }
+        }
       }
     },
     "status": {

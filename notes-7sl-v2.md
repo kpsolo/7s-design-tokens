@@ -1024,3 +1024,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - Winnita `semantic.text.banner-cart.accent` → `{core.brand-10.500}` (#39CC59), required for the approved green banner/welcome amount. Existing 7slots lemon and Basari yellow banner accent values unchanged. Unrelated local Winnita button padding excluded.
 - Figma source amount nodes 62141:248380 and 62140:242024 bind to semantic.text.banner-cart.accent; heading typography unchanged. Assembled binding verified; existing native fill awaits Apply.
 - JSON parsed, staged changes checked. No Core edits/new tokens.
+
+
+### 2026-12-23 · Muted empty welcome border across three brands
+- Add approved `contextual.welcome-bonus.empty.border`: 7slots `{core.brand-10.400}`, Winnita `{core.brand-30.500}`, Basari `{core.brand-30.500}`; each alpha 0.4 via Tokens Studio modifier. Existing Core only; one new matching role per brand.
+- Source masters desktop 54604:104512 / mobile 54618:178527 bind borderColor to this role, replacing hardcoded #27FFA4. Native source baseline uses 7slots Core green at 40%. Stroke width 1 and dash pattern [4,4] preserved. No typography, assets or radius edits.
+- JSON parsed, aliases checked and binding inheritance inspected. Prepared for push; Apply remains manual.
