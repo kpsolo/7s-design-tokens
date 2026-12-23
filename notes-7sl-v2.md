@@ -1010,3 +1010,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - Exactly four value leaves changed; no new paths, Core edits, global gradient edits, 7slots/Winnita edits, or master binding edits. JSON parsed; references verified; other brand file hashes unchanged.
 - Radius 10px adjustment remains preview-only: actual bonus-tab masters still reference button radius / legacy radius.button / core200. User explicitly restricted this change to Basari set, so shared bindings untouched. Cannot reproduce standard segment radius from set values alone without altering shared button radius. Typography already uses shared roles resolving to Basari Fester, not visually verifiable with current tool font availability.
 - Prepared for push; Tokens Studio Apply remains manual.
+
+
+### 2026-12-23 · Exact Basari welcome/provider surface without new tokens
+- User explicitly chose direct color inside existing `semantic.gradients.8`, matching original reference card: `rgba(35, 24, 21, 0.90)` (solid translucent paint, not a fabricated gradient).
+- Restore welcome-bonus-card background active/inactive → `{semantic.gradients.8}`. Provider background already consumes the same role and receives the approved fill.
+- No new paths or Core edits; 7slots/Winnita hashes unchanged. Three existing value changes only. Radii, typography, sum and progress bindings unchanged. JSON parsed; diff checked.

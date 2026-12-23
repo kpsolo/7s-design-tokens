@@ -4961,11 +4961,11 @@
         },
         "background": {
           "inactive": {
-            "value": "linear-gradient(180deg, {core.brand-30.900} 0%, {core.grey.900} 100%)",
+            "value": "{semantic.gradients.8}",
             "type": "color"
           },
           "active": {
-            "value": "linear-gradient(180deg, {core.brand-30.900} 0%, {core.grey.900} 100%)",
+            "value": "{semantic.gradients.8}",
             "type": "color"
           }
         },
@@ -8562,7 +8562,7 @@
         "type": "color"
       },
       "8": {
-        "value": "linear-gradient(151deg, rgba(24, 77, 139, 0.70) 7.95%, rgba(10, 48, 92, 0.70) 50.76%, rgba(18, 28, 57, 0.70) 92.05%)",
+        "value": "rgba(35, 24, 21, 0.90)",
         "type": "color",
         "description": "gradients.Brown 550"
       },
