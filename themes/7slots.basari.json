@@ -3897,6 +3897,16 @@
       "value": "rgba(27, 27, 27, 0.30)",
       "type": "color",
       "description": "Selection checkmark in price selection buttons card shop "
+    },
+    "label-get-1-text-app-badge": {
+      "value": "{base.light}",
+      "type": "color",
+      "description": "use for text of label new in menu item"
+    },
+    "label-get-1-fill-app-badge": {
+      "value": "{base.accent-primary}",
+      "type": "color",
+      "description": "use for label new in menu item"
     }
   },
   "icon": {

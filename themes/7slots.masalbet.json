@@ -3913,6 +3913,16 @@
       "value": "{button.bg.secondary}",
       "type": "color",
       "description": "use for gender curret in profile"
+    },
+    "label-get-1-text-app-badge": {
+      "value": "{base.dark}",
+      "type": "color",
+      "description": "use for text of label new in menu item"
+    },
+    "label-get-1-fill-app-badge": {
+      "value": "{base.accent-secondary}",
+      "type": "color",
+      "description": "use for label new in menu item"
     }
   },
   "icon": {

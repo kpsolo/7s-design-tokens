@@ -3693,6 +3693,11 @@
       "type": "color",
       "description": "use for text of label new in menu item"
     },
+    "label-get-1-text-app-badge": {
+      "value": "{base.primary}",
+      "type": "color",
+      "description": "use for text of label new in menu item"
+    },
     "label-new-2": {
       "value": "linear-gradient(342deg, #5A5A5A 0%, #FFF 100%)",
       "type": "color",
@@ -3715,6 +3720,11 @@
     },
     "label-new-1": {
       "value": "linear-gradient(180deg, #C26BA5 0%, #A05487 100%)",
+      "type": "color",
+      "description": "use for label new in menu item"
+    },
+    "label-get-1-fill-app-badge": {
+      "value": "linear-gradient(180deg, #5CD995 0%, #3A9B84 100%)",
       "type": "color",
       "description": "use for label new in menu item"
     },
