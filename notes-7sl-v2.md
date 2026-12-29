@@ -1052,3 +1052,8 @@ User approved trying production black fade in existing contextual.header.backgro
 - Replaced yellow input hover/active borders with existing Core whites: semantic.border.static.hover -> core.white.a40; semantic.border.static.active -> core.white.a80.
 - Core alpha modifiers verified as 0.4 and 0.8. Existing contextual.input aliases and master bindings retained; validation remains red.
 - Only these two Basari leaves changed; no new tokens, no changes to 7slots/Winnita or old themes. Token sync and Apply required to render the updated borders.
+
+### Basari — neutral Tag borders and hover fill
+- contextual.tag.border.default -> core.white.a40; contextual.tag.border.hover -> core.white.a80; contextual.tag.fill.hover -> core.white.a10. Replaced red borders and red-tinted hover fill using existing Core whites.
+- Verified Default/Hover/Disabled Tag source masters 27827:43520, 42238:3740, 46900:421042 already use contextual.tag bindings; no master changes needed.
+- Text, icon, disabled, radius and other brands unchanged; no new tokens. Three Basari leaves changed, JSON parsed and diff checked. Token sync and Apply required.
