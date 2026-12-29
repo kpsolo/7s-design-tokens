@@ -1047,3 +1047,8 @@ User approved trying production black fade in existing contextual.header.backgro
 - Existing contextual.input.border-color hover/active aliases and source master bindings retained; audited JSON consumers: only contextual.input.border-color.hover/active.
 - Verified default Input V.2 and Phone V.2 hover/active/error master bindings in Figma. Validation remains core.validation.danger.500.
 - No new tokens; 7slots, Winnita, Core primitives and old themes unchanged. Requires token sync and Apply to render brand colors.
+
+### Basari — neutral input state borders
+- Replaced yellow input hover/active borders with existing Core whites: semantic.border.static.hover -> core.white.a40; semantic.border.static.active -> core.white.a80.
+- Core alpha modifiers verified as 0.4 and 0.8. Existing contextual.input aliases and master bindings retained; validation remains red.
+- Only these two Basari leaves changed; no new tokens, no changes to 7slots/Winnita or old themes. Token sync and Apply required to render the updated borders.

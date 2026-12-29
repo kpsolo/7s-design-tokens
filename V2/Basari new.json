@@ -9145,11 +9145,11 @@
           "type": "color"
         },
         "hover": {
-          "value": "{core.brand-30.500}",
+          "value": "{core.white.a40}",
           "type": "color"
         },
         "active": {
-          "value": "{core.brand-30.500}",
+          "value": "{core.white.a80}",
           "type": "color"
         },
         "validation": {
