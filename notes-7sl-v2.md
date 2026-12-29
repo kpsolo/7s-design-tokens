@@ -1030,3 +1030,14 @@ User approved trying production black fade in existing contextual.header.backgro
 - Add approved `contextual.welcome-bonus.empty.border`: 7slots `{core.brand-10.400}`, Winnita `{core.brand-30.500}`, Basari `{core.brand-30.500}`; each alpha 0.4 via Tokens Studio modifier. Existing Core only; one new matching role per brand.
 - Source masters desktop 54604:104512 / mobile 54618:178527 bind borderColor to this role, replacing hardcoded #27FFA4. Native source baseline uses 7slots Core green at 40%. Stroke width 1 and dash pattern [4,4] preserved. No typography, assets or radius edits.
 - JSON parsed, aliases checked and binding inheritance inspected. Prepared for push; Apply remains manual.
+
+
+### Basari · Rounded Chips matching buttons
+- Basari only: `border-radius.chips` → `{border-radius.core.full}` (9999), previously `{border-radius.core.200}` (8). Same existing Core radius used by Basari buttons.
+- Source Chips component set 46859:45827 has 15 variants already bound to this token; shared master bindings unchanged. No new tokens, Core edits or 7slots/Winnita edits.
+- JSON parsed, exactly one changed leaf verified; other brand file hashes unchanged. Prepared for push; Tokens Studio Apply remains manual.
+
+### Basari · Rounded Tags matching buttons
+- Basari only: `border-radius.tag` → `{border-radius.core.full}` (9999), previously `{border-radius.core.100}` (4).
+- Source Tag set 42238:3739 has Default/Hover/Disabled variants already bound to this token; shared master bindings unchanged. No new tokens, Core edits or 7slots/Winnita edits.
+- JSON parsed, one changed leaf verified; other brand file hashes unchanged. Prepared for push alongside rounded Chips; Apply remains manual.
