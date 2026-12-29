@@ -5632,7 +5632,7 @@
       },
       "week-day": {
         "text": {
-          "value": "{core.brand-10.500}",
+          "value": "{core.additionals.accent-secondary}",
           "type": "color"
         }
       },
