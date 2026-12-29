@@ -1041,3 +1041,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - Basari only: `border-radius.tag` → `{border-radius.core.full}` (9999), previously `{border-radius.core.100}` (4).
 - Source Tag set 42238:3739 has Default/Hover/Disabled variants already bound to this token; shared master bindings unchanged. No new tokens, Core edits or 7slots/Winnita edits.
 - JSON parsed, one changed leaf verified; other brand file hashes unchanged. Prepared for push alongside rounded Chips; Apply remains manual.
+
+### Basari — input hover/active secondary accent
+- Changed only V2/Basari new.json semantic.border.static.hover and semantic.border.static.active from core.brand-10.500 to core.brand-30.500 (#FFC02E).
+- Existing contextual.input.border-color hover/active aliases and source master bindings retained; audited JSON consumers: only contextual.input.border-color.hover/active.
+- Verified default Input V.2 and Phone V.2 hover/active/error master bindings in Figma. Validation remains core.validation.danger.500.
+- No new tokens; 7slots, Winnita, Core primitives and old themes unchanged. Requires token sync and Apply to render brand colors.
