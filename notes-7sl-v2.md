@@ -1057,3 +1057,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - contextual.tag.border.default -> core.white.a40; contextual.tag.border.hover -> core.white.a80; contextual.tag.fill.hover -> core.white.a10. Replaced red borders and red-tinted hover fill using existing Core whites.
 - Verified Default/Hover/Disabled Tag source masters 27827:43520, 42238:3740, 46900:421042 already use contextual.tag bindings; no master changes needed.
 - Text, icon, disabled, radius and other brands unchanged; no new tokens. Three Basari leaves changed, JSON parsed and diff checked. Token sync and Apply required.
+
+### Basari — secondary yellow Selection-block and radio states
+- Supersedes the unpublished white-radio proposal after comparison of red/yellow purchase options. Input white borders and neutral Tags remain unchanged.
+- Selection-block active border -> core.brand-30.500; hover -> core.brand-30.300.
+- Shared radio selected/unselected default borders and selected bullet -> core.brand-30.500 (#FFC02E); hover -> core.brand-30.300 (#FFC94D). Selected/unselected fills default and hover -> existing core.brand-30.500a10.
+- Existing master bindings retained. Disabled, validation, checkbox, toggle and other brands untouched; no new tokens. Exactly 12 Basari leaves differ from HEAD. Token sync and Apply required.
