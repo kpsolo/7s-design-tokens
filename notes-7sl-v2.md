@@ -1063,3 +1063,9 @@ User approved trying production black fade in existing contextual.header.backgro
 - Selection-block active border -> core.brand-30.500; hover -> core.brand-30.300.
 - Shared radio selected/unselected default borders and selected bullet -> core.brand-30.500 (#FFC02E); hover -> core.brand-30.300 (#FFC94D). Selected/unselected fills default and hover -> existing core.brand-30.500a10.
 - Existing master bindings retained. Disabled, validation, checkbox, toggle and other brands untouched; no new tokens. Exactly 12 Basari leaves differ from HEAD. Token sync and Apply required.
+
+### Basari — consistent yellow checkbox and selected toggle states
+- Checkbox unselected border and selected fill: default -> core.brand-30.500, hover -> core.brand-30.300; unselected default/hover fill -> core.brand-30.500a10. Selected check -> core.brand-60.700 (#131313) for contrast.
+- Toggle selected fill: default -> core.brand-30.500, hover -> core.brand-30.300; selected bullet -> core.brand-60.700. Applies to existing Default and Small variants.
+- Audited original Toggles component set 46815:86704: all 12 applicable Default/Hover checkbox and toggle masters already use the correct contextual roles. No master rebinding required.
+- 12 Basari leaves changed; selected borders, disabled/validation, unselected toggles, white input borders, radios, other brands and Core definitions preserved. No new tokens. Token sync and Apply required.

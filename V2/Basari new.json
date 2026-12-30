@@ -4565,11 +4565,11 @@
           "fill": {
             "unselected": {
               "default": {
-                "value": "{core.brand-10.400a10}",
+                "value": "{core.brand-30.500a10}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.brand-10.400a10}",
+                "value": "{core.brand-30.500a10}",
                 "type": "color"
               },
               "disabled": {
@@ -4579,11 +4579,11 @@
             },
             "selected": {
               "default": {
-                "value": "{core.brand-10.400}",
+                "value": "{core.brand-30.500}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.brand-10.300}",
+                "value": "{core.brand-30.300}",
                 "type": "color"
               },
               "disabled": {
@@ -4595,11 +4595,11 @@
           "border": {
             "unselected": {
               "default": {
-                "value": "{core.brand-10.400}",
+                "value": "{core.brand-30.500}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.brand-10.300}",
+                "value": "{core.brand-30.300}",
                 "type": "color"
               },
               "disabled": {
@@ -4625,11 +4625,11 @@
           "check": {
             "selected": {
               "default": {
-                "value": "{core.white.a100}",
+                "value": "{core.brand-60.700}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.white.a100}",
+                "value": "{core.brand-60.700}",
                 "type": "color"
               },
               "disabled": {
@@ -4643,11 +4643,11 @@
           "fill": {
             "selected": {
               "default": {
-                "value": "{core.brand-10.400}",
+                "value": "{core.brand-30.500}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.brand-10.300}",
+                "value": "{core.brand-30.300}",
                 "type": "color"
               },
               "disabled": {
@@ -4703,11 +4703,11 @@
           "bullet": {
             "selected": {
               "default": {
-                "value": "{core.white.a100}",
+                "value": "{core.brand-60.700}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.white.a100}",
+                "value": "{core.brand-60.700}",
                 "type": "color"
               },
               "disabled": {
