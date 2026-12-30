@@ -4703,11 +4703,11 @@
           "bullet": {
             "selected": {
               "default": {
-                "value": "{core.brand-60.700}",
+                "value": "{core.white.a100}",
                 "type": "color"
               },
               "hover": {
-                "value": "{core.brand-60.700}",
+                "value": "{core.white.a100}",
                 "type": "color"
               },
               "disabled": {

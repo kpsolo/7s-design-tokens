@@ -1069,3 +1069,7 @@ User approved trying production black fade in existing contextual.header.backgro
 - Toggle selected fill: default -> core.brand-30.500, hover -> core.brand-30.300; selected bullet -> core.brand-60.700. Applies to existing Default and Small variants.
 - Audited original Toggles component set 46815:86704: all 12 applicable Default/Hover checkbox and toggle masters already use the correct contextual roles. No master rebinding required.
 - 12 Basari leaves changed; selected borders, disabled/validation, unselected toggles, white input borders, radios, other brands and Core definitions preserved. No new tokens. Token sync and Apply required.
+
+### Basari — white selected toggle bullet, dark checkbox check retained
+- contextual.selection-controls.controls.toggle.bullet.selected.default and .hover -> core.white.a100, replacing core.brand-60.700. Existing role covers Default and Small toggle sizes.
+- Checkbox check remains dark; yellow fills, radio states, disabled and other brands untouched. Only two Basari leaves changed. Token sync and Apply required.
